@@ -109,6 +109,12 @@ def normalize_model(item: dict, intelligence_index_version: Any = None) -> dict:
     rec["math_index"] = idx("artificial_analysis_math_index", "math_index")
     rec["agentic_index"] = idx("artificial_analysis_agentic_index", "agentic_index")
     rec["omniscience_index"] = idx("artificial_analysis_omniscience_index", "omniscience_index")
+    rec["engineering_index"] = idx("artificial_analysis_engineering_index")
+    rec["strategy_and_ops_index"] = idx("artificial_analysis_strategy_and_ops_index")
+    rec["finance_index"] = idx("artificial_analysis_finance_and_accounting_index")
+    rec["economics_index"] = idx("artificial_analysis_economics_index")
+    rec["legal_index"] = idx("artificial_analysis_legal_index")
+    rec["healthcare_index"] = idx("artificial_analysis_healthcare_and_medical_index")
 
     benchmarks = rec["benchmarks"]
     if evaluations:
@@ -137,23 +143,44 @@ def normalize_model(item: dict, intelligence_index_version: Any = None) -> dict:
                 rec["cost_per_intelligence_task_usd"] = _num(
                     cost_per_task.get("total_cost"), 4)
 
+    raw_pricing = item.get("pricing") if isinstance(item.get("pricing"), dict) else {}
     pricing = rec["pricing"]
-    pricing["input"] = _num(item.get("price_1m_input_tokens"), 4)
-    pricing["output"] = _num(item.get("price_1m_output_tokens"), 4)
+    pricing["input"] = _num(raw_pricing.get("price_1m_input_tokens") if raw_pricing.get("price_1m_input_tokens") is not None else item.get("price_1m_input_tokens"), 4)
+    pricing["output"] = _num(raw_pricing.get("price_1m_output_tokens") if raw_pricing.get("price_1m_output_tokens") is not None else item.get("price_1m_output_tokens"), 4)
+    pricing["cache_hit"] = _num(raw_pricing.get("price_1m_cache_hit_tokens") if raw_pricing.get("price_1m_cache_hit_tokens") is not None else item.get("price_1m_cache_hit_tokens"), 4)
+    pricing["cache_write"] = _num(raw_pricing.get("price_1m_cache_write_tokens") if raw_pricing.get("price_1m_cache_write_tokens") is not None else item.get("price_1m_cache_write_tokens"), 4)
     # These are documented as excluded from Free, but map them if upstream adds them.
-    pricing["blended_3_1"] = _num(item.get("price_1m_blended_3_to_1"), 4)
-    pricing["blended_7_2_1"] = _num(item.get("price_1m_blended_7_to_2_to_1"), 4)
-    pricing["blended_1_1"] = _num(item.get("price_1m_blended_1_to_1"), 4)
+    pricing["blended_3_1"] = _num(raw_pricing.get("price_1m_blended_3_to_1") if raw_pricing.get("price_1m_blended_3_to_1") is not None else item.get("price_1m_blended_3_to_1"), 4)
+    pricing["blended_7_2_1"] = _num(raw_pricing.get("price_1m_blended_7_to_2_to_1") if raw_pricing.get("price_1m_blended_7_to_2_to_1") is not None else item.get("price_1m_blended_7_to_2_to_1"), 4)
+    pricing["blended_1_1"] = _num(raw_pricing.get("price_1m_blended_1_to_1") if raw_pricing.get("price_1m_blended_1_to_1") is not None else item.get("price_1m_blended_1_to_1"), 4)
 
-    rec["performance"]["median_output_speed_tps"] = _perf(item.get("median_output_tokens_per_second"))
-    rec["performance"]["median_ttft_seconds"] = _perf(item.get("median_time_to_first_token_seconds"))
-    rec["performance"]["median_ttfa_seconds"] = _perf(item.get("median_time_to_first_answer_token_seconds"))
-    rec["performance"]["median_e2e_500tok_seconds"] = _perf(item.get("median_end_to_end_response_time_seconds"))
+    raw_perf = item.get("performance") if isinstance(item.get("performance"), dict) else {}
+    raw_perf_v3 = item.get("performance_v3") if isinstance(item.get("performance_v3"), dict) else {}
+    rec["performance"]["median_output_speed_tps"] = _perf(
+        raw_perf_v3.get("mean_output_tokens_per_second")
+        or raw_perf.get("median_output_tokens_per_second")
+        or item.get("median_output_tokens_per_second")
+    )
+    rec["performance"]["median_ttft_seconds"] = _perf(
+        raw_perf_v3.get("mean_time_to_first_token_seconds")
+        or raw_perf.get("median_time_to_first_token_seconds")
+        or item.get("median_time_to_first_token_seconds")
+    )
+    rec["performance"]["median_ttfa_seconds"] = _perf(
+        raw_perf_v3.get("mean_time_to_first_answer_token_seconds")
+        or raw_perf.get("median_time_to_first_answer_token_seconds")
+        or item.get("median_time_to_first_answer_token_seconds")
+    )
+    rec["performance"]["median_e2e_500tok_seconds"] = _perf(
+        raw_perf.get("median_end_to_end_response_time_seconds")
+        or item.get("median_end_to_end_response_time_seconds")
+    )
 
     known = {
         "id", "slug", "model_slug", "name", "model_name", "short_name", "model_creator", "creator",
         "release_date", "artificial_analysis_intelligence_index", "coding_index", "math_index",
-        "agentic_index", "omniscience_index", "evaluations", "price_1m_input_tokens", "price_1m_output_tokens",
+        "agentic_index", "omniscience_index", "evaluations", "pricing", "performance", "performance_v3",
+        "price_1m_input_tokens", "price_1m_output_tokens",
         "price_1m_blended_3_to_1", "price_1m_blended_7_to_2_to_1", "price_1m_blended_1_to_1",
         "median_output_tokens_per_second", "median_time_to_first_token_seconds",
         "median_time_to_first_answer_token_seconds", "median_end_to_end_response_time_seconds",

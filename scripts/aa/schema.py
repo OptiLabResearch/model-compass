@@ -18,12 +18,14 @@ from __future__ import annotations
 # ---------------------------------------------------------------------------
 # Sanity bounds for stale/empty detection (private realism, tuned to AA scale).
 # ---------------------------------------------------------------------------
-EXPECTED_INDEX_VERSION = "4.1"
+EXPECTED_INDEX_VERSION = "5"
 MIN_MODELS_RSC = 250           # the RSC source should always exceed this
 MIN_MODELS_API = 100
 MIN_MODELS_SNAPSHOT = 200
 MAX_MODELS = 8000
-MIN_RICH_BENCHMARK_RATIO = 0.35  # share of models with intelligenceIndex ≥ this
+# AA v5 (2026-12) evaluates ~100/315 (31.7%) models on the live leaderboard;
+# keep a fail-visible floor that catches real field drift without false alarms.
+MIN_RICH_BENCHMARK_RATIO = 0.25  # share of models with intelligenceIndex ≥ this
 
 
 def model_record_template() -> dict:
@@ -59,16 +61,33 @@ def model_record_template() -> dict:
         "math_index": None,
         "agentic_index": None,
         "omniscience_index": None,
+        "engineering_index": None,
+        "strategy_and_ops_index": None,
+        "finance_index": None,
+        "economics_index": None,
+        "legal_index": None,
+        "healthcare_index": None,
         # benchmarks 0..100
         "benchmarks": {
-            "gpqa": None, "gpqa_diamond": None, "hle": None,
+            "gpqa": None, "gpqa_diamond": None, "hle": None, "hle_diamond": None,
             "scicode": None, "ifbench": None, "lcr": None,
             "tau2": None, "tau_banking": None,
             "terminalbench_hard": None, "terminalbench_v21": None,
+            "terminalbench_4_0": None, "terminalbench_4_1": None,
+            "terminal_bench_science": None,
+            "frontiercode": None, "frontiercode_2_0": None,
             "mmlu_pro": None, "livecodebench": None, "math_500": None,
             "aime": None, "aime25": None,
-            "gdpval": None, "critpt": None, "mmmu_pro": None,
+            "gdpval": None, "gdp_pdf": None,
+            "critpt": None, "critpt_v2_hard": None,
+            "frontierphysics": None, "mmmu_pro": None,
             "apex_agents": None, "it_bench_sre": None,
+            "automationbench_aa": None, "aa_inboxbench": None,
+            "aa_calendarbench": None, "aa_analyst_agent": None,
+            "atlas_finance_aa": None, "harvey_lab_aa": None,
+            "healthbench": None, "healthbench_professional": None,
+            "enterprise_ops_gym_aa": None, "vials_aa": None,
+            "mlcr_aa": None, "mka": None,
             "omniscience": None, "omniscience_accuracy": None,
             "omniscience_hallucination_rate": None,
             "omniscience_non_halluc": None,

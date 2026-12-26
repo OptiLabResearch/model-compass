@@ -86,6 +86,16 @@ def map_benchmarks(rich: dict) -> dict:
         "tau3_banking": _num(b.get('tau_banking'), 1),
         "terminalbench_hard": _num(b.get('terminalbench_hard'), 1),
         "terminalbench_v2_1": _num(b.get('terminalbench_v21'), 1),
+        "terminalbench_4_0": _num(b.get('terminalbench_4_0'), 1),
+        "terminalbench_4_1": _num(b.get('terminalbench_4_1'), 1),
+        "terminal_bench_science": _num(b.get('terminal_bench_science'), 1),
+        "frontiercode": _num(b.get('frontiercode'), 1),
+        "frontiercode_2_0": _num(b.get('frontiercode_2_0'), 1),
+        "hle_diamond": _num(b.get('hle_diamond'), 1),
+        "critpt_v2_hard": _num(b.get('critpt_v2_hard'), 1),
+        "automationbench_aa": _num(b.get('automationbench_aa'), 1),
+        "gdp_pdf": _num(b.get('gdp_pdf'), 1),
+        "frontierphysics": _num(b.get('frontierphysics'), 1),
         "mmlu_pro": _num(b.get('mmlu_pro'), 1),
         "livecodebench": _num(b.get('livecodebench'), 1),
         "math_500": _num(b.get('math_500'), 1),
@@ -166,10 +176,18 @@ def to_site_model(rich: dict) -> dict:
         "output_modalities": mod(om),
         "composite": {
             "intelligence_index_v4_1": intel,
+            "intelligence_index": intel,
+            "intelligence_index_version": str(rich.get('intelligence_index_version')) if rich.get('intelligence_index_version') is not None else None,
             "coding_index": _num(rich.get('coding_index'), 2),
             "math_index": _num(rich.get('math_index'), 2),
             "agentic_index": _num(rich.get('agentic_index'), 2),
             "omniscience_index": _num(rich.get('omniscience_index'), 1),
+            "engineering_index": _num(rich.get('engineering_index'), 2),
+            "strategy_and_ops_index": _num(rich.get('strategy_and_ops_index'), 2),
+            "finance_index": _num(rich.get('finance_index'), 2),
+            "economics_index": _num(rich.get('economics_index'), 2),
+            "legal_index": _num(rich.get('legal_index'), 2),
+            "healthcare_index": _num(rich.get('healthcare_index'), 2),
         },
         "benchmarks": b,
         "pricing_per_m_tokens": {
@@ -230,6 +248,8 @@ def build_derived(m: dict) -> dict:
 
 
 def select_models(records: list, days: int, as_of: date) -> list:
+    if days <= 0:
+        return list(records)
     cutoff = as_of - timedelta(days=days)
     kept = []
     for r in records:
@@ -296,17 +316,15 @@ def main() -> int:
 
     validate_output_models(models, args.output)
 
+    index_version = str(data.get('version') or '5')
     out = {
-        "version": data.get('version', '4.1'),
-        "intelligence_index_version": "4.1",
+        "version": index_version,
+        "intelligence_index_version": index_version,
         "scraped_at": generated_at or f"{as_of.isoformat()}T00:00:00Z",
         "as_of": as_of.isoformat(),
         "source_url": "https://artificialanalysis.ai/leaderboards/providers",
-        "scrape_method": "AA RSC leaderboard payload via scripts/aa pipeline",
-        "intelligence_index_methodology": (
-            "AA Intelligence Index v4.1 = composite of 9 evaluations: "
-            "GDPval-AA v2, τ³-Banking, Terminal-Bench v2.1, SciCode, HLE, "
-            "GPQA Diamond, CritPt, AA-Omniscience, AA-LCR"),
+        "scrape_method": "AA pipeline via scripts/aa/orchestrate",
+        "intelligence_index_methodology": f"AA Intelligence Index v{index_version}",
         "models": models,
         "coverage": {
             "total": len(models),
@@ -322,6 +340,17 @@ def main() -> int:
     }
 
     atomic_write_json(args.output, out)
+    try:
+        from release_articles import build_changelog
+        build_changelog(
+            models,
+            index_version=index_version,
+            scraped_at=out["scraped_at"],
+            output_path=args.output.parent / "changelog.json",
+            allow_network=False,
+        )
+    except ImportError:
+        pass
     print(f"  Saved {args.output} ({args.output.stat().st_size} bytes, "
           f"{len(models)} models)")
     n_rich = out['coverage']['with_rich_metrics']

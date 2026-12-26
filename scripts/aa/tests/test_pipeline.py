@@ -183,5 +183,69 @@ def test_merge_preserves_provider_variants_for_same_model():
     assert {h["slug"] for h in merged[0]["hosts"]} == {"provider-a", "provider-b"}
 
 
+def test_rsc_initial_models_extract_normalize_and_reconcile():
+    from aa.orchestrate import merge_records
+    from aa.source_base import SourceResult
+    payload = '<div>' + json.dumps({
+        "initialModels": [{
+            "id": "uuid-helium-xhigh",
+            "release": {"slug": "gemini-helium", "name": "Gemini Helium"},
+            "name": "Gemini Helium (Xhigh)",
+            "shortName": "Gemini Helium (xhigh)",
+            "suffix": "Xhigh",
+            "isReasoning": True,
+            "isOpenWeights": False,
+            "deprecated": False,
+            "priceClass": "high",
+            "modelCreatorName": "Google",
+            "contextWindowTokens": 1000000,
+            "intelligenceIndex": 55.31,
+            "omniscience": 46.5,
+            "scores": {
+                "terminalbench-4-1": 0.6212,
+                "frontiercode-2-0": 0.4016,
+                "hle-diamond": 0.647,
+                "aa-briefcase": 1652.92,
+            },
+            "intelligenceIndexCostPerTask": 3.7984,
+            "intelligenceIndexTimePerTask": 726.1,
+            "price1mInputTokens": 1.5,
+            "price1mOutputTokens": 7.5,
+            "outputSpeed": 223.0,
+            "timeToFirstToken": 28.9,
+        }],
+    }, separators=(",", ":")) + '</div>'
+    models, _ = rsc_source._extract_initial_models(payload)
+    assert models and len(models) == 1
+    rec = rsc_source.normalize_initial_model(models[0], {
+        "source": "rsc", "intelligence_index_version": schema.EXPECTED_INDEX_VERSION,
+    })
+    assert rec["slug"] == "gemini-helium-xhigh"
+    assert rec["intelligence_index"] == 55.31
+    assert rec["benchmarks"]["terminalbench_4_1"] == 62.12
+    assert rec["benchmarks"]["frontiercode_2_0"] == 40.16
+    assert rec["benchmarks"]["hle_diamond"] == 64.7
+    # Non-fraction Elo score goes to raw_fields, not 0..100 benchmarks
+    assert rec["raw_fields"]["score:aa-briefcase"] == 1652.92
+    assert rec["cost_per_intelligence_task_usd"] == 3.7984
+
+    # UUID reconciliation onto official_api canonical slug prevents duplicates
+    api_rec = {
+        **schema.model_record_template(),
+        "slug": "gemini-helium", "orig_id": "uuid-helium-xhigh",
+        "name": "Gemini Helium (Xhigh)", "released": "2026-12-18",
+        "intelligence_index": 55,
+    }
+    merged = merge_records([
+        SourceResult("rsc", "0.3.0", "t", 100, [rec], healthy=True),
+        SourceResult("official_api", "0.1.0", "t", 100, [api_rec], healthy=True),
+    ])
+    assert len(merged) == 1
+    assert merged[0]["slug"] == "gemini-helium"
+    assert merged[0]["intelligence_index"] == 55.31
+    assert merged[0]["released"] == "2026-12-18"
+    assert merged[0]["benchmarks"]["terminalbench_4_1"] == 62.12
+
+
 if __name__ == "__main__":
     run_tests(globals(), "All pipeline tests passed.")

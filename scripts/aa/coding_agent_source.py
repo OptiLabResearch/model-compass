@@ -10,10 +10,64 @@ from urllib.request import Request, urlopen
 
 from .http import atomic_write_json
 from .observations import normalize_coding_agent_observation
+from .rsc_source import _extract_array
 
 URL = "https://artificialanalysis.ai/agents/coding-agents"
-PARSER_VERSION = "0.2.0"
+PARSER_VERSION = "0.3.0"
 MAX_BYTES = 8 * 1024 * 1024
+
+
+def parse_rsc(payload: str, *, fetched_at: str) -> list[dict]:
+    """Parse AA's modern RSC `rows` array from /agents/coding-agents."""
+    rows, _ = _extract_array(payload, "rows")
+    if not rows:
+        return []
+    result = []
+    for row in rows:
+        if not isinstance(row, dict) or row.get("indexScore") is None:
+            continue
+        label = str(row.get("displayLabel") or row.get("shortLabel") or "").strip()
+        if not label:
+            continue
+        mean = row.get("mean") if isinstance(row.get("mean"), dict) else {}
+        model = row.get("model") if isinstance(row.get("model"), dict) else {}
+        display = row.get("display") if isinstance(row.get("display"), dict) else {}
+        score = row.get("indexScore")
+        if isinstance(score, (int, float)) and not isinstance(score, bool):
+            score_pct = round(score * 100.0, 2) if 0 <= score <= 1 else round(score, 2)
+        else:
+            score_pct = None
+        tokens = {}
+        for dst, src in (
+            ("totalTokens", "totalTokens"),
+            ("inputTokens", "inputTokens"),
+            ("cachedInputTokens", "cacheTokens"),
+            ("outputTokens", "outputTokens"),
+            ("turns", "steps"),
+        ):
+            val = mean.get(src)
+            if isinstance(val, (int, float)) and not isinstance(val, bool):
+                tokens[dst] = round(val, 2)
+        item = {
+            "label": label,
+            "variant_id": label,
+            "source_labels": [label],
+            "agent_id": row.get("agentSlug") or row.get("agentName"),
+            "agent_name": row.get("agentName") or display.get("agent"),
+            "harness": row.get("harnessSlug") or row.get("agentSlug") or row.get("agentName"),
+            "model_name": display.get("model") or model.get("name"),
+            "configuration": model.get("suffix"),
+            "benchmark_suite": "Artificial Analysis Coding Agent Index",
+            "benchmark_version": "2.0",
+            "scores": {"coding_agent_index": score_pct},
+            "execution_time_seconds": round(mean["agentWallTimeSec"], 2) if isinstance(mean.get("agentWallTimeSec"), (int, float)) else None,
+            "cost_per_task_usd": round(mean["costUsd"], 4) if isinstance(mean.get("costUsd"), (int, float)) else None,
+            "tokens": tokens,
+            "cache_hit_rate": round(mean["cacheHitRate"], 4) if isinstance(mean.get("cacheHitRate"), (int, float)) else None,
+            "parser_version": PARSER_VERSION,
+        }
+        result.append(normalize_coding_agent_observation(item, fetched_at=fetched_at, source="artificial_analysis_coding_agents"))
+    return result
 
 
 def parse_datasets_rich(page: str, *, fetched_at: str) -> list[dict]:
@@ -93,6 +147,24 @@ def parse_datasets(page: str, *, fetched_at: str) -> list[dict]:
 
 def fetch(*, timeout: int = 30) -> dict:
     fetched_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # Prefer AA's modern RSC flight stream (no brittle JSON-LD dependency).
+    try:
+        rsc_req = Request(URL, headers={"User-Agent": "ModelCompass/3.0", "rsc": "1", "accept": "*/*"})
+        with urlopen(rsc_req, timeout=timeout) as response:
+            raw = response.read(MAX_BYTES + 1)
+        if len(raw) <= MAX_BYTES:
+            observations = parse_rsc(raw.decode("utf-8", "replace"), fetched_at=fetched_at)
+            if observations:
+                return {"version": 1, "parser_version": PARSER_VERSION, "generated_at": fetched_at,
+                        "source": "artificial_analysis_coding_agents", "source_url": URL,
+                        "methodology": "public RSC rows from /agents/coding-agents",
+                        "coverage": {"scope": "public_rsc", "complete_public_dataset": True,
+                                     "variants": len(observations),
+                                     "benchmark_version": max((o.get("benchmark_version") or "" for o in observations), default=None),
+                                     "note": "Parsed directly from AA public RSC rows payload."},
+                        "observation_count": len(observations), "observations": observations}
+    except Exception:
+        pass
     req = Request(URL, headers={"User-Agent": "ModelCompass/3.0"})
     with urlopen(req, timeout=timeout) as response:
         page = response.read(MAX_BYTES + 1)

@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import logging
 import math
+from collections import Counter
 from dataclasses import dataclass, field
 
 from . import schema
@@ -64,8 +65,8 @@ def run_sanity(records: list[dict], source: str,
 
     # duplicate slug check
     rep.rules_run += 1
-    slugs = [r.get("slug") for r in records if r.get("slug")]
-    dupes = {s for s in slugs if slugs.count(s) > 1}
+    slug_counts = Counter(r.get("slug") for r in records if r.get("slug"))
+    dupes = {s for s, count in slug_counts.items() if count > 1}
     if dupes:
         rep.failures.append(
             f"[{source}] duplicate slugs: {sorted(str(s) for s in dupes)[:10]}"

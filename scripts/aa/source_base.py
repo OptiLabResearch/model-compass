@@ -24,7 +24,7 @@ log = logging.getLogger("aa.pipeline")
 
 # Parser versions: bump when the extraction routine changes so stale artifacts
 # can be distinguished from fresh ones.
-RSC_PARSER_VERSION = "0.2.0"
+RSC_PARSER_VERSION = "0.3.0"
 API_PARSER_VERSION = "0.1.0"
 SNAPSHOT_PARSER_VERSION = "0.1.0"
 

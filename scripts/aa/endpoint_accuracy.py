@@ -11,11 +11,100 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 from .http import atomic_write_json
+from .rsc_source import _extract_array
 
 BASE = "https://artificialanalysis.ai"
-PARSER_VERSION = "0.4.0"
+PARSER_VERSION = "0.5.0"
 MAX_BYTES = 8 * 1024 * 1024
 DEFAULT_RETENTION_DAYS = 14
+
+_SIGNIFICANCE_MAP = {
+    "matches": "reference_consistent",
+    "below": "below_reference",
+    "above": "above_reference",
+}
+
+
+def parse_rsc(payload: str, *, source_url: str, fetched_at: str) -> dict:
+    """Parse AA's modern RSC `hostModels` array from /models/<slug>/providers."""
+    host_models, _ = _extract_array(payload, "hostModels")
+    if not host_models:
+        raise ValueError("Endpoint Accuracy RSC hostModels array not found")
+    model_match = re.search(r"/models/([^/]+)/providers", source_url)
+    model_slug = model_match.group(1) if model_match else None
+    observations = []
+    seen_ids: dict[str, int] = {}
+    for row in host_models:
+        if not isinstance(row, dict):
+            continue
+        ea = row.get("endpointAccuracy")
+        if not isinstance(ea, dict) or ea.get("compositeRelativeToReference") is None:
+            continue
+        host = row.get("host") if isinstance(row.get("host"), dict) else {}
+        base_provider = str(host.get("slug") or row.get("slug") or "").strip().lower()
+        if not base_provider:
+            continue
+        label = str(host.get("label") or host.get("name") or base_provider)
+        seen_ids[base_provider] = seen_ids.get(base_provider, 0) + 1
+        if seen_ids[base_provider] > 1:
+            provider_id = f"{base_provider}/{re.sub(r'[^a-z0-9]+', '-', label.lower()).strip('-')}"
+        else:
+            provider_id = base_provider
+        details = f"/providers/{base_provider}"
+        scores = {
+            "mid": float(ea["compositeRelativeToReference"]),
+            "lower": float(ea["ciLow"]) if isinstance(ea.get("ciLow"), (int, float)) else None,
+            "upper": float(ea["ciHigh"]) if isinstance(ea.get("ciHigh"), (int, float)) else None,
+        }
+        sig = str(ea.get("significance") or "").lower()
+        classification = _SIGNIFICANCE_MAP.get(sig, "unknown")
+        observations.append({
+            "observation_type": "endpoint_accuracy",
+            "source_model_id": model_slug,
+            "model_slug": model_slug,
+            "model_name": (row.get("model") or {}).get("name") or model_slug,
+            "provider_id": provider_id,
+            "provider_namespace": base_provider,
+            "provider_name": label,
+            "endpoint_id": details,
+            "identity_key": ":".join(str(x or "") for x in (model_slug, provider_id, details)),
+            "index_version": "1.0",
+            "accuracy": {
+                "mid": scores["mid"],
+                "as_reference_percent": scores["mid"],
+                "lower": scores["lower"],
+                "upper": scores["upper"],
+            },
+            "classification": classification,
+            "derived_classification": _derived_classification(scores) if classification == "unknown" else None,
+            "components": ea.get("evals") or {},
+            "output_tokens_per_task": None,
+            "repeat_counts": {},
+            "measurement_date": ea.get("lastRunDate"),
+            "reference": {},
+            "notes": ea.get("externalNote"),
+            "provenance": {
+                "source": "artificial_analysis_endpoint_accuracy",
+                "source_url": source_url,
+                "fetched_at": fetched_at,
+                "parser_version": PARSER_VERSION,
+                "point_in_time": True,
+            },
+        })
+    if not observations:
+        raise ValueError("Endpoint Accuracy RSC hostModels contained no measured endpoints")
+    return {
+        "version": 1, "parser_version": PARSER_VERSION, "generated_at": fetched_at,
+        "source": "artificial_analysis_endpoint_accuracy", "source_url": source_url,
+        "index_version": "1.0",
+        "coverage": {
+            "scope": "public_rsc", "models": 1, "endpoints": len(observations),
+            "measurement_dates": sorted({o["measurement_date"] for o in observations if o["measurement_date"]}),
+            "classification_values": sorted({o["classification"] for o in observations}),
+            "derived_classification_values": sorted({o["derived_classification"] for o in observations if o["derived_classification"]}),
+        },
+        "observation_count": len(observations), "observations": observations,
+    }
 
 
 def _jsonld(page: str) -> list[dict]:
@@ -128,6 +217,14 @@ def parse_page(page: str, *, source_url: str, fetched_at: str) -> dict:
 def fetch(model_slug: str, *, timeout: int = 30) -> dict:
     url = f"{BASE}/models/{model_slug}/providers"
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        rsc_req = Request(url, headers={"User-Agent": "ModelCompass/3.0", "rsc": "1", "accept": "*/*"})
+        with urlopen(rsc_req, timeout=timeout) as response:
+            raw = response.read(MAX_BYTES + 1)
+        if len(raw) <= MAX_BYTES:
+            return parse_rsc(raw.decode("utf-8", "replace"), source_url=url, fetched_at=stamp)
+    except Exception:
+        pass
     req = Request(url, headers={"User-Agent": "ModelCompass/3.0"})
     with urlopen(req, timeout=timeout) as response:
         page = response.read(MAX_BYTES + 1)

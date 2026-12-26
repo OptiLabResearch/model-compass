@@ -312,6 +312,7 @@ class SnapshotSource:
         self.force_refresh = force_refresh
         self.offline = offline
         self._cache_times: list[float] = []
+        self._changed: bool = False
 
     def _fetch_cached(self, url: str) -> dict:
         cache_path = self.cache_dir / f"snapshot_{disk_cache_key(url)}.json"
@@ -324,11 +325,16 @@ class SnapshotSource:
         if self.offline:
             raise RuntimeError(f"offline mode has no cached snapshot for {url}")
         payload, _response = fetch_json(url)
-        atomic_write_json(cache_path, payload)
+        existing = read_json(cache_path)
+        if existing != payload:
+            self._changed = True
+            atomic_write_json(cache_path, payload)
         return payload
 
     def fetch(self) -> SourceResult:
         now = datetime.now(timezone.utc)
+        self._cache_times = []
+        self._changed = False
         result = SourceResult(
             source=self.name, parser_version=SNAPSHOT_PARSER_VERSION,
             fetched_at=now.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -352,6 +358,7 @@ class SnapshotSource:
                     continue
                 models[rec["slug"]] = rec
             result.records = list(models.values())
+            is_cached = len(self._cache_times) >= 2
             result.meta = {
                 "source_url": llms_url,
                 "fetched_at": result.fetched_at,
@@ -360,17 +367,18 @@ class SnapshotSource:
                 "array_key": array_key,
                 "snapshot_date": latest.get("date"),
                 "skipped_entries": skipped,
-                "cached": len(self._cache_times) >= 2,
+                "cached": is_cached,
             }
             if self._cache_times:
                 cached_ts = min(self._cache_times)
                 result.fetched_at_ts = cached_ts
                 result.fetched_at = datetime.fromtimestamp(cached_ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            raw_path = self.cache_dir / f"snapshot_raw_{now.strftime('%Y%m%d_%H%M%S')}.json"
-            normalized_path = self.cache_dir / f"snapshot_normalized_{now.strftime('%Y%m%d_%H%M%S')}.json"
-            atomic_write_json(raw_path, payload)
-            atomic_write_json(normalized_path, result.records)
-            result.raw_path = str(raw_path)
+            if self._changed:
+                raw_path = self.cache_dir / f"snapshot_raw_{now.strftime('%Y%m%d_%H%M%S')}.json"
+                normalized_path = self.cache_dir / f"snapshot_normalized_{now.strftime('%Y%m%d_%H%M%S')}.json"
+                atomic_write_json(raw_path, payload)
+                atomic_write_json(normalized_path, result.records)
+                result.raw_path = str(raw_path)
             result.healthy = len(result.records) >= schema.MIN_MODELS_SNAPSHOT
             if not result.healthy:
                 result.errors.append(f"only {len(result.records)} models from snapshot (min {schema.MIN_MODELS_SNAPSHOT})")

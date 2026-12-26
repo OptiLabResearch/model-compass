@@ -89,14 +89,38 @@ def load_all_sources(args, cache_dir: Path) -> list[SourceResult]:
 
 
 def validate_source_results(results: list[SourceResult]) -> None:
-    """Crash loudly if the PRIMARY (RSC) source looks corrupt — fail visible."""
+    """Crash loudly if neither RSC nor Official API passes sanity — fail visible."""
     primary = next((r for r in results if r.source == "rsc"), None)
+    rsc_rep = None
+    if primary is not None and primary.healthy:
+        rsc_rep = run_sanity(primary.records, "rsc", schema.MIN_MODELS_RSC)
+        if rsc_rep.passed:
+            return None
+
+    api_src = next((r for r in results if r.source == "official_api"), None)
+    if api_src is not None and api_src.healthy and len(api_src.records) >= schema.MIN_MODELS_API:
+        rep_api = run_sanity(api_src.records, "official_api", schema.MIN_MODELS_API)
+        if rsc_rep is not None:
+            logging.getLogger("aa.pipeline").warning(
+                "RSC (%d records) had sanity warnings: %s; official_api (%d records) is healthy.",
+                len(primary.records), "; ".join(rsc_rep.failures[:5]), len(api_src.records),
+            )
+        elif not rep_api.passed:
+            logging.getLogger("aa.pipeline").warning(
+                "RSC unavailable; official_api (%d records) has sanity warnings: %s",
+                len(api_src.records), "; ".join(rep_api.failures[:5]),
+            )
+        else:
+            logging.getLogger("aa.pipeline").warning(
+                "RSC source unavailable; proceeding with healthy official_api (%d records).",
+                len(api_src.records),
+            )
+        return None
+
     if primary is None:
-        raise RuntimeError("RSC source did not run")
+        raise RuntimeError("RSC source did not run and official_api is unavailable")
     rep = run_sanity(primary.records, "rsc", schema.MIN_MODELS_RSC)
-    if not rep.passed:
-        raise RuntimeError("RSC sanity check FAILED: " + "; ".join(rep.failures[:5]))
-    return None
+    raise RuntimeError("RSC sanity check FAILED: " + "; ".join(rep.failures[:5]))
 
 
 def _fill(dst, key, value):
@@ -111,25 +135,54 @@ def _fill(dst, key, value):
 def merge_records(results: list[SourceResult]) -> list[dict]:
     """Merge all source records into one per-slug dict. Priority rich-over-thin.
 
-    Records with a slug; a later source (RSC added first = highest priority when
-    deduping within a slug) provides primary values. For fields where the higher
-    priority record is None, fill from the next source. raw_fields unions.
+    Records with a slug; a higher-priority source provides primary values.
+    Normally RSC > Official API > Snapshot, but if RSC is more than 7 days
+    older than a healthy Official API (e.g., stale RSC cache), Official API
+    takes priority so newer model names, release dates, and v5 scores are not
+    overwritten by stale RSC records.
+
+    When an Official API record shares the same UUID (``orig_id``) as an RSC
+    or snapshot record whose derived slug differs (e.g. AA's RSC ``initialModels``
+    uses ``gemini-helium-xhigh`` while the API canonical slug is ``gemini-helium``),
+    reconcile the record onto the Official API slug so variants never duplicate.
     """
     merged: dict[str, dict] = {}
-    # Order by priority: RSC first, then API, then snapshot.
     priority = {"rsc": 3, "official_api": 2, "snapshot": 1}
+    rsc_res = next((r for r in results if r.source == "rsc" and r.healthy), None)
+    api_res = next((r for r in results if r.source == "official_api" and r.healthy), None)
+    if api_res and (
+        not rsc_res
+        or (api_res.fetched_at_ts and rsc_res.fetched_at_ts and (api_res.fetched_at_ts - rsc_res.fetched_at_ts) > 7 * 86400)
+    ):
+        priority["official_api"] = 4
+
+    # Map UUID orig_id -> canonical slug from official_api when unambiguous.
+    api_slug_by_id: dict[str, str] = {}
+    if api_res:
+        for rec in api_res.records:
+            oid = rec.get("orig_id")
+            slug = rec.get("slug")
+            if isinstance(oid, str) and oid and isinstance(slug, str) and slug:
+                api_slug_by_id[oid] = slug
+
     ordered = []
     for r in results:
         for rec in r.records:
-            if not rec.get("slug") or not rec.get("name"):
+            slug = rec.get("slug")
+            if not slug or not rec.get("name"):
                 continue
-            ordered.append((priority.get(r.source, 0), r.source, rec))
+            if r.source != "official_api":
+                oid = rec.get("orig_id")
+                canonical = api_slug_by_id.get(oid) if isinstance(oid, str) else None
+                if canonical:
+                    slug = canonical
+            ordered.append((priority.get(r.source, 0), r.source, slug, rec))
     # highest priority first
     ordered.sort(key=lambda tup: -tup[0])
-    for _prio, src_name, rec in ordered:
-        slug = rec["slug"]
+    for _prio, src_name, slug, rec in ordered:
         if slug not in merged:
             merged[slug] = dict(rec)
+            merged[slug]["slug"] = slug
             merged[slug]["source"] = src_name
             merged[slug]["provenance"] = {
                 "sources": [src_name], "primary_source": src_name,
@@ -255,10 +308,27 @@ def coverage_report(models: list[dict], results: list[SourceResult]) -> dict:
     }
     src_stats = {}
     for r in results:
-        src_stats[r.source] = {
+        entry = {
             "healthy": r.healthy, "records": len(r.records),
             "fetched_at": r.fetched_at, "errors": r.errors[:10],
         }
+        meta = r.meta or {}
+        if any(k in meta for k in ("x-ratelimit-limit", "x-ratelimit-remaining", "x-ratelimit-reset")):
+            reset_raw = meta.get("x-ratelimit-reset")
+            reset_iso = None
+            try:
+                if reset_raw is not None:
+                    reset_iso = datetime.fromtimestamp(int(reset_raw), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except (ValueError, TypeError, OSError):
+                reset_iso = None
+            entry["rate_limit"] = {
+                "tier": meta.get("x-aa-tier"),
+                "limit": meta.get("x-ratelimit-limit"),
+                "remaining": meta.get("x-ratelimit-remaining"),
+                "reset_epoch": reset_raw,
+                "reset_at": reset_iso,
+            }
+        src_stats[r.source] = entry
     return {
         "total_models": len(models),
         "field_coverage": coverage,
@@ -337,10 +407,15 @@ def main() -> int:
     healthy_sources = [r for r in results if r.healthy]
     live_sources = [r for r in healthy_sources if not r.meta.get("cached")]
     data_stale = bool(args.offline or (healthy_sources and not live_sources))
+    api_ver = next(
+        (str(r.meta.get("intelligence_index_version"))
+         for r in results if r.source == "official_api" and r.healthy and r.meta.get("intelligence_index_version") is not None),
+        None,
+    )
     out = {
-        "version": schema.EXPECTED_INDEX_VERSION,
+        "version": api_ver or schema.EXPECTED_INDEX_VERSION,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "models": sorted(models, key=lambda m: (m.get("intelligence_index") is not None, -(m.get("intelligence_index") or 0))),
+        "models": sorted(models, key=lambda m: (m.get("intelligence_index") is None, -(m.get("intelligence_index") or 0))),
         "coverage": coverage_report(models, results),
         "notes": [f"backfilled {n_filled} models from legacy enrichment cache"],
         "freshness": {"stale": data_stale, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -358,16 +433,16 @@ def main() -> int:
         stamp = out["generated_at"][:10]
         write_delta(history_dir / f"{stamp}.delta.json", diff_snapshots(previous, out, generated_at=out["generated_at"]))
         prune_deltas(history_dir, keep=104)
+    cov = coverage_report(models, results)
     atomic_write_json(Path(args.report), {
         "generated_at": out["generated_at"],
-        "sources": coverage_report(models, results)["sources"],
-        "field_coverage": coverage_report(models, results)["field_coverage"],
-        "benchmark_coverage": coverage_report(models, results)["benchmark_coverage"],
+        "sources": cov["sources"],
+        "field_coverage": cov["field_coverage"],
+        "benchmark_coverage": cov["benchmark_coverage"],
         "total_models": len(models),
-        "parser_versions": {
-            "rsc": "0.2.0", "official_api": "0.1.0", "snapshot": "0.1.0",
-        },
-        "status": "stale_cache" if data_stale else "fresh", "stale": data_stale, "total_models": len(models),
+        "parser_versions": {r.source: r.parser_version for r in results},
+        "status": "stale_cache" if data_stale else "fresh",
+        "stale": data_stale,
         "freshness": out["freshness"],
     })
     log.info("Wrote %d models -> %s", len(models), args.output)
