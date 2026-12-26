@@ -44,6 +44,9 @@ jobs:
       - name: Build public site models.json from rich dataset
         run: python3 scripts/build_site_from_aa.py --as-of "${{ steps.refresh_date.outputs.date }}"
 
+      - name: Refresh latest model release changelog
+        run: python3 scripts/release_articles.py --refresh
+
       - name: Export dated history CSV
         run: python3 scripts/export_history_csv.py --date "${{ steps.refresh_date.outputs.date }}"
 
@@ -70,6 +73,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/data/models.json public/data/benchmarks.json \
+            public/data/changelog.json data/release_articles.json \
             data/enrichment_cache.json data/history/ \
             data/aa_models_v2.json data/aa_pipeline_report.json \
             data/openrouter_observations.json data/coding_agent_observations.json \
