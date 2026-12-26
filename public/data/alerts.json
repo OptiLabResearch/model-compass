@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T22:55:59Z",
+  "source_generated_at": "2026-12-26T22:39:30Z",
+  "summary": {
+    "pareto_intel_cpt_count": 18,
+    "pareto_tb41_cpt_count": 14,
+    "recent_release_count": 23,
+    "price_drop_count": 0,
+    "deprecation_count": 0
+  },
+  "pareto_frontier": {
+    "intelligence_vs_cost_per_task": [
+      {
+        "slug": "gpt-6-luna-low",
+        "name": "GPT-6 Luna (Low)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.0048,
+        "intelligence_index": 8.92,
+        "released": "2026-09-22"
+      },
+      {
+        "slug": "gpt-6-luna-medium",
+        "name": "GPT-6 Luna (Medium)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.0524,
+        "intelligence_index": 16.28,
+        "released": "2026-09-22"
+      },
+      {
+        "slug": "muse-ember-1-1-high",
+        "name": "Muse Ember 1.1 (High)",
+        "creator": "Meta",
+        "cost_per_task": 0.066,
+        "intelligence_index": 33.79,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "muse-ember-1-1-xhigh",
+        "name": "Muse Ember 1.1 (Xhigh)",
+        "creator": "Meta",
+        "cost_per_task": 0.08,
+        "intelligence_index": 35.7,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (Max)",
+        "creator": "Meta",
+        "cost_per_task": 0.0932,
+        "intelligence_index": 37.37,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "gpt-6-1-terra-high",
+        "name": "GPT-6.1 Terra (High)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.3121,
+        "intelligence_index": 37.93,
+        "released": "2026-10-26"
+      },
+      {
+        "slug": "gpt-6-3-astra-low",
+        "name": "GPT-6.3 Astra (Low)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.4077,
+        "intelligence_index": 38.63,
+        "released": "2026-12-11"
+      },
+      {
+        "slug": "gpt-6-1-terra-xhigh",
+        "name": "GPT-6.1 Terra (Xhigh)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.4592,
+        "intelligence_index": 41.07,
+        "released": "2026-10-26"
+      },
+      {
+        "slug": "gpt-6-2-sol-medium",
+        "name": "GPT-6.2 Sol (Medium)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.4736,
+        "intelligence_index": 47.89,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol (High)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.6483,
+        "intelligence_index": 51.06,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol (Xhigh)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.7326,
+        "intelligence_index": 51.79,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (Max)",
+        "creator": "OpenAI",
+        "cost_per_task": 1.1421,
+        "intelligence_index": 53.81,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "claude-sonnet-5-6-high",
+        "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 1.4246,
+        "intelligence_index": 54.25,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-low",
+        "name": "Claude Opus 5.6 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 1.4432,
+        "intelligence_index": 58.71,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-medium",
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 1.6224,
+        "intelligence_index": 58.91,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-high",
+        "name": "Claude Opus 5.6 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 2.1985,
+        "intelligence_index": 61.2,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-xhigh",
+        "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 3.4765,
+        "intelligence_index": 62.06,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6",
+        "name": "Claude Opus 5.6 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 11.5357,
+        "intelligence_index": 65.23,
+        "released": "2026-12-21"
+      }
+    ],
+    "terminalbench_4_1_vs_cost_per_task": [
+      {
+        "slug": "gpt-6-luna-low",
+        "name": "GPT-6 Luna (Low)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.0048,
+        "terminalbench_4_1": 0.0,
+        "released": "2026-09-22"
+      },
+      {
+        "slug": "gpt-6-luna-medium",
+        "name": "GPT-6 Luna (Medium)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.0524,
+        "terminalbench_4_1": 2.53,
+        "released": "2026-09-22"
+      },
+      {
+        "slug": "muse-ember-1-1-high",
+        "name": "Muse Ember 1.1 (High)",
+        "creator": "Meta",
+        "cost_per_task": 0.066,
+        "terminalbench_4_1": 41.92,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "muse-ember-1-1-xhigh",
+        "name": "Muse Ember 1.1 (Xhigh)",
+        "creator": "Meta",
+        "cost_per_task": 0.08,
+        "terminalbench_4_1": 45.45,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (Max)",
+        "creator": "Meta",
+        "cost_per_task": 0.0932,
+        "terminalbench_4_1": 54.04,
+        "released": "2026-12-08"
+      },
+      {
+        "slug": "gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol (High)",
+        "creator": "OpenAI",
+        "cost_per_task": 0.6483,
+        "terminalbench_4_1": 58.08,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (Max)",
+        "creator": "OpenAI",
+        "cost_per_task": 1.1421,
+        "terminalbench_4_1": 60.1,
+        "released": "2026-11-17"
+      },
+      {
+        "slug": "gpt-6-3-astra-medium",
+        "name": "GPT-6.3 Astra (Medium)",
+        "creator": "OpenAI",
+        "cost_per_task": 1.2046,
+        "terminalbench_4_1": 60.61,
+        "released": "2026-12-11"
+      },
+      {
+        "slug": "claude-opus-5-6-low",
+        "name": "Claude Opus 5.6 (Low, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 1.4432,
+        "terminalbench_4_1": 64.65,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-medium",
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 1.6224,
+        "terminalbench_4_1": 66.16,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-high",
+        "name": "Claude Opus 5.6 (High, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 2.1985,
+        "terminalbench_4_1": 67.68,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "claude-opus-5-6-xhigh",
+        "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 3.4765,
+        "terminalbench_4_1": 68.69,
+        "released": "2026-12-21"
+      },
+      {
+        "slug": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro (Max)",
+        "creator": "Kimi",
+        "cost_per_task": 4.5529,
+        "terminalbench_4_1": 69.19,
+        "released": "2026-10-23"
+      },
+      {
+        "slug": "claude-opus-5-6",
+        "name": "Claude Opus 5.6 (Max, Default Fallback)",
+        "creator": "Anthropic",
+        "cost_per_task": 11.5357,
+        "terminalbench_4_1": 73.74,
+        "released": "2026-12-21"
+      }
+    ]
+  },
+  "recent_releases": [
+    {
+      "slug": "ling-3-3-flash",
+      "name": "Ling 3.3 Flash",
+      "creator": "InclusionAI",
+      "released": "2026-12-25",
+      "intelligence_index": 41.1,
+      "terminalbench_4_1": 61.11,
+      "cost_per_task_usd": null
+    },
+    {
+      "slug": "dfs-flash1",
+      "name": "dfs-flash1",
+      "creator": "depthfirst",
+      "released": "2026-12-22",
+      "intelligence_index": null,
+      "terminalbench_4_1": null,
+      "cost_per_task_usd": null
+    },
+    {
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 65.23,
+      "terminalbench_4_1": 73.74,
+      "cost_per_task_usd": 11.5357
+    },
+    {
+      "slug": "claude-opus-5-6-xhigh",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 62.06,
+      "terminalbench_4_1": 68.69,
+      "cost_per_task_usd": 3.4765
+    },
+    {
+      "slug": "claude-opus-5-6-high",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 61.2,
+      "terminalbench_4_1": 67.68,
+      "cost_per_task_usd": 2.1985
+    },
+    {
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 59.31,
+      "terminalbench_4_1": 62.63,
+      "cost_per_task_usd": 7.9618
+    },
+    {
+      "slug": "claude-opus-5-6-medium",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 58.91,
+      "terminalbench_4_1": 66.16,
+      "cost_per_task_usd": 1.6224
+    },
+    {
+      "slug": "claude-opus-5-6-low",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 58.71,
+      "terminalbench_4_1": 64.65,
+      "cost_per_task_usd": 1.4432
+    },
+    {
+      "slug": "claude-sonnet-5-6-xhigh",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 57.4,
+      "terminalbench_4_1": 61.62,
+      "cost_per_task_usd": 2.8417
+    },
+    {
+      "slug": "claude-sonnet-5-6-high",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 54.25,
+      "terminalbench_4_1": 57.07,
+      "cost_per_task_usd": 1.4246
+    },
+    {
+      "slug": "claude-sonnet-5-6-medium",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 49.07,
+      "terminalbench_4_1": 52.02,
+      "cost_per_task_usd": 0.741
+    },
+    {
+      "slug": "claude-sonnet-5-6-low",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "creator": "Anthropic",
+      "released": "2026-12-21",
+      "intelligence_index": 45.92,
+      "terminalbench_4_1": 45.96,
+      "cost_per_task_usd": 0.5562
+    },
+    {
+      "slug": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash (Max)",
+      "creator": "Kimi",
+      "released": "2026-12-21",
+      "intelligence_index": 43.65,
+      "terminalbench_4_1": 58.59,
+      "cost_per_task_usd": 1.6389
+    },
+    {
+      "slug": "subq-savant-1-5",
+      "name": "SubQ Savant 1.5",
+      "creator": "Subquadratic",
+      "released": "2026-12-21",
+      "intelligence_index": 37.52,
+      "terminalbench_4_1": 46.97,
+      "cost_per_task_usd": 0.9188
+    },
+    {
+      "slug": "gemini-helium",
+      "name": "Gemini Helium (Xhigh)",
+      "creator": "Google",
+      "released": "2026-12-18",
+      "intelligence_index": 55.31,
+      "terminalbench_4_1": 62.12,
+      "cost_per_task_usd": 3.7984
+    },
+    {
+      "slug": "gemini-helium-high",
+      "name": "Gemini Helium (High)",
+      "creator": "Google",
+      "released": "2026-12-18",
+      "intelligence_index": 50.08,
+      "terminalbench_4_1": 58.59,
+      "cost_per_task_usd": 2.2512
+    },
+    {
+      "slug": "gemini-helium-medium",
+      "name": "Gemini Helium (Medium)",
+      "creator": "Google",
+      "released": "2026-12-18",
+      "intelligence_index": 39.92,
+      "terminalbench_4_1": 39.39,
+      "cost_per_task_usd": 0.909
+    },
+    {
+      "slug": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "creator": "Meta",
+      "released": "2026-12-18",
+      "intelligence_index": 30.96,
+      "terminalbench_4_1": 34.85,
+      "cost_per_task_usd": 2.7712
+    },
+    {
+      "slug": "gemini-helium-low",
+      "name": "Gemini Helium (Low)",
+      "creator": "Google",
+      "released": "2026-12-18",
+      "intelligence_index": 25.11,
+      "terminalbench_4_1": 9.6,
+      "cost_per_task_usd": 0.2093
+    },
+    {
+      "slug": "gemini-helium-minimal",
+      "name": "Gemini Helium (Minimal)",
+      "creator": "Google",
+      "released": "2026-12-18",
+      "intelligence_index": 20.88,
+      "terminalbench_4_1": 7.07,
+      "cost_per_task_usd": 0.1499
+    }
+  ],
+  "price_drops": [],
+  "deprecations": []
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://models.optiqo.dev/data/schema/models.schema.json",
+  "title": "Model Compass Public Dataset",
+  "type": "object",
+  "required": [
+    "version",
+    "scraped_at",
+    "models"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "intelligence_index_version": {
+      "type": "string"
+    },
+    "scraped_at": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "name",
+          "aa_url"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,199}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "creator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "released": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "aa_url": {
+            "type": "string"
+          },
+          "is_open_weights": {
+            "type": "boolean"
+          },
+          "is_reasoning": {
+            "type": "boolean"
+          },
+          "context_tokens": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "pricing_per_m_tokens": {
+            "type": "object",
+            "properties": {
+              "input": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "output": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "blended_3_1": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "cache_hit": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "cache_write": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          },
+          "cost_per_intelligence_task": {
+            "type": "object",
+            "properties": {
+              "total": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          },
+          "composite": {
+            "type": "object"
+          },
+          "benchmarks": {
+            "type": "object"
+          },
+          "performance": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
