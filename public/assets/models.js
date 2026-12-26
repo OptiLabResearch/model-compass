@@ -67,6 +67,89 @@ if (creatorBtn && creatorMenu) {
     }
   });
 
+/* Column visibility dropdown */
+var colBtn = document.getElementById('col-btn'),
+    colMenu = document.getElementById('col-menu'),
+    colBtnLabel = document.getElementById('col-btn-label'),
+    colAllCb = document.getElementById('col-all'),
+    colCbs = document.querySelectorAll('.col-cb');
+var COL_STORAGE_KEY = 'mc-hidden-cols-v1';
+var DEFAULT_HIDDEN_COLS = [13, 14]; // Legal, Healthcare
+
+function getHiddenCols() {
+  try {
+    var saved = localStorage.getItem(COL_STORAGE_KEY);
+    if (saved !== null) {
+      var parsed = JSON.parse(saved);
+      if (Array.isArray(parsed)) return new Set(parsed.map(Number));
+    }
+  } catch (_) {}
+  return new Set(DEFAULT_HIDDEN_COLS);
+}
+
+function saveHiddenCols(hiddenSet) {
+  try {
+    localStorage.setItem(COL_STORAGE_KEY, JSON.stringify(Array.from(hiddenSet)));
+  } catch (_) {}
+}
+
+function applyColumnVisibility() {
+  var hiddenSet = getHiddenCols();
+  colCbs.forEach(function (cb) {
+    var idx = Number(cb.dataset.colIdx);
+    cb.checked = !hiddenSet.has(idx);
+  });
+  if (colAllCb) colAllCb.checked = hiddenSet.size === 0;
+  if (colBtnLabel) {
+    var vis = colCbs.length - hiddenSet.size;
+    colBtnLabel.textContent = hiddenSet.size > 0 ? ('Columns (' + vis + '/' + colCbs.length + ')') : 'Columns';
+  }
+  var tableEl = document.getElementById('t');
+  if (!tableEl) return;
+  tableEl.querySelectorAll('tr').forEach(function (tr) {
+    for (var i = 0; i < tr.children.length; i++) {
+      var isHidden = hiddenSet.has(i);
+      tr.children[i].classList.toggle('col-hidden', isHidden);
+      tr.children[i].hidden = isHidden;
+    }
+  });
+}
+
+if (colBtn && colMenu) {
+  colBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var isOpen = !colMenu.hidden;
+    colMenu.hidden = isOpen;
+    colBtn.parentElement.classList.toggle('open', !isOpen);
+    colBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.addEventListener('click', function (e) {
+    if (!colMenu.contains(e.target) && !colBtn.contains(e.target)) {
+      colMenu.hidden = true;
+      colBtn.parentElement.classList.remove('open');
+      colBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  if (colAllCb) {
+    colAllCb.addEventListener('change', function () {
+      var next = colAllCb.checked ? new Set() : new Set(DEFAULT_HIDDEN_COLS);
+      saveHiddenCols(next);
+      applyColumnVisibility();
+    });
+  }
+  colCbs.forEach(function (cb) {
+    cb.addEventListener('change', function () {
+      var hiddenSet = getHiddenCols();
+      var idx = Number(cb.dataset.colIdx);
+      if (cb.checked) hiddenSet.delete(idx);
+      else hiddenSet.add(idx);
+      saveHiddenCols(hiddenSet);
+      applyColumnVisibility();
+    });
+  });
+  applyColumnVisibility();
+}
+
   if (creatorAllCb) {
     creatorAllCb.addEventListener('change', function () {
       if (creatorAllCb.checked) {
@@ -217,16 +300,16 @@ document.getElementById('reset').addEventListener('click',()=>{
   applyFilter();
 });
 
-/* Presets */
+/* Presets (each tuned to return top 5 models) */
 var presetConfigs=[
-  {id:'best-overall',filters:{'blend_3to1_$/M':{min:0.1},intelligence:{min:58.89}},sortStat:'intelligence',sortLabel:'Intelligence',sortAsc:false},
-  {id:'best-value',filters:{'blend_3to1_$/M':{min:0.1,max:1},intelligence:{min:41.2}},sortStat:'intelligence',sortLabel:'Intelligence',sortAsc:false},
-  {id:'coding',filters:{'blend_3to1_$/M':{min:0.1},coding:{min:77}},sortStat:'coding',sortLabel:'Coding',sortAsc:false},
-  {id:'coding-value',filters:{'blend_3to1_$/M':{min:0.1,max:1},coding:{min:58.8},'non_halluc_%':{min:0}},sortStat:'coding',sortLabel:'Coding',sortAsc:false},
-  {id:'reasoning',filters:{'blend_3to1_$/M':{min:0.1},intelligence:{max:59},'gpqa_%':{min:93.5}},sortStat:'gpqa_%',sortLabel:'GPQA %',sortAsc:false},
-  {id:'life-advice',filters:{'blend_3to1_$/M':{min:0.1},intelligence:{min:40},'non_halluc_%':{min:70}},sortStat:'non_halluc_%',sortLabel:'Non-halluc %',sortAsc:false},
-  {id:'cheapest',filters:{'blend_3to1_$/M':{min:0.15,max:0.25},intelligence:{min:30}},sortStat:'blend_3to1_$/M',sortLabel:'Blended',sortAsc:true},
-  {id:'agentic',filters:{'blend_3to1_$/M':{min:0.1},agentic:{min:47.38}},sortStat:'agentic',sortLabel:'Agentic',sortAsc:false}
+  {id:'best-overall',filters:{'blend_3to1_$/M':{min:0.01},intelligence:{min:59},engineering:{min:62},speed_tps:{min:55}},sortStat:'intelligence',sortLabel:'Intelligence',sortAsc:false},
+  {id:'best-value',filters:{'blend_3to1_$/M':{min:0.05,max:1.5},intelligence:{min:41},speed_tps:{min:79}},sortStat:'intelligence',sortLabel:'Intelligence',sortAsc:false},
+  {id:'coding',filters:{'blend_3to1_$/M':{min:0.01},engineering:{min:63},speed_tps:{min:55}},sortStat:'engineering',sortLabel:'Engineering',sortAsc:false},
+  {id:'coding-value',filters:{'blend_3to1_$/M':{min:0.05,max:1.5},engineering:{min:40},speed_tps:{min:82}},sortStat:'engineering',sortLabel:'Engineering',sortAsc:false},
+  {id:'reasoning',filters:{'blend_3to1_$/M':{min:0.01},economics:{min:65},speed_tps:{min:55}},sortStat:'economics',sortLabel:'Economics',sortAsc:false},
+  {id:'life-advice',filters:{'blend_3to1_$/M':{min:0.01},healthcare:{min:56},speed_tps:{min:56}},sortStat:'healthcare',sortLabel:'Healthcare',sortAsc:false},
+  {id:'cheapest',filters:{'blend_3to1_$/M':{min:0.01,max:0.25},intelligence:{min:34}},sortStat:'intelligence',sortLabel:'Intelligence',sortAsc:false},
+  {id:'agentic',filters:{'blend_3to1_$/M':{min:0.01},strategy_and_ops:{min:65},engineering:{min:61},speed_tps:{min:55}},sortStat:'strategy_and_ops',sortLabel:'Strategy & Ops',sortAsc:false}
 ];
 
 function sortForPreset(cfg){
@@ -570,23 +653,14 @@ function buildRow(m, rank){
     cell('in_$/M', p.input, true)+
     cell('out_$/M', p.output, true)+
     cell('blend_3to1_$/M', p.blended_3_1, true)+
+    cell('cache_hit_$/M', p.cache_hit, true)+
     cell('intelligence', c.intelligence_index_v4_1)+
-    cell('coding', c.coding_index)+
-    cell('agentic', c.agentic_index)+
-    cell('omniscience', c.omniscience_index)+
-    cell('gpqa_%', b.gpqa_diamond)+
-    cell('hle_%', b.hle)+
-    cell('critpt_%', b.critpt)+
-    cell('non_halluc_%', b.omniscience_non_halluc)+
-    cell('ifbench_%', b.ifbench)+
-    cell('lcr_%', b.lcr)+
-    cell('tau2_%', b.tau2_bench)+
-    cell('tau_banking_%', b.tau3_banking)+
-    cell('gdpval_%', b.gdpval_v2)+
-    cell('terminalbench_hard_%', b.terminalbench_hard)+
-    cell('terminalbench_v2_1_%', b.terminalbench_v2_1)+
-    cell('scicode_%', b.scicode)+
-    cell('mmmu_pro_%', b.mmmu_pro)+
+    cell('engineering', c.engineering_index)+
+    cell('strategy_and_ops', c.strategy_and_ops_index)+
+    cell('finance', c.finance_index)+
+    cell('economics', c.economics_index)+
+    cell('legal', c.legal_index)+
+    cell('healthcare', c.healthcare_index)+
     cell('speed_tps', perf.output_speed_tps)+
     cell('ttft_s', perf.ttft_seconds_total, true)+
     cell('ttfa_s', perf.ttft_seconds_answer, true)+
@@ -609,25 +683,73 @@ if(checkAll){
   });
 }
 
-async function loadModels(){
+var loadedScrapedAt = null;
+var lastCheckAt = 0;
+
+function renderChangelog(payload){
+  var list = document.getElementById('changelog-list');
+  var meta = document.getElementById('changelog-meta');
+  if(!list) return;
+  var releases = (payload && Array.isArray(payload.releases)) ? payload.releases.slice(0, 10) : [];
+  if(meta && payload && payload.intelligence_index_version){
+    meta.textContent = 'AA Index v' + payload.intelligence_index_version;
+  }
+  if(!releases.length){
+    list.innerHTML = '<li class="changelog-item"><span class="changelog-creator">No recent release entries available.</span></li>';
+    return;
+  }
+  list.innerHTML = releases.map(function(r){
+    var aaHref = safeHref(r.aa_url, 'https://artificialanalysis.ai/models/' + encodeURIComponent(r.slug || ''));
+    var artHref = r.article_url ? safeHref(r.article_url, '') : '';
+    var showArt = artHref && artHref !== aaHref;
+    var scoreHtml = (r.intelligence_index !== null && r.intelligence_index !== undefined)
+      ? '<span class="changelog-badge" title="AA Intelligence Index">Intel ' + esc(Math.round(r.intelligence_index)) + '</span>'
+      : '';
+    var priceHtml = (r.blended_3_1 !== null && r.blended_3_1 !== undefined)
+      ? '<span class="changelog-creator">$' + esc(Number(r.blended_3_1).toFixed(2)) + '/M</span>'
+      : '';
+    var artLinkHtml = showArt
+      ? '<a href="' + esc(artHref) + '" target="_blank" rel="noopener noreferrer" title="' + esc(r.article_title || 'Release article') + '">Article ↗</a>'
+      : '';
+    return '<li class="changelog-item">' +
+      '<div class="changelog-main">' +
+        '<span class="changelog-date">' + esc(r.released || '—') + '</span>' +
+        '<span class="changelog-name">' + esc(r.name || r.slug || '') + '</span>' +
+        '<span class="changelog-creator">' + esc(r.creator || '') + '</span>' +
+        scoreHtml + priceHtml +
+      '</div>' +
+      '<div class="changelog-links">' +
+        artLinkHtml +
+        '<a href="' + esc(aaHref) + '" target="_blank" rel="noopener noreferrer">AA Benchmark ↗</a>' +
+      '</div>' +
+    '</li>';
+  }).join('\n');
+}
+
+async function loadChangelog(){
   try{
-    const res=await fetch('data/models.json', {credentials:'same-origin'});
-    if(!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data=await res.json();
-    if(!data || !Array.isArray(data.models)) throw new Error('Invalid models payload');
-    if(data.models.length>5000) throw new Error('Models payload exceeds safe display limit');
-    const models=data.models.slice().sort((a,b)=>
-      ((b.composite||{}).intelligence_index_v4_1||0)-((a.composite||{}).intelligence_index_v4_1||0));
-    tbody.innerHTML=models.map((m, i)=>buildRow(m, i+1)).join('\n');
+    var res = await fetch('data/changelog.json', {credentials:'same-origin', cache:'no-cache'});
+    if(!res.ok) return;
+    var payload = await res.json();
+    renderChangelog(payload);
+  }catch(_){}
+}
 
-    if(data.scraped_at && window.ModelCompassNav){
-      ModelCompassNav.checkStaleness(data.scraped_at);
-    }
-    bindCheckboxEvents();
+function renderModelsTable(data, isRefresh){
+  const models=data.models.slice().sort((a,b)=>
+    ((b.composite||{}).intelligence_index_v4_1||0)-((a.composite||{}).intelligence_index_v4_1||0));
+  tbody.innerHTML=models.map((m, i)=>buildRow(m, i+1)).join('\n');
 
-    sortI = 7;
+  if(data.scraped_at && window.ModelCompassNav){
+    ModelCompassNav.checkStaleness(data.scraped_at);
+  }
+  bindCheckboxEvents();
+  applyColumnVisibility();
+
+  if(!isRefresh){
+    sortI = 8;
     sortAsc = false;
-    var intelTh = document.querySelector('th[data-i="7"]');
+    var intelTh = document.querySelector('th[data-i="8"]');
     if(intelTh){
       document.querySelectorAll('th').forEach(function(h){
         h.classList.remove('sorted');
@@ -649,9 +771,42 @@ async function loadModels(){
       sortStateEl.appendChild(b);
       sortStateEl.appendChild(document.createTextNode(' ↓'));
     }
+  } else {
+    applyFilter();
+  }
+}
+
+async function loadModels(isRefresh){
+  try{
+    const res=await fetch('data/models.json', {credentials:'same-origin', cache:'no-cache'});
+    if(!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data=await res.json();
+    if(!data || !Array.isArray(data.models)) throw new Error('Invalid models payload');
+    if(data.models.length>5000) throw new Error('Models payload exceeds safe display limit');
+    if(isRefresh && loadedScrapedAt && data.scraped_at === loadedScrapedAt){
+      return;
+    }
+    loadedScrapedAt = data.scraped_at || null;
+    renderModelsTable(data, Boolean(isRefresh));
+    await loadChangelog();
   }catch(e){
     console.error('Could not load data/models.json:', e);
   }
+}
+
+function scheduleAutoRefresh(){
+  setInterval(function(){
+    if(!document.hidden){
+      lastCheckAt = Date.now();
+      loadModels(true);
+    }
+  }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden && Date.now() - lastCheckAt > 60 * 1000){
+      lastCheckAt = Date.now();
+      loadModels(true);
+    }
+  });
 }
 
 function resetAllFilterInputs(){
@@ -666,4 +821,5 @@ function resetAllFilterInputs(){
 
 loadModels().then(()=>{
   if(location.hash) applyHashState(); else { resetAllFilterInputs(); applyFilter(); }
+  scheduleAutoRefresh();
 });

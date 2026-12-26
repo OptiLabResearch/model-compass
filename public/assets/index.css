@@ -113,6 +113,23 @@ td.empty-data{opacity:0.25}
   white-space:normal;width:280px;box-shadow:var(--shadow-md);z-index:9999;
   display:none}
 
+.col-hidden{display:none !important}
+@media (min-width:1024px){
+  html,body{height:100dvh;overflow:hidden}
+  body{display:flex;flex-direction:column;padding-bottom:0 !important}
+  .page{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding-bottom:8px !important}
+  header{flex:0 0 auto;margin-bottom:10px}
+  .layout{flex:1 1 auto;min-height:0;align-items:stretch}
+  aside.filters{position:static;max-height:100%;overflow-y:auto}
+  main{display:flex;flex-direction:column;min-height:0}
+  .table-caption{flex:0 0 auto}
+  .table-card{flex:0 1 auto;min-height:0;display:flex;flex-direction:column}
+  .table-card>.scroll{flex:1 1 auto;min-height:0;max-height:min(520px, calc(100dvh - 285px));overflow:auto}
+  #site-footer{flex:0 0 auto;padding:8px 16px}
+}
+@media (min-width:1441px){
+  .table-card>.scroll{max-height:min(640px, calc(100dvh - 285px))}
+}
 @media (max-width:800px){
   .layout{flex-direction:column}
   aside.filters{position:static;flex:1 1 auto;width:100%;max-height:none;padding:12px 14px}
@@ -168,3 +185,19 @@ td.empty-data{opacity:0.25}
 .page-staleness-banner{margin:10px 0 12px}
 .model-link{color:var(--accent);text-decoration:none}
 .model-link:hover{text-decoration:underline}
+
+.changelog-card{margin-top:16px;padding:16px 18px}
+.changelog-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.changelog-header h2{margin:0;font-size:15px;font-weight:700;color:var(--text)}
+.changelog-sub{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.changelog-meta{font-size:11px;color:var(--muted)}
+.changelog-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.changelog-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px;border:1px solid var(--border);border-radius:var(--r-sm);background:var(--surface-2, var(--bg));flex-wrap:wrap}
+.changelog-main{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.changelog-date{font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted);background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:2px 6px}
+.changelog-name{font-weight:600;font-size:13px;color:var(--text)}
+.changelog-creator{font-size:12px;color:var(--muted)}
+.changelog-badge{font-size:11px;font-weight:600;padding:2px 6px;border-radius:4px;background:var(--accent-bg);color:var(--accent)}
+.changelog-links{display:flex;align-items:center;gap:10px;font-size:12px;flex-shrink:0}
+.changelog-links a{color:var(--accent);text-decoration:none;font-weight:500}
+.changelog-links a:hover{text-decoration:underline}

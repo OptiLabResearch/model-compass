@@ -23,8 +23,8 @@
 <meta name="twitter:image:alt" content="AI Models Compass model comparison dashboard">
 <script src="assets/theme-init.js"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=4">
-<link rel="stylesheet" href="assets/style.css?v=10">
-<link rel="stylesheet" href="assets/index.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
+<link rel="stylesheet" href="assets/index.css?v=11">
 </head>
 <body>
 <div id="site-nav"></div>
@@ -71,6 +71,33 @@
       <label for="from" class="date-label">From</label>
       <input id="from" name="from" type="date" class="date-input">
     </div>
+    <div class="creator-dropdown-wrap" id="col-dropdown">
+      <button type="button" class="creator-btn" id="col-btn" aria-expanded="false" aria-haspopup="listbox">
+        <span id="col-btn-label">Columns</span>
+        <span class="arrow">▾</span>
+      </button>
+      <div class="creator-menu" id="col-menu" role="listbox" aria-label="Visible columns" hidden>
+        <label class="creator-opt" for="col-all"><input type="checkbox" id="col-all"> Show All</label>
+        <div class="creator-divider"></div>
+        <label class="creator-opt" for="col-toggle-2"><input type="checkbox" class="col-cb" data-col-idx="2" id="col-toggle-2" checked> Creator</label>
+        <label class="creator-opt" for="col-toggle-3"><input type="checkbox" class="col-cb" data-col-idx="3" id="col-toggle-3" checked> Released</label>
+        <label class="creator-opt" for="col-toggle-4"><input type="checkbox" class="col-cb" data-col-idx="4" id="col-toggle-4" checked> In $/M</label>
+        <label class="creator-opt" for="col-toggle-5"><input type="checkbox" class="col-cb" data-col-idx="5" id="col-toggle-5" checked> Out $/M</label>
+        <label class="creator-opt" for="col-toggle-6"><input type="checkbox" class="col-cb" data-col-idx="6" id="col-toggle-6" checked> Blended</label>
+        <label class="creator-opt" for="col-toggle-7"><input type="checkbox" class="col-cb" data-col-idx="7" id="col-toggle-7" checked> Cache Hit</label>
+        <label class="creator-opt" for="col-toggle-8"><input type="checkbox" class="col-cb" data-col-idx="8" id="col-toggle-8" checked> Intelligence</label>
+        <label class="creator-opt" for="col-toggle-9"><input type="checkbox" class="col-cb" data-col-idx="9" id="col-toggle-9" checked> Engineering</label>
+        <label class="creator-opt" for="col-toggle-10"><input type="checkbox" class="col-cb" data-col-idx="10" id="col-toggle-10" checked> Strategy &amp; Ops</label>
+        <label class="creator-opt" for="col-toggle-11"><input type="checkbox" class="col-cb" data-col-idx="11" id="col-toggle-11" checked> Finance</label>
+        <label class="creator-opt" for="col-toggle-12"><input type="checkbox" class="col-cb" data-col-idx="12" id="col-toggle-12" checked> Economics</label>
+        <label class="creator-opt" for="col-toggle-13"><input type="checkbox" class="col-cb" data-col-idx="13" id="col-toggle-13"> Legal</label>
+        <label class="creator-opt" for="col-toggle-14"><input type="checkbox" class="col-cb" data-col-idx="14" id="col-toggle-14"> Healthcare</label>
+        <label class="creator-opt" for="col-toggle-15"><input type="checkbox" class="col-cb" data-col-idx="15" id="col-toggle-15" checked> Spd t/s</label>
+        <label class="creator-opt" for="col-toggle-16"><input type="checkbox" class="col-cb" data-col-idx="16" id="col-toggle-16" checked> TTFT s</label>
+        <label class="creator-opt" for="col-toggle-17"><input type="checkbox" class="col-cb" data-col-idx="17" id="col-toggle-17" checked> TTFA s</label>
+        <label class="creator-opt" for="col-toggle-18"><input type="checkbox" class="col-cb" data-col-idx="18" id="col-toggle-18" checked> Slug</label>
+      </div>
+    </div>
   </div>
 </header>
 <div class="layout">
@@ -90,35 +117,16 @@
       <div class="filter-row" data-stat="in_$/M"><label for="filter-in_M-min">Input</label><input type="number" class="num-filter" id="filter-in_M-min" name="filter-in_M-min" data-stat="in_$/M" data-bound="min" placeholder="min" step="any" aria-label="Input cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-in_M-max" name="filter-in_M-max" data-stat="in_$/M" data-bound="max" placeholder="max" step="any" aria-label="Input cost max"></div>
       <div class="filter-row" data-stat="out_$/M"><label for="filter-out_M-min">Output</label><input type="number" class="num-filter" id="filter-out_M-min" name="filter-out_M-min" data-stat="out_$/M" data-bound="min" placeholder="min" step="any" aria-label="Output cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-out_M-max" name="filter-out_M-max" data-stat="out_$/M" data-bound="max" placeholder="max" step="any" aria-label="Output cost max"></div>
       <div class="filter-row" data-stat="blend_3to1_$/M"><label for="filter-blend_3to1_M-min">Blended</label><input type="number" class="num-filter" id="filter-blend_3to1_M-min" name="filter-blend_3to1_M-min" data-stat="blend_3to1_$/M" data-bound="min" placeholder="min" step="any" aria-label="Blended cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-blend_3to1_M-max" name="filter-blend_3to1_M-max" data-stat="blend_3to1_$/M" data-bound="max" placeholder="max" step="any" aria-label="Blended cost max"></div>
+      <div class="filter-row" data-stat="cache_hit_$/M"><label for="filter-cache_hit_M-min">Cache Hit</label><input type="number" class="num-filter" id="filter-cache_hit_M-min" name="filter-cache_hit_M-min" data-stat="cache_hit_$/M" data-bound="min" placeholder="min" step="any" aria-label="Cache Hit cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-cache_hit_M-max" name="filter-cache_hit_M-max" data-stat="cache_hit_$/M" data-bound="max" placeholder="max" step="any" aria-label="Cache Hit cost max"></div>
     </div>
-    <div class="filter-group"><h3>Composite (0-100)</h3>
+    <div class="filter-group"><h3>AA Indices (0-100)</h3>
       <div class="filter-row" data-stat="intelligence"><label for="filter-intelligence-min">Intelligence</label><input type="number" class="num-filter" id="filter-intelligence-min" name="filter-intelligence-min" data-stat="intelligence" data-bound="min" placeholder="min" step="any" aria-label="Intelligence min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-intelligence-max" name="filter-intelligence-max" data-stat="intelligence" data-bound="max" placeholder="max" step="any" aria-label="Intelligence max"></div>
-      <div class="filter-row" data-stat="coding"><label for="filter-coding-min">Coding</label><input type="number" class="num-filter" id="filter-coding-min" name="filter-coding-min" data-stat="coding" data-bound="min" placeholder="min" step="any" aria-label="Coding min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-coding-max" name="filter-coding-max" data-stat="coding" data-bound="max" placeholder="max" step="any" aria-label="Coding max"></div>
-      <div class="filter-row" data-stat="agentic"><label for="filter-agentic-min">Agentic</label><input type="number" class="num-filter" id="filter-agentic-min" name="filter-agentic-min" data-stat="agentic" data-bound="min" placeholder="min" step="any" aria-label="Agentic min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-agentic-max" name="filter-agentic-max" data-stat="agentic" data-bound="max" placeholder="max" step="any" aria-label="Agentic max"></div>
-      <div class="filter-row" data-stat="omniscience"><label for="filter-omniscience-min">Omniscience</label><input type="number" class="num-filter" id="filter-omniscience-min" name="filter-omniscience-min" data-stat="omniscience" data-bound="min" placeholder="min" step="any" aria-label="Omniscience min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-omniscience-max" name="filter-omniscience-max" data-stat="omniscience" data-bound="max" placeholder="max" step="any" aria-label="Omniscience max"></div>
-    </div>
-    <div class="filter-group"><h3>Reasoning / Science</h3>
-      <div class="filter-row" data-stat="gpqa_%"><label for="filter-gpqa-min">GPQA %</label><input type="number" class="num-filter" id="filter-gpqa-min" name="filter-gpqa-min" data-stat="gpqa_%" data-bound="min" placeholder="min" step="any" aria-label="GPQA % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-gpqa-max" name="filter-gpqa-max" data-stat="gpqa_%" data-bound="max" placeholder="max" step="any" aria-label="GPQA % max"></div>
-      <div class="filter-row" data-stat="hle_%"><label for="filter-hle-min">HLE %</label><input type="number" class="num-filter" id="filter-hle-min" name="filter-hle-min" data-stat="hle_%" data-bound="min" placeholder="min" step="any" aria-label="HLE % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-hle-max" name="filter-hle-max" data-stat="hle_%" data-bound="max" placeholder="max" step="any" aria-label="HLE % max"></div>
-      <div class="filter-row" data-stat="critpt_%"><label for="filter-critpt-min">CritPt %</label><input type="number" class="num-filter" id="filter-critpt-min" name="filter-critpt-min" data-stat="critpt_%" data-bound="min" placeholder="min" step="any" aria-label="CritPt % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-critpt-max" name="filter-critpt-max" data-stat="critpt_%" data-bound="max" placeholder="max" step="any" aria-label="CritPt % max"></div>
-    </div>
-    <div class="filter-group"><h3>Reliability</h3>
-      <div class="filter-row" data-stat="non_halluc_%"><label for="filter-non_halluc-min">Non-hallucination %</label><input type="number" class="num-filter" id="filter-non_halluc-min" name="filter-non_halluc-min" data-stat="non_halluc_%" data-bound="min" placeholder="min" step="any" aria-label="Non-hallucination % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-non_halluc-max" name="filter-non_halluc-max" data-stat="non_halluc_%" data-bound="max" placeholder="max" step="any" aria-label="Non-hallucination % max"></div>
-      <div class="filter-row" data-stat="ifbench_%"><label for="filter-ifbench-min">IFBench %</label><input type="number" class="num-filter" id="filter-ifbench-min" name="filter-ifbench-min" data-stat="ifbench_%" data-bound="min" placeholder="min" step="any" aria-label="IFBench % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-ifbench-max" name="filter-ifbench-max" data-stat="ifbench_%" data-bound="max" placeholder="max" step="any" aria-label="IFBench % max"></div>
-    </div>
-    <div class="filter-group"><h3>Agentic / Long-context</h3>
-      <div class="filter-row" data-stat="lcr_%"><label for="filter-lcr-min">LCR %</label><input type="number" class="num-filter" id="filter-lcr-min" name="filter-lcr-min" data-stat="lcr_%" data-bound="min" placeholder="min" step="any" aria-label="LCR % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-lcr-max" name="filter-lcr-max" data-stat="lcr_%" data-bound="max" placeholder="max" step="any" aria-label="LCR % max"></div>
-      <div class="filter-row" data-stat="tau2_%"><label for="filter-tau2-min">τ²-Bench %</label><input type="number" class="num-filter" id="filter-tau2-min" name="filter-tau2-min" data-stat="tau2_%" data-bound="min" placeholder="min" step="any" aria-label="τ²-Bench % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-tau2-max" name="filter-tau2-max" data-stat="tau2_%" data-bound="max" placeholder="max" step="any" aria-label="τ²-Bench % max"></div>
-      <div class="filter-row" data-stat="tau_banking_%"><label for="filter-tau_banking-min">τ³-Bench Banking % (v4.1)</label><input type="number" class="num-filter" id="filter-tau_banking-min" name="filter-tau_banking-min" data-stat="tau_banking_%" data-bound="min" placeholder="min" step="any" aria-label="τ³-Bench Banking % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-tau_banking-max" name="filter-tau_banking-max" data-stat="tau_banking_%" data-bound="max" placeholder="max" step="any" aria-label="τ³-Bench Banking % max"></div>
-      <div class="filter-row" data-stat="gdpval_%"><label for="filter-gdpval-min">GDPval %</label><input type="number" class="num-filter" id="filter-gdpval-min" name="filter-gdpval-min" data-stat="gdpval_%" data-bound="min" placeholder="min" step="any" aria-label="GDPval % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-gdpval-max" name="filter-gdpval-max" data-stat="gdpval_%" data-bound="max" placeholder="max" step="any" aria-label="GDPval % max"></div>
-    </div>
-    <div class="filter-group"><h3>Coding benchmarks</h3>
-      <div class="filter-row" data-stat="terminalbench_hard_%"><label for="filter-terminalbench_hard-min">Terminal-Bench Hard %</label><input type="number" class="num-filter" id="filter-terminalbench_hard-min" name="filter-terminalbench_hard-min" data-stat="terminalbench_hard_%" data-bound="min" placeholder="min" step="any" aria-label="Terminal-Bench Hard % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-terminalbench_hard-max" name="filter-terminalbench_hard-max" data-stat="terminalbench_hard_%" data-bound="max" placeholder="max" step="any" aria-label="Terminal-Bench Hard % max"></div>
-      <div class="filter-row" data-stat="terminalbench_v2_1_%"><label for="filter-terminalbench_v2_1-min">Terminal-Bench 2.1 % (v4.1)</label><input type="number" class="num-filter" id="filter-terminalbench_v2_1-min" name="filter-terminalbench_v2_1-min" data-stat="terminalbench_v2_1_%" data-bound="min" placeholder="min" step="any" aria-label="Terminal-Bench 2.1 % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-terminalbench_v2_1-max" name="filter-terminalbench_v2_1-max" data-stat="terminalbench_v2_1_%" data-bound="max" placeholder="max" step="any" aria-label="Terminal-Bench 2.1 % max"></div>
-      <div class="filter-row" data-stat="scicode_%"><label for="filter-scicode-min">SciCode %</label><input type="number" class="num-filter" id="filter-scicode-min" name="filter-scicode-min" data-stat="scicode_%" data-bound="min" placeholder="min" step="any" aria-label="SciCode % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-scicode-max" name="filter-scicode-max" data-stat="scicode_%" data-bound="max" placeholder="max" step="any" aria-label="SciCode % max"></div>
-    </div>
-    <div class="filter-group"><h3>Vision</h3>
-      <div class="filter-row" data-stat="mmmu_pro_%"><label for="filter-mmmu_pro-min">MMMU-Pro %</label><input type="number" class="num-filter" id="filter-mmmu_pro-min" name="filter-mmmu_pro-min" data-stat="mmmu_pro_%" data-bound="min" placeholder="min" step="any" aria-label="MMMU-Pro % min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-mmmu_pro-max" name="filter-mmmu_pro-max" data-stat="mmmu_pro_%" data-bound="max" placeholder="max" step="any" aria-label="MMMU-Pro % max"></div>
+      <div class="filter-row" data-stat="engineering"><label for="filter-engineering-min">Engineering</label><input type="number" class="num-filter" id="filter-engineering-min" name="filter-engineering-min" data-stat="engineering" data-bound="min" placeholder="min" step="any" aria-label="Engineering min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-engineering-max" name="filter-engineering-max" data-stat="engineering" data-bound="max" placeholder="max" step="any" aria-label="Engineering max"></div>
+      <div class="filter-row" data-stat="strategy_and_ops"><label for="filter-strategy_and_ops-min">Strategy &amp; Ops</label><input type="number" class="num-filter" id="filter-strategy_and_ops-min" name="filter-strategy_and_ops-min" data-stat="strategy_and_ops" data-bound="min" placeholder="min" step="any" aria-label="Strategy &amp; Ops min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-strategy_and_ops-max" name="filter-strategy_and_ops-max" data-stat="strategy_and_ops" data-bound="max" placeholder="max" step="any" aria-label="Strategy &amp; Ops max"></div>
+      <div class="filter-row" data-stat="finance"><label for="filter-finance-min">Finance</label><input type="number" class="num-filter" id="filter-finance-min" name="filter-finance-min" data-stat="finance" data-bound="min" placeholder="min" step="any" aria-label="Finance min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-finance-max" name="filter-finance-max" data-stat="finance" data-bound="max" placeholder="max" step="any" aria-label="Finance max"></div>
+      <div class="filter-row" data-stat="economics"><label for="filter-economics-min">Economics</label><input type="number" class="num-filter" id="filter-economics-min" name="filter-economics-min" data-stat="economics" data-bound="min" placeholder="min" step="any" aria-label="Economics min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-economics-max" name="filter-economics-max" data-stat="economics" data-bound="max" placeholder="max" step="any" aria-label="Economics max"></div>
+      <div class="filter-row" data-stat="legal"><label for="filter-legal-min">Legal</label><input type="number" class="num-filter" id="filter-legal-min" name="filter-legal-min" data-stat="legal" data-bound="min" placeholder="min" step="any" aria-label="Legal min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-legal-max" name="filter-legal-max" data-stat="legal" data-bound="max" placeholder="max" step="any" aria-label="Legal max"></div>
+      <div class="filter-row" data-stat="healthcare"><label for="filter-healthcare-min">Healthcare</label><input type="number" class="num-filter" id="filter-healthcare-min" name="filter-healthcare-min" data-stat="healthcare" data-bound="min" placeholder="min" step="any" aria-label="Healthcare min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-healthcare-max" name="filter-healthcare-max" data-stat="healthcare" data-bound="max" placeholder="max" step="any" aria-label="Healthcare max"></div>
     </div>
     <div class="filter-group"><h3>Performance</h3>
       <div class="filter-row" data-stat="speed_tps"><label for="filter-speed_tps-min">Speed t/s</label><input type="number" class="num-filter" id="filter-speed_tps-min" name="filter-speed_tps-min" data-stat="speed_tps" data-bound="min" placeholder="min" step="any" aria-label="Speed t/s min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-speed_tps-max" name="filter-speed_tps-max" data-stat="speed_tps" data-bound="max" placeholder="max" step="any" aria-label="Speed t/s max"></div>
@@ -148,35 +156,36 @@
   <th data-i="4" data-t="n" data-tip="Cost to send 1 million tokens to the model. Important for long prompts, documents, and chat history; lower is cheaper.">In $/M</th>
   <th data-i="5" data-t="n" data-tip="Cost for 1 million generated tokens. Important for long answers, reports, and reasoning-heavy use; lower is cheaper.">Out $/M</th>
   <th data-i="6" data-t="n" data-tip="Estimated everyday cost using 3 input tokens for every 1 output token. Use it for a quick overall price comparison.">Blended</th>
-  <th data-i="7" data-t="n" data-tip="Broad ability across nine hard tests of reasoning, knowledge, coding, and real-world agent work. Use as a general starting point.">Intelligence</th>
-  <th data-i="8" data-t="n" data-tip="Overall coding ability across programming and terminal tasks. Look here for coding assistants, developer tools, and coding agents.">Coding</th>
-  <th data-i="9" data-t="n" data-tip="Ability to complete multi-step work and use tools with less supervision. Look here for agents that must act, not just answer.">Agentic</th>
-  <th data-i="10" data-t="n" data-tip="Factual reliability: rewards correct answers and penalizes wrong guesses. Use when trust matters; negative means more wrong than right.">Omniscience</th>
-  <th data-i="11" data-t="n" data-tip="Expert-level science reasoning. Look here for research, engineering, medicine, and other work that needs careful technical thinking.">GPQA %</th>
-  <th data-i="12" data-t="n" data-tip="Extremely difficult questions across many subjects. It reveals deep reasoning and knowledge near the limits of today’s models.">HLE %</th>
-  <th data-i="13" data-t="n" data-tip="Advanced physics reasoning. Look here for models used on difficult quantitative science and step-by-step physical problems.">CritPt %</th>
-  <th data-i="14" data-t="n" data-tip="How often attempted answers avoid made-up facts. Important for research, advice, summaries, and any work where confident errors are risky.">Non-halluc %</th>
-  <th data-i="15" data-t="n" data-tip="How reliably the model follows detailed instructions and constraints. Useful for structured output, templates, and automation.">IFBench %</th>
-  <th data-i="16" data-t="n" data-tip="Ability to find and combine information in very long documents. Look here for contracts, reports, books, and large codebases.">LCR %</th>
-  <th data-i="17" data-t="n" data-tip="Tool-use reliability in multi-step customer-support tasks. Useful for agents that call APIs and must track changing information.">τ²-Bench %</th>
-  <th data-i="18" data-t="n" data-tip="Tool-use reliability on complex banking workflows. Useful for agents handling multi-step, rule-sensitive business processes.">τ³-Banking %</th>
-  <th data-i="19" data-t="n" data-tip="Performance on real professional knowledge-work tasks judged against human experts. Useful for reports, analysis, and office work.">GDPval %</th>
-  <th data-i="20" data-t="n" data-tip="Ability to solve difficult tasks in a computer terminal. Look here for DevOps, troubleshooting, and autonomous coding agents.">TermBench H%</th>
-  <th data-i="21" data-t="n" data-tip="Ability to complete real terminal, software, data, and system-admin tasks. Important for coding and operations agents.">TermBench 2.1%</th>
-  <th data-i="22" data-t="n" data-tip="Ability to write code for real scientific problems. Useful for research, engineering, data science, and numerical computing.">SciCode %</th>
-  <th data-i="23" data-t="n" data-tip="Reasoning over charts, diagrams, documents, and images. Look here when the model must understand more than plain text.">MMMU-Pro %</th>
-  <th data-i="24" data-t="n" data-tip="How quickly text is generated after output begins. Higher feels faster, especially for long answers and interactive apps.">Spd t/s</th>
-  <th data-i="25" data-t="n" data-tip="Delay before any output appears. Lower matters for chat, voice, search, and other experiences that must feel responsive.">TTFT s</th>
-  <th data-i="26" data-t="n" data-tip="Delay before the actual answer begins, excluding hidden reasoning. Lower is better when users need a useful response quickly.">TTFA s</th>
-  <th class="l" data-i="27" data-t="s" data-tip="The model’s unique Artificial Analysis identifier, used in links and data matching.">Slug</th>
+  <th data-i="7" data-t="n" data-tip="Cost for 1 million cached input tokens (prompt cache hit). Lower is cheaper for repeated context.">Cache Hit</th>
+  <th data-i="8" data-t="n" data-tip="Broad ability across AA Intelligence Index v5 tasks. Use as a general starting point.">Intelligence</th>
+  <th data-i="9" data-t="n" data-tip="Engineering, software development, and technical problem-solving capability.">Engineering</th>
+  <th data-i="10" data-t="n" data-tip="Multi-step planning, strategy, and operational execution capability.">Strategy &amp; Ops</th>
+  <th data-i="11" data-t="n" data-tip="Financial analysis and accounting reasoning capability.">Finance</th>
+  <th data-i="12" data-t="n" data-tip="Economic reasoning and quantitative analysis capability.">Economics</th>
+  <th data-i="13" data-t="n" data-tip="Legal reasoning, contract analysis, and compliance capability.">Legal</th>
+  <th data-i="14" data-t="n" data-tip="Healthcare and medical reasoning capability.">Healthcare</th>
+  <th data-i="15" data-t="n" data-tip="Mean output generation speed in tokens per second.">Spd t/s</th>
+  <th data-i="16" data-t="n" data-tip="Mean time to first token in seconds. Lower is more responsive.">TTFT s</th>
+  <th data-i="17" data-t="n" data-tip="Mean time to first answer token in seconds, excluding hidden reasoning.">TTFA s</th>
+  <th class="l" data-i="18" data-t="s" data-tip="The model’s unique Artificial Analysis identifier, used in links and data matching.">Slug</th>
 </tr></thead><tbody></tbody></table>
 </div></div>
+<section class="card changelog-card" id="changelog-section" aria-labelledby="changelog-heading">
+  <div class="changelog-header">
+    <div>
+      <h2 id="changelog-heading">Latest 10 Model Releases</h2>
+      <p class="changelog-sub">Newest models tracked by Artificial Analysis, with release articles and benchmark pages.</p>
+    </div>
+    <span class="changelog-meta" id="changelog-meta"></span>
+  </div>
+  <ul class="changelog-list" id="changelog-list"></ul>
+</section>
 </main>
 </div>
 
 <div id="tip"></div>
 </div><!-- /.page -->
 
-<script src="assets/models.js?v=11"></script>
+<script src="assets/models.js?v=13"></script>
 <div id="site-footer"></div>
 </body></html>
