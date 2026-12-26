@@ -687,7 +687,7 @@ function shortName(name) {
 
 function buildRow(m, rank) {
   var b = m.benchmarks || {}, c = m.composite || {}, p = m.pricing_per_m_tokens || {}, perf = m.performance || {};
-  var cpt = (m.cost_per_intelligence_task || {}).total;
+  var cpt = (m.cost_per_intelligence_task_usd || {}).total;
   var aaUrl = safeHref(m.aa_url, 'https://artificialanalysis.ai/models/' + encodeURIComponent(m.slug || ''));
   var displayName = shortName(m.name || '');
   var verRaw = c.intelligence_index_version ? String(c.intelligence_index_version) : '';
@@ -703,7 +703,7 @@ function buildRow(m, rank) {
     var num = parseFloat(raw);
     if (!isNaN(num) && isFinite(num)) {
       if (fmtMode === 'price') disp = num < 1 ? num.toFixed(2) : (num % 1 === 0 ? num.toFixed(0) : num.toFixed(2));
-      else if (fmtMode === 'cpt') disp = num < 1 ? ('$' + num.toFixed(2)) : ('$' + num.toFixed(2));
+      else if (fmtMode === 'cpt') disp = '$' + (num < 0.01 ? num.toFixed(4) : (num < 0.1 ? num.toFixed(3) : num.toFixed(2)));
       else if (fmtMode === 'pct') disp = num.toFixed(1);
       else if (fmtMode === 'ctx') disp = fmtCtx(num);
       else disp = Math.round(num);
@@ -749,7 +749,7 @@ function buildRow(m, rank) {
 /* Interactive Pareto Frontier SVG Chart (pure SVG attrs, no inline styles) */
 function metricVal(m, key) {
   var c = m.composite || {}, b = m.benchmarks || {}, p = m.pricing_per_m_tokens || {};
-  if (key === 'cost_per_task') return (m.cost_per_intelligence_task || {}).total;
+  if (key === 'cost_per_task') return (m.cost_per_intelligence_task_usd || {}).total;
   if (key === 'blend_3to1_$/M') return p.blended_3_1;
   if (key === 'intelligence') return c.intelligence_index_v4_1;
   if (key === 'tb41') return b.terminalbench_4_1;
@@ -955,7 +955,7 @@ function openDetailDrawer(slug) {
   var m = modelsBySlug[slug];
   if (!m || !detailDrawer || !detailBody) return;
   var c = m.composite || {}, b = m.benchmarks || {}, p = m.pricing_per_m_tokens || {}, perf = m.performance || {};
-  var cpt = (m.cost_per_intelligence_task || {}).total;
+  var cpt = (m.cost_per_intelligence_task_usd || {}).total;
   var aaUrl = safeHref(m.aa_url, 'https://artificialanalysis.ai/models/' + encodeURIComponent(slug));
 
   detailTitle.textContent = shortName(m.name || slug);

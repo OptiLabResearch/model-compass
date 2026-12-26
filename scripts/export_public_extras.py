@@ -62,7 +62,7 @@ MODELS_SCHEMA = {
                             "cache_write": {"type": ["number", "null"]},
                         },
                     },
-                    "cost_per_intelligence_task": {
+                    "cost_per_intelligence_task_usd": {
                         "type": "object",
                         "properties": {"total": {"type": ["number", "null"]}},
                     },
@@ -92,7 +92,7 @@ def build_summary(models_payload: dict, limit: int = 120) -> dict:
         b = m.get("benchmarks") or {}
         p = m.get("pricing_per_m_tokens") or {}
         perf = m.get("performance") or {}
-        cpt = (m.get("cost_per_intelligence_task") or {}).get("total")
+        cpt = (m.get("cost_per_intelligence_task_usd") or {}).get("total")
         im = m.get("input_modalities") or {}
         items.append({
             "slug": m.get("slug"),

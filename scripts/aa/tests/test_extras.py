@@ -114,8 +114,19 @@ def test_openrouter_priority_cohort():
 
 
 def test_summary_and_trends():
-    summary = build_summary({"scraped_at": "2026-12-26T00:00:00Z", "intelligence_index_version": "5", "models": []}, limit=10)
-    assert summary["count"] == 0 and summary["schema_version"] == "1.0"
+    summary = build_summary({
+        "scraped_at": "2026-12-26T00:00:00Z",
+        "intelligence_index_version": "5",
+        "models": [{
+            "slug": "test-model",
+            "name": "Test Model",
+            "creator": "Test",
+            "composite": {"intelligence_index_v4_1": 50.0, "intelligence_index_version": "5"},
+            "cost_per_intelligence_task_usd": {"total": 0.6483},
+        }],
+    }, limit=10)
+    assert summary["count"] == 1 and summary["schema_version"] == "1.0"
+    assert summary["models"][0]["cost_per_task"] == 0.6483
     with tempfile.TemporaryDirectory() as tmp:
         d = Path(tmp)
         (d / "2026-12-25.csv").write_text("slug,intelligence,blend_3to1_$/M\nalpha,40.0,1.0\n", encoding="utf-8")

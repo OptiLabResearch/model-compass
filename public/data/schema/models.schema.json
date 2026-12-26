@@ -103,7 +103,7 @@
               }
             }
           },
-          "cost_per_intelligence_task": {
+          "cost_per_intelligence_task_usd": {
             "type": "object",
             "properties": {
               "total": {
