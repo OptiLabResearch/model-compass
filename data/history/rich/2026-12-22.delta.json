@@ -1,0 +1,298 @@
+{
+  "added": [
+    "gpt-6-3-astra-pre-release"
+  ],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 35,
+          "before": 37
+        }
+      },
+      "name": "DeepSeek V3 (Dec '24)",
+      "slug": "deepseek-v3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 111,
+          "before": 117
+        }
+      },
+      "name": "DeepSeek V3.1 (Reasoning)",
+      "slug": "deepseek-v3-1-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 188,
+          "before": 174
+        }
+      },
+      "name": "Gemini 3 Flash Preview (Non-reasoning)",
+      "slug": "gemini-3-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 51,
+          "before": 48
+        }
+      },
+      "name": "GLM-4.5-Air",
+      "slug": "glm-4-5-air"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 77,
+          "before": 72
+        }
+      },
+      "name": "GLM-4.6 (Non-reasoning)",
+      "slug": "glm-4-6"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 86,
+          "before": 80
+        }
+      },
+      "name": "GLM-4.7 (Reasoning)",
+      "slug": "glm-4-7"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 167,
+          "before": 178
+        }
+      },
+      "name": "GLM-4.7-Flash (Reasoning)",
+      "slug": "glm-4-7-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 81,
+          "before": 75
+        }
+      },
+      "name": "GLM-5 (Non-reasoning)",
+      "slug": "glm-5-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 73,
+          "before": 69
+        }
+      },
+      "name": "GPT-5.6 Terra (Low)",
+      "slug": "gpt-5-6-terra-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 65,
+          "before": 71
+        }
+      },
+      "name": "GPT-5.6 Terra (Medium)",
+      "slug": "gpt-5-6-terra-medium"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 72,
+          "before": 68
+        }
+      },
+      "name": "GPT-5.6 Terra (Non-reasoning)",
+      "slug": "gpt-5-6-terra-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 68,
+          "before": 64
+        }
+      },
+      "name": "GPT-6 Astra (Xhigh)",
+      "slug": "gpt-6-astra-xhigh"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 133,
+          "before": 141
+        }
+      },
+      "name": "Grok 4.20 0309 v2 (Reasoning)",
+      "slug": "grok-4-20"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 222,
+          "before": 197
+        }
+      },
+      "name": "Ling 3.0 Flash",
+      "slug": "ling-3-0-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 85,
+          "before": 90
+        }
+      },
+      "name": "Mistral Small 3",
+      "slug": "mistral-small-3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 355,
+          "before": 322
+        }
+      },
+      "name": "Muse Ember (Max)",
+      "slug": "muse-ember"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 360,
+          "before": 329
+        }
+      },
+      "name": "Muse Ember (Xhigh)",
+      "slug": "muse-ember-xhigh"
+    },
+    {
+      "changes": {
+        "price_input": {
+          "after": 0.3,
+          "before": null
+        },
+        "price_output": {
+          "after": 1.2,
+          "before": null
+        },
+        "speed_tps": {
+          "after": 5,
+          "before": null
+        }
+      },
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "slug": "muse-glimmer-1-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 326,
+          "before": 304
+        }
+      },
+      "name": "Muse Spark 1.1 (Xhigh)",
+      "slug": "muse-spark-1-1"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 165,
+          "before": 186
+        }
+      },
+      "name": "Nemotron 3 Super 120B A12B (Reasoning)",
+      "slug": "nvidia-nemotron-3-super-120b-a12b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 156,
+          "before": 140
+        }
+      },
+      "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+      "slug": "quasar-1-2-358b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 32,
+          "before": 29
+        }
+      },
+      "name": "Qwen2.5 Instruct 72B",
+      "slug": "qwen2-5-72b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 41,
+          "before": 44
+        }
+      },
+      "name": "Qwen3 14B (Non-reasoning)",
+      "slug": "qwen3-14b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 50,
+          "before": 55
+        }
+      },
+      "name": "Qwen3 14B (Reasoning)",
+      "slug": "qwen3-14b-instruct-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 77,
+          "before": 73
+        }
+      },
+      "name": "Qwen3.6 35B A3B (Non-reasoning)",
+      "slug": "qwen3-6-35b-a3b-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 47,
+          "before": 51
+        }
+      },
+      "name": "Qwen3 VL 235B A22B Instruct",
+      "slug": "qwen3-vl-235b-a22b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 184,
+          "before": 198
+        }
+      },
+      "name": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5"
+    }
+  ],
+  "counts": {
+    "added": 1,
+    "changed": 27,
+    "current": 829,
+    "previous": 829,
+    "removed": 1
+  },
+  "generated_at": "2026-12-22T22:46:22Z",
+  "previous_generated_at": "2026-12-22T20:46:06Z",
+  "removed": [
+    "gpt-6-3-astra-default-system-prompt"
+  ],
+  "version": 1
+}

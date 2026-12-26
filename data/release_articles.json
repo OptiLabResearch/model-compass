@@ -1,0 +1,26 @@
+{
+  "muse-glimmer-1-5": {
+    "article_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "article_title": "HuggingFace: meta-models/Muse-Glimmer-1.5-30B",
+    "source": "huggingface",
+    "checked_at": "2026-12-18T23:44:02Z"
+  },
+  "deepseek-v4-1-flash": {
+    "article_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "article_title": "HuggingFace: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "source": "huggingface",
+    "checked_at": "2026-12-18T23:44:02Z"
+  },
+  "nanbeige4-3-3b": {
+    "article_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "article_title": "HuggingFace: Nanbeige/Nanbeige4.3-3B",
+    "source": "huggingface",
+    "checked_at": "2026-12-18T23:44:02Z"
+  },
+  "ling-3-3-flash": {
+    "article_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+    "article_title": "HuggingFace: inclusionAI/Ling-3.3-flash-dspark",
+    "source": "huggingface",
+    "checked_at": "2026-12-25T17:27:00Z"
+  }
+}

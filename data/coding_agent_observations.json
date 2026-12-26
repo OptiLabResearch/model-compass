@@ -1,337 +1,512 @@
 {
   "version": 1,
-  "parser_version": "0.2.0",
-  "generated_at": "2026-09-20T21:07:48Z",
+  "parser_version": "0.3.0",
+  "generated_at": "2026-12-26T22:39:23Z",
   "source": "artificial_analysis_coding_agents",
   "source_url": "https://artificialanalysis.ai/agents/coding-agents",
-  "methodology": "public JSON-LD metric views merged by source-declared variant label",
+  "methodology": "public RSC rows from /agents/coding-agents",
   "coverage": {
-    "scope": "partial_public_jsonld",
-    "complete_public_dataset": false,
-    "variants": 12,
-    "benchmark_version": "1.5",
-    "note": "Public JSON-LD is bounded and may omit rendered/network-only rows."
+    "scope": "public_rsc",
+    "complete_public_dataset": true,
+    "variants": 15,
+    "benchmark_version": "2.0",
+    "note": "Parsed directly from AA public RSC rows payload."
   },
-  "observation_count": 12,
+  "observation_count": 15,
   "observations": [
     {
       "observation_type": "coding_agent",
-      "variant_id": "Claude Code - Fable 5.1 (max) (with fallback)",
-      "agent_id": "Claude Code",
-      "agent_name": "Claude Code",
-      "harness": "Claude Code",
+      "variant_id": "ZCode - GLM-5.3-Flash (Max)",
+      "agent_id": "zcode",
+      "agent_name": "ZCode",
+      "harness": "zcode",
       "model_id": null,
-      "model_name": "Fable 5.1 (max) (with fallback)",
-      "configuration": "max",
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
       "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
+      "benchmark_version": "2.0",
       "scores": {
-        "coding_agent_index": 0.6222249615769457
+        "coding_agent_index": 36.82
       },
-      "cost_per_task_usd": 12.388092375137534,
-      "execution_time_seconds": 2089.900125412543,
-      "tokens": {},
+      "cost_per_task_usd": 0.5475,
+      "execution_time_seconds": 2733.92,
+      "tokens": {
+        "totalTokens": 15223140.0,
+        "inputTokens": 15117071.51,
+        "cachedInputTokens": 14527406.74,
+        "outputTokens": 106068.49,
+        "turns": 105.1
+      },
       "total_tokens": null,
       "turns": null,
-      "cache_hit_rate": null,
+      "cache_hit_rate": 0.9631,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
+        "fetched_at": "2026-12-26T22:39:23Z",
         "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
+        "parser_version": "0.3.0"
       }
     },
     {
       "observation_type": "coding_agent",
-      "variant_id": "Codex - GPT-6 Astra (max)",
-      "agent_id": "Codex",
-      "agent_name": "Codex",
-      "harness": "Codex",
-      "model_id": null,
-      "model_name": "GPT-6 Astra (max)",
-      "configuration": "max",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.6164504498789397
-      },
-      "cost_per_task_usd": null,
-      "execution_time_seconds": null,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Claude Code - Opus 5 (max)",
-      "agent_id": "Claude Code",
-      "agent_name": "Claude Code",
-      "harness": "Claude Code",
-      "model_id": null,
-      "model_name": "Opus 5 (max)",
-      "configuration": "max",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.5972636729844837
-      },
-      "cost_per_task_usd": 10.789154699257413,
-      "execution_time_seconds": 2515.540235973597,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Muse Code - Muse Spark 1.3 (max)",
-      "agent_id": "Muse Code",
-      "agent_name": "Muse Code",
-      "harness": "Muse Code",
-      "model_id": null,
-      "model_name": "Muse Spark 1.3 (max)",
-      "configuration": "max",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.5430273329930766
-      },
-      "cost_per_task_usd": 3.977504096947204,
-      "execution_time_seconds": 1106.8533531353135,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Opencode - GLM-5.3",
-      "agent_id": "Opencode",
-      "agent_name": "Opencode",
-      "harness": "Opencode",
-      "model_id": null,
-      "model_name": "GLM-5.3",
-      "configuration": null,
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.5355484140097326
-      },
-      "cost_per_task_usd": null,
-      "execution_time_seconds": null,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Kimi Code CLI - Kimi K3",
-      "agent_id": "Kimi Code CLI",
+      "variant_id": "Kimi Code CLI - GLM-5.3-Flash (Max)",
+      "agent_id": "kimi-code-cli",
       "agent_name": "Kimi Code CLI",
-      "harness": "Kimi Code CLI",
+      "harness": "kimi-code-cli",
       "model_id": null,
-      "model_name": "Kimi K3",
-      "configuration": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
       "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
+      "benchmark_version": "2.0",
       "scores": {
-        "coding_agent_index": 0.519259105470924
+        "coding_agent_index": 37.46
       },
-      "cost_per_task_usd": 5.047195443300332,
-      "execution_time_seconds": 3689.3441947194724,
-      "tokens": {},
+      "cost_per_task_usd": 0.5556,
+      "execution_time_seconds": 4469.19,
+      "tokens": {
+        "totalTokens": 14561688.69,
+        "inputTokens": 14394995.86,
+        "cachedInputTokens": 13675246.07,
+        "outputTokens": 166692.83,
+        "turns": 264.76
+      },
       "total_tokens": null,
       "turns": null,
-      "cache_hit_rate": null,
+      "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
+        "fetched_at": "2026-12-26T22:39:23Z",
         "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
+        "parser_version": "0.3.0"
       }
     },
     {
       "observation_type": "coding_agent",
-      "variant_id": "Grok Build - Grok 4.6 (xhigh)",
-      "agent_id": "Grok Build",
-      "agent_name": "Grok Build",
-      "harness": "Grok Build",
-      "model_id": null,
-      "model_name": "Grok 4.6 (xhigh)",
-      "configuration": "xhigh",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.4696895205744764
-      },
-      "cost_per_task_usd": 3.5701432805280535,
-      "execution_time_seconds": 1167.3387480748086,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Claude Code - Qwen3.8 Max",
-      "agent_id": "Claude Code",
+      "variant_id": "Claude Code - GLM-5.3-Flash (Max)",
+      "agent_id": "claude-code",
       "agent_name": "Claude Code",
-      "harness": "Claude Code",
+      "harness": "claude-code",
       "model_id": null,
-      "model_name": "Qwen3.8 Max",
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 38.95
+      },
+      "cost_per_task_usd": 0.5847,
+      "execution_time_seconds": 4068.26,
+      "tokens": {
+        "totalTokens": 14759466.25,
+        "inputTokens": 14557363.77,
+        "cachedInputTokens": 13829495.58,
+        "outputTokens": 202102.48,
+        "turns": 170.33
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.95,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Muse Code - GLM-5.3-Flash (Max)",
+      "agent_id": "muse-code",
+      "agent_name": "Muse Code",
+      "harness": "muse-code",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 32.44
+      },
+      "cost_per_task_usd": 0.8023,
+      "execution_time_seconds": 5142.71,
+      "tokens": {
+        "totalTokens": 22019472.57,
+        "inputTokens": 21885401.46,
+        "cachedInputTokens": 19766629.17,
+        "outputTokens": 134071.1,
+        "turns": 246.34
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.9078,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "GitHub Copilot - GLM-5.3-Flash (Max)",
+      "agent_id": "copilot-cli",
+      "agent_name": "Copilot CLI",
+      "harness": "copilot-cli",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 35.19
+      },
+      "cost_per_task_usd": 0.4691,
+      "execution_time_seconds": 4762.47,
+      "tokens": {
+        "totalTokens": 13206329.59,
+        "inputTokens": 13106434.53,
+        "cachedInputTokens": 12451112.81,
+        "outputTokens": 99895.06,
+        "turns": 229.25
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.95,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Codex - GLM-5.3-Flash (Max)",
+      "agent_id": "codex",
+      "agent_name": "Codex",
+      "harness": "codex",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 27.78
+      },
+      "cost_per_task_usd": 0.5921,
+      "execution_time_seconds": 5505.01,
+      "tokens": {
+        "totalTokens": 17987497.59,
+        "inputTokens": 17935178.91,
+        "cachedInputTokens": 16424934.82,
+        "outputTokens": 52318.68,
+        "turns": 133.91
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.8939,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Mistral Vibe - GLM-5.3-Flash (Max)",
+      "agent_id": "mistral-vibe",
+      "agent_name": "Mistral Vibe",
+      "harness": "mistral-vibe",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 36.8
+      },
+      "cost_per_task_usd": 0.383,
+      "execution_time_seconds": 6029.18,
+      "tokens": {
+        "totalTokens": 9976236.21,
+        "inputTokens": 9852683.76,
+        "cachedInputTokens": 8162917.91,
+        "outputTokens": 123552.44,
+        "turns": 103.58
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.8423,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Devin CLI - GLM-5.3-Flash",
+      "agent_id": "Devin CLI",
+      "agent_name": "Devin CLI",
+      "harness": "devin-cli",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash",
       "configuration": null,
       "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
+      "benchmark_version": "2.0",
       "scores": {
-        "coding_agent_index": 0.43265296412598736
+        "coding_agent_index": 36.36
       },
-      "cost_per_task_usd": 3.478965577837015,
-      "execution_time_seconds": 3784.416073707372,
-      "tokens": {},
+      "cost_per_task_usd": 0.9114,
+      "execution_time_seconds": 2690.55,
+      "tokens": {
+        "totalTokens": 25887695.95,
+        "inputTokens": 25745113.36,
+        "cachedInputTokens": 24152399.8,
+        "outputTokens": 142582.59,
+        "turns": 145.78
+      },
       "total_tokens": null,
       "turns": null,
-      "cache_hit_rate": null,
+      "cache_hit_rate": 0.8654,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
+        "fetched_at": "2026-12-26T22:39:23Z",
         "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
+        "parser_version": "0.3.0"
       }
     },
     {
       "observation_type": "coding_agent",
-      "variant_id": "Codex - DeepSeek V4 Pro 0813 (max)",
-      "agent_id": "Codex",
-      "agent_name": "Codex",
-      "harness": "Codex",
+      "variant_id": "mini-swe-agent - GLM-5.3-Flash (Max)",
+      "agent_id": "mini-swe-agent",
+      "agent_name": "mini-swe-agent",
+      "harness": "mini-swe-agent",
       "model_id": null,
-      "model_name": "DeepSeek V4 Pro 0813 (max)",
-      "configuration": "max",
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
       "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
+      "benchmark_version": "2.0",
       "scores": {
-        "coding_agent_index": 0.4305203524444174
+        "coding_agent_index": 37.89
       },
-      "cost_per_task_usd": 0.23804610720792058,
-      "execution_time_seconds": 2417.5500099009905,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Antigravity SDK - Gemini 3.8 Flash (high)",
-      "agent_id": "Antigravity SDK",
-      "agent_name": "Antigravity SDK",
-      "harness": "Antigravity SDK",
-      "model_id": null,
-      "model_name": "Gemini 3.8 Flash (high)",
-      "configuration": "high",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {
-        "coding_agent_index": 0.4186315529449987
+      "cost_per_task_usd": 0.6504,
+      "execution_time_seconds": 5733.68,
+      "tokens": {
+        "totalTokens": 18378082.71,
+        "inputTokens": 18273947.99,
+        "cachedInputTokens": 16252784.76,
+        "outputTokens": 104134.72,
+        "turns": 136.01
       },
-      "cost_per_task_usd": 2.4673922004125437,
-      "execution_time_seconds": 702.7110253025301,
-      "tokens": {},
       "total_tokens": null,
       "turns": null,
-      "cache_hit_rate": null,
+      "cache_hit_rate": 0.9065,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
+        "fetched_at": "2026-12-26T22:39:23Z",
         "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
+        "parser_version": "0.3.0"
       }
     },
     {
       "observation_type": "coding_agent",
-      "variant_id": "Codex - GPT-6 Astra (max) ({'reasoning_effort': 'max'})",
-      "agent_id": "Codex",
-      "agent_name": "Codex",
-      "harness": "Codex",
-      "model_id": null,
-      "model_name": "GPT-6 Astra (max) ({'reasoning_effort': 'max'})",
-      "configuration": "max",
-      "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {},
-      "cost_per_task_usd": 7.46709735138597,
-      "execution_time_seconds": 1762.0330264026397,
-      "tokens": {},
-      "total_tokens": null,
-      "turns": null,
-      "cache_hit_rate": null,
-      "provenance": {
-        "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
-        "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
-      }
-    },
-    {
-      "observation_type": "coding_agent",
-      "variant_id": "Opencode - GLM-5.3 ({'reasoning_effort': 'max'})",
-      "agent_id": "Opencode",
+      "variant_id": "OpenCode - GLM-5.3-Flash (Max)",
+      "agent_id": "opencode",
       "agent_name": "Opencode",
-      "harness": "Opencode",
+      "harness": "opencode",
       "model_id": null,
-      "model_name": "GLM-5.3 ({'reasoning_effort': 'max'})",
-      "configuration": "{'reasoning_effort': 'max'}",
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
       "benchmark_suite": "Artificial Analysis Coding Agent Index",
-      "benchmark_version": "1.5",
-      "scores": {},
-      "cost_per_task_usd": 4.241385833751375,
-      "execution_time_seconds": 2887.9556523652373,
-      "tokens": {},
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 38.53
+      },
+      "cost_per_task_usd": 0.6007,
+      "execution_time_seconds": 4355.3,
+      "tokens": {
+        "totalTokens": 17161207.4,
+        "inputTokens": 17044988.89,
+        "cachedInputTokens": 16192739.44,
+        "outputTokens": 116218.51,
+        "turns": 116.9
+      },
       "total_tokens": null,
       "turns": null,
-      "cache_hit_rate": null,
+      "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-09-20T21:07:48Z",
+        "fetched_at": "2026-12-26T22:39:23Z",
         "source_authority": "artificial_analysis_coding_agents",
-        "parser_version": "0.2.0"
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Qwen Code - GLM-5.3-Flash (Max)",
+      "agent_id": "Qwen Code",
+      "agent_name": "Qwen Code",
+      "harness": "qwen-code",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 34.75
+      },
+      "cost_per_task_usd": 0.5425,
+      "execution_time_seconds": 5269.12,
+      "tokens": {
+        "totalTokens": 15351990.21,
+        "inputTokens": 15241054.97,
+        "cachedInputTokens": 13345635.56,
+        "outputTokens": 110935.24,
+        "turns": 107.76
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.8784,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Pi - GLM-5.3-Flash (Max)",
+      "agent_id": "Pi",
+      "agent_name": "Pi",
+      "harness": "pi",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 29.84
+      },
+      "cost_per_task_usd": 0.411,
+      "execution_time_seconds": 3450.3,
+      "tokens": {
+        "totalTokens": 11417700.18,
+        "inputTokens": 11320819.28,
+        "cachedInputTokens": 10754778.32,
+        "outputTokens": 96880.9,
+        "turns": 105.97
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.95,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Grok Build - GLM-5.3-Flash (Max)",
+      "agent_id": "grok-build",
+      "agent_name": "Grok Build",
+      "harness": "grok-build",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 35.43
+      },
+      "cost_per_task_usd": 0.5929,
+      "execution_time_seconds": 7134.62,
+      "tokens": {
+        "totalTokens": 16455398.42,
+        "inputTokens": 16338893.74,
+        "cachedInputTokens": 15120927.3,
+        "outputTokens": 116160.6,
+        "turns": 142.6
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.9095,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "Bob Shell - GLM-5.3-Flash (Max)",
+      "agent_id": "Bob Shell",
+      "agent_name": "Bob Shell",
+      "harness": "bob-shell",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 37.12
+      },
+      "cost_per_task_usd": 0.6702,
+      "execution_time_seconds": 2541.98,
+      "tokens": {
+        "totalTokens": 18662995.05,
+        "inputTokens": 18534934.82,
+        "cachedInputTokens": 18128839.63,
+        "outputTokens": 128060.22,
+        "turns": 114.69
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.9711,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
+      }
+    },
+    {
+      "observation_type": "coding_agent",
+      "variant_id": "DSH - GLM-5.3-Flash (Max)",
+      "agent_id": "deepseek-harness",
+      "agent_name": "DeepSeek Harness",
+      "harness": "deepseek-harness",
+      "model_id": null,
+      "model_name": "GLM-5.3-Flash (Max)",
+      "configuration": "Max",
+      "benchmark_suite": "Artificial Analysis Coding Agent Index",
+      "benchmark_version": "2.0",
+      "scores": {
+        "coding_agent_index": 37.38
+      },
+      "cost_per_task_usd": 0.7039,
+      "execution_time_seconds": 3849.7,
+      "tokens": {
+        "totalTokens": 19811965.76,
+        "inputTokens": 19690357.79,
+        "cachedInputTokens": 18791579.86,
+        "outputTokens": 121607.97,
+        "turns": 135.11
+      },
+      "total_tokens": null,
+      "turns": null,
+      "cache_hit_rate": 0.948,
+      "provenance": {
+        "source": "artificial_analysis_coding_agents",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "source_authority": "artificial_analysis_coding_agents",
+        "parser_version": "0.3.0"
       }
     }
   ]

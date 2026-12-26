@@ -1,0 +1,26 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 114,
+          "before": 100
+        }
+      },
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "slug": "muse-glimmer-1-5"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "changed": 1,
+    "current": 829,
+    "previous": 829,
+    "removed": 0
+  },
+  "generated_at": "2026-12-24T23:16:50Z",
+  "previous_generated_at": "2026-12-24T21:15:16Z",
+  "removed": [],
+  "version": 1
+}

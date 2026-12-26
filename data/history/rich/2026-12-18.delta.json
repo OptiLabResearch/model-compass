@@ -1,0 +1,26 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": {
+        "intelligence_index": {
+          "after": 29,
+          "before": null
+        }
+      },
+      "name": "Ling 3.2 Flash",
+      "slug": "ling-3-2-flash"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "changed": 1,
+    "current": 814,
+    "previous": 814,
+    "removed": 0
+  },
+  "generated_at": "2026-12-18T23:44:48Z",
+  "previous_generated_at": "2026-12-18T21:47:44Z",
+  "removed": [],
+  "version": 1
+}

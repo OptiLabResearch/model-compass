@@ -1,69 +1,97 @@
 {
-  "generated_at": "2026-09-20T21:07:44Z",
+  "generated_at": "2026-12-26T22:39:30Z",
   "sources": {
     "rsc": {
       "healthy": true,
-      "records": 436,
-      "fetched_at": "2026-09-20T21:07:39Z",
+      "records": 315,
+      "fetched_at": "2026-12-26T22:39:23Z",
       "errors": []
     },
     "official_api": {
       "healthy": true,
-      "records": 653,
-      "fetched_at": "2026-09-20T21:07:39Z",
-      "errors": []
+      "records": 828,
+      "fetched_at": "2026-12-26T22:39:24Z",
+      "errors": [],
+      "rate_limit": {
+        "tier": "free",
+        "limit": "100",
+        "remaining": "40",
+        "reset_epoch": "1798385901",
+        "reset_at": "2026-12-27T15:38:21Z"
+      }
     },
     "snapshot": {
       "healthy": true,
       "records": 570,
-      "fetched_at": "2026-09-20T21:07:40Z",
+      "fetched_at": "2026-12-26T22:39:26Z",
       "errors": []
     }
   },
   "field_coverage": {
-    "intelligence_index": 648,
-    "coding_index": 262,
+    "intelligence_index": 667,
+    "coding_index": 166,
     "math_index": 0,
-    "agentic_index": 205,
-    "omniscience_index": 521,
-    "context_tokens": 646,
-    "parameters_billions": 338,
-    "is_reasoning": 436,
-    "is_open_weights": 646,
+    "agentic_index": 155,
+    "omniscience_index": 586,
+    "context_tokens": 740,
+    "parameters_billions": 424,
+    "is_reasoning": 315,
+    "is_open_weights": 740,
     "license": 328,
-    "size_class": 592,
-    "released": 657,
-    "creator": 657
+    "size_class": 649,
+    "released": 828,
+    "creator": 828
   },
   "benchmark_coverage": {
+    "aa_analyst_agent": 23,
+    "aa_calendarbench": 32,
+    "aa_inboxbench": 40,
     "aime": 0,
-    "aime25": 182,
+    "aime25": 70,
     "apex_agents": 32,
-    "critpt": 528,
-    "gdpval": 227,
-    "gpqa": 610,
-    "gpqa_diamond": 0,
-    "hle": 611,
-    "ifbench": 457,
-    "it_bench_sre": 28,
-    "lcr": 543,
-    "livecodebench": 207,
+    "atlas_finance_aa": 25,
+    "automationbench_aa": 133,
+    "critpt": 530,
+    "critpt_v2_hard": 151,
+    "enterprise_ops_gym_aa": 23,
+    "frontiercode": 44,
+    "frontiercode_2_0": 152,
+    "frontierphysics": 100,
+    "gdp_pdf": 104,
+    "gdpval": 168,
+    "gpqa": 568,
+    "gpqa_diamond": 174,
+    "harvey_lab_aa": 41,
+    "healthbench": 33,
+    "healthbench_professional": 33,
+    "hle": 605,
+    "hle_diamond": 178,
+    "ifbench": 451,
+    "it_bench_sre": 33,
+    "lcr": 537,
+    "livecodebench": 74,
     "math_500": 0,
+    "mka": 29,
+    "mlcr_aa": 94,
     "mmlu_pro": 0,
-    "mmmu_pro": 260,
-    "omniscience": 401,
-    "omniscience_accuracy": 521,
+    "mmmu_pro": 275,
+    "omniscience": 158,
+    "omniscience_accuracy": 586,
     "omniscience_hallucination_rate": 0,
-    "omniscience_non_halluc": 525,
-    "scicode": 603,
-    "tau2": 447,
-    "tau_banking": 195,
-    "terminalbench_hard": 439,
-    "terminalbench_v21": 0
+    "omniscience_non_halluc": 599,
+    "scicode": 602,
+    "tau2": 440,
+    "tau_banking": 68,
+    "terminal_bench_science": 155,
+    "terminalbench_4_0": 133,
+    "terminalbench_4_1": 183,
+    "terminalbench_hard": 432,
+    "terminalbench_v21": 90,
+    "vials_aa": 22
   },
-  "total_models": 657,
+  "total_models": 828,
   "parser_versions": {
-    "rsc": "0.2.0",
+    "rsc": "0.3.0",
     "official_api": "0.1.0",
     "snapshot": "0.1.0"
   },
@@ -71,7 +99,7 @@
   "stale": false,
   "freshness": {
     "stale": false,
-    "generated_at": "2026-09-20T21:07:44Z",
+    "generated_at": "2026-12-26T22:39:30Z",
     "cached_sources": [],
     "live_sources": [
       "rsc",
@@ -79,9 +107,9 @@
       "snapshot"
     ],
     "source_fetched_at": {
-      "rsc": "2026-09-20T21:07:39Z",
-      "official_api": "2026-09-20T21:07:39Z",
-      "snapshot": "2026-09-20T21:07:40Z"
+      "rsc": "2026-12-26T22:39:23Z",
+      "official_api": "2026-12-26T22:39:24Z",
+      "snapshot": "2026-12-26T22:39:26Z"
     }
   }
 }

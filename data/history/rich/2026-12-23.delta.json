@@ -1,0 +1,36 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 280,
+          "before": 295
+        }
+      },
+      "name": "Muse Ember 1.1 (High)",
+      "slug": "muse-ember-1-1-high"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 72,
+          "before": 49
+        }
+      },
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "slug": "muse-glimmer-1-5"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "changed": 2,
+    "current": 828,
+    "previous": 828,
+    "removed": 0
+  },
+  "generated_at": "2026-12-23T23:01:34Z",
+  "previous_generated_at": "2026-12-23T21:00:08Z",
+  "removed": [],
+  "version": 1
+}

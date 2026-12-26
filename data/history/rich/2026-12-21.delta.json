@@ -1,0 +1,29 @@
+{
+  "added": [
+    "muse-ember-1-1-high",
+    "muse-ember-1-1-xhigh"
+  ],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 221,
+          "before": null
+        }
+      },
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "slug": "deepseek-v4-1-flash-1214-high"
+    }
+  ],
+  "counts": {
+    "added": 2,
+    "changed": 1,
+    "current": 827,
+    "previous": 825,
+    "removed": 0
+  },
+  "generated_at": "2026-12-21T22:30:06Z",
+  "previous_generated_at": "2026-12-21T20:29:06Z",
+  "removed": [],
+  "version": 1
+}

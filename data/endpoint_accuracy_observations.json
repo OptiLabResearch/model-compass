@@ -1,381 +1,18 @@
 {
   "version": 2,
-  "parser_version": "0.4.0",
-  "generated_at": "2026-09-20T21:07:47Z",
+  "parser_version": "0.5.0",
+  "generated_at": "2026-12-26T22:39:23Z",
   "source": "artificial_analysis_endpoint_accuracy",
   "model_results": [
     {
       "model_slug": "gpt-oss-120b",
-      "fetched_at": "2026-09-20T21:07:47Z",
+      "fetched_at": "2026-12-26T22:39:23Z",
       "observations": [
         {
           "observation_type": "endpoint_accuracy",
           "source_model_id": "gpt-oss-120b",
           "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "sglang",
-          "provider_namespace": "sglang",
-          "provider_name": "SGLang",
-          "endpoint_id": "SGLang",
-          "identity_key": "gpt-oss-120b:sglang:SGLang",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 100.0,
-            "as_reference_percent": 100.0,
-            "lower": 100.0,
-            "upper": 100.0
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "amazon_bedrock",
-          "provider_namespace": "amazon_bedrock",
-          "provider_name": "Amazon",
-          "endpoint_id": "/providers/amazon_bedrock",
-          "identity_key": "gpt-oss-120b:amazon_bedrock:/providers/amazon_bedrock",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 100.77,
-            "as_reference_percent": 100.77,
-            "lower": 92.67,
-            "upper": 108.86999999999999
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "sambanova",
-          "provider_namespace": "sambanova",
-          "provider_name": "SambaNova",
-          "endpoint_id": "/providers/sambanova",
-          "identity_key": "gpt-oss-120b:sambanova:/providers/sambanova",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 98.15,
-            "as_reference_percent": 98.15,
-            "lower": 91.03,
-            "upper": 105.27000000000001
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "parasail",
-          "provider_namespace": "parasail",
-          "provider_name": "Parasail",
-          "endpoint_id": "/providers/parasail",
-          "identity_key": "gpt-oss-120b:parasail:/providers/parasail",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 97.9,
-            "as_reference_percent": 97.9,
-            "lower": 89.25,
-            "upper": 106.55000000000001
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "coreweave",
-          "provider_namespace": "coreweave",
-          "provider_name": "CoreWeave",
-          "endpoint_id": "/providers/coreweave",
-          "identity_key": "gpt-oss-120b:coreweave:/providers/coreweave",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 97.63,
-            "as_reference_percent": 97.63,
-            "lower": 90.53,
-            "upper": 104.72999999999999
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "deepinfra/base",
-          "provider_namespace": "deepinfra",
-          "provider_name": "DeepInfra",
-          "endpoint_id": "/providers/deepinfra",
-          "identity_key": "gpt-oss-120b:deepinfra/base:/providers/deepinfra",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 97.01,
-            "as_reference_percent": 97.01,
-            "lower": 86.74000000000001,
-            "upper": 107.28
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "scaleway",
-          "provider_namespace": "scaleway",
-          "provider_name": "Scaleway",
-          "endpoint_id": "/providers/scaleway",
-          "identity_key": "gpt-oss-120b:scaleway:/providers/scaleway",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 96.61,
-            "as_reference_percent": 96.61,
-            "lower": 88.67,
-            "upper": 104.55
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "nebius",
-          "provider_namespace": "nebius",
-          "provider_name": "Nebius (Base)",
-          "endpoint_id": "/providers/nebius",
-          "identity_key": "gpt-oss-120b:nebius:/providers/nebius",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 96.59,
-            "as_reference_percent": 96.59,
-            "lower": 88.09,
-            "upper": 105.09
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "azure",
-          "provider_namespace": "azure",
-          "provider_name": "Azure",
-          "endpoint_id": "/providers/azure",
-          "identity_key": "gpt-oss-120b:azure:/providers/azure",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 92.9,
-            "as_reference_percent": 92.9,
-            "lower": 85.7,
-            "upper": 100.10000000000001
-          },
-          "classification": "unknown",
-          "derived_classification": "reference_consistent",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "novita",
-          "provider_namespace": "novita",
-          "provider_name": "Novita",
-          "endpoint_id": "/providers/novita",
-          "identity_key": "gpt-oss-120b:novita:/providers/novita",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 90.84,
-            "as_reference_percent": 90.84,
-            "lower": 81.83,
-            "upper": 99.85000000000001
-          },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "cerebras",
-          "provider_namespace": "cerebras",
-          "provider_name": "Cerebras",
-          "endpoint_id": "/providers/cerebras",
-          "identity_key": "gpt-oss-120b:cerebras:/providers/cerebras",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 87.28,
-            "as_reference_percent": 87.28,
-            "lower": 79.36,
-            "upper": 95.2
-          },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
+          "model_name": "gpt-oss-120b",
           "provider_id": "groq",
           "provider_namespace": "groq",
           "provider_name": "Groq",
@@ -383,24 +20,40 @@
           "identity_key": "gpt-oss-120b:groq:/providers/groq",
           "index_version": "1.0",
           "accuracy": {
-            "mid": 86.36,
-            "as_reference_percent": 86.36,
-            "lower": 77.73,
-            "upper": 94.99
+            "mid": 90.3,
+            "as_reference_percent": 90.3,
+            "lower": 82.7,
+            "upper": 97.89999999999999
           },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
+          "classification": "below_reference",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.278,
+              "reasoningTokensPerTask": 1969.25,
+              "answerTokensPerTask": 387.814
+            },
+            "hle250": {
+              "rawScore": 0.1664,
+              "reasoningTokensPerTask": 22466.2388,
+              "answerTokensPerTask": 456.4856
+            },
+            "lcr25": {
+              "rawScore": 0.4784,
+              "reasoningTokensPerTask": 1568.16,
+              "answerTokensPerTask": 153.5632
+            }
+          },
           "output_tokens_per_task": null,
           "repeat_counts": {},
-          "measurement_date": null,
+          "measurement_date": "2026-10-08",
           "reference": {},
-          "notes": null,
+          "notes": "On tool use, about 7% of tasks fail because Groq's API rejects function calls whose arguments don't exactly match the tool's schema (e.g. a year sent as text, not a number). The model keeps producing the same arguments, so retries don't help. On HLE, some long answers are cut off at Groq's 65,000-token output limit.",
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
             "point_in_time": true
           }
         },
@@ -408,32 +61,195 @@
           "observation_type": "endpoint_accuracy",
           "source_model_id": "gpt-oss-120b",
           "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "deepinfra/turbo",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "scaleway",
+          "provider_namespace": "scaleway",
+          "provider_name": "Scaleway",
+          "endpoint_id": "/providers/scaleway",
+          "identity_key": "gpt-oss-120b:scaleway:/providers/scaleway",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 97.6,
+            "as_reference_percent": 97.6,
+            "lower": 90.39999999999999,
+            "upper": 104.8
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.3793,
+              "reasoningTokensPerTask": 1950.6686666666667,
+              "answerTokensPerTask": 451.5606666666667
+            },
+            "hle250": {
+              "rawScore": 0.158,
+              "reasoningTokensPerTask": 17710.6756,
+              "answerTokensPerTask": 326.172
+            },
+            "lcr25": {
+              "rawScore": 0.4768,
+              "reasoningTokensPerTask": 1536.4576,
+              "answerTokensPerTask": 152.9872
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": "This endpoint caps output at 32,000 tokens, which slightly lowers the HLE score.",
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "coreweave",
+          "provider_namespace": "coreweave",
+          "provider_name": "CoreWeave",
+          "endpoint_id": "/providers/coreweave",
+          "identity_key": "gpt-oss-120b:coreweave:/providers/coreweave",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 99.7,
+            "as_reference_percent": 99.7,
+            "lower": 92.8,
+            "upper": 106.60000000000001
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.3607,
+              "reasoningTokensPerTask": 1980.5233333333333,
+              "answerTokensPerTask": 447
+            },
+            "hle250": {
+              "rawScore": 0.1832,
+              "reasoningTokensPerTask": 25821.3756,
+              "answerTokensPerTask": 431.086
+            },
+            "lcr25": {
+              "rawScore": 0.4592,
+              "reasoningTokensPerTask": 1498.544,
+              "answerTokensPerTask": 163.84
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "azure",
+          "provider_namespace": "azure",
+          "provider_name": "Azure",
+          "endpoint_id": "/providers/azure",
+          "identity_key": "gpt-oss-120b:azure:/providers/azure",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 96.6,
+            "as_reference_percent": 96.6,
+            "lower": 89.6,
+            "upper": 103.6
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.3433,
+              "reasoningTokensPerTask": 2066.25,
+              "answerTokensPerTask": 408.7853333333333
+            },
+            "hle250": {
+              "rawScore": 0.1756,
+              "reasoningTokensPerTask": 22987.926,
+              "answerTokensPerTask": 454.0792
+            },
+            "lcr25": {
+              "rawScore": 0.4592,
+              "reasoningTokensPerTask": 1434.6864,
+              "answerTokensPerTask": 156.952
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": "BFCL: A small (4.3%) portion of tool-use requests fail on this endpoint due to a server-side tool handling error.",
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "deepinfra",
           "provider_namespace": "deepinfra",
-          "provider_name": "DeepInfra (Turbo)",
+          "provider_name": "DeepInfra",
           "endpoint_id": "/providers/deepinfra",
-          "identity_key": "gpt-oss-120b:deepinfra/turbo:/providers/deepinfra",
+          "identity_key": "gpt-oss-120b:deepinfra:/providers/deepinfra",
           "index_version": "1.0",
           "accuracy": {
-            "mid": 84.4,
-            "as_reference_percent": 84.4,
-            "lower": 75.59,
-            "upper": 93.21000000000001
+            "mid": 97.6,
+            "as_reference_percent": 97.6,
+            "lower": 87.69999999999999,
+            "upper": 107.5
           },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.376,
+              "reasoningTokensPerTask": 1883.8906666666667,
+              "answerTokensPerTask": 382.7246666666667
+            },
+            "hle250": {
+              "rawScore": 0.1816,
+              "reasoningTokensPerTask": 26387.1188,
+              "answerTokensPerTask": 343.0672
+            },
+            "lcr25": {
+              "rawScore": 0.4128,
+              "reasoningTokensPerTask": 1299.2672,
+              "answerTokensPerTask": 133.7024
+            }
+          },
           "output_tokens_per_task": null,
           "repeat_counts": {},
-          "measurement_date": null,
+          "measurement_date": "2026-10-08",
           "reference": {},
           "notes": null,
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
             "point_in_time": true
           }
         },
@@ -441,32 +257,48 @@
           "observation_type": "endpoint_accuracy",
           "source_model_id": "gpt-oss-120b",
           "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "togetherai",
-          "provider_namespace": "togetherai",
-          "provider_name": "Together AI",
-          "endpoint_id": "/providers/togetherai",
-          "identity_key": "gpt-oss-120b:togetherai:/providers/togetherai",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "cerebras",
+          "provider_namespace": "cerebras",
+          "provider_name": "Cerebras",
+          "endpoint_id": "/providers/cerebras",
+          "identity_key": "gpt-oss-120b:cerebras:/providers/cerebras",
           "index_version": "1.0",
           "accuracy": {
-            "mid": 76.71,
-            "as_reference_percent": 76.71,
-            "lower": 68.21,
-            "upper": 85.21
+            "mid": 91.8,
+            "as_reference_percent": 91.8,
+            "lower": 84.89999999999999,
+            "upper": 98.7
           },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
+          "classification": "below_reference",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.352,
+              "reasoningTokensPerTask": 1270.3866666666668,
+              "answerTokensPerTask": 412.76733333333334
+            },
+            "hle250": {
+              "rawScore": 0.1572,
+              "reasoningTokensPerTask": 22679.88,
+              "answerTokensPerTask": 505.4876
+            },
+            "lcr25": {
+              "rawScore": 0.4304,
+              "reasoningTokensPerTask": 1647.0992,
+              "answerTokensPerTask": 137.9168
+            }
+          },
           "output_tokens_per_task": null,
           "repeat_counts": {},
-          "measurement_date": null,
+          "measurement_date": "2026-10-13",
           "reference": {},
-          "notes": null,
+          "notes": "Long-context (AA-LCR) and reasoning (HLE) scores measure below the reference. We did not observe output truncation or reduced reasoning token counts on this endpoint.",
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
             "point_in_time": true
           }
         },
@@ -474,71 +306,348 @@
           "observation_type": "endpoint_accuracy",
           "source_model_id": "gpt-oss-120b",
           "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "crusoe",
+          "provider_namespace": "crusoe",
+          "provider_name": "Crusoe",
+          "endpoint_id": "/providers/crusoe",
+          "identity_key": "gpt-oss-120b:crusoe:/providers/crusoe",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 99.6,
+            "as_reference_percent": 99.6,
+            "lower": 92.39999999999999,
+            "upper": 106.8
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.3933,
+              "reasoningTokensPerTask": 1925.8193333333334,
+              "answerTokensPerTask": 445.9033333333333
+            },
+            "hle250": {
+              "rawScore": 0.1812,
+              "reasoningTokensPerTask": 21432.982,
+              "answerTokensPerTask": 352.2548
+            },
+            "lcr25": {
+              "rawScore": 0.4208,
+              "reasoningTokensPerTask": 1466.7312,
+              "answerTokensPerTask": 151.4992
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-22",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "baseten",
+          "provider_namespace": "baseten",
+          "provider_name": "Baseten",
+          "endpoint_id": "/providers/baseten",
+          "identity_key": "gpt-oss-120b:baseten:/providers/baseten",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 99.9,
+            "as_reference_percent": 99.9,
+            "lower": 92.2,
+            "upper": 107.60000000000001
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.392,
+              "reasoningTokensPerTask": 2186.4473333333335,
+              "answerTokensPerTask": 498.19933333333336
+            },
+            "hle250": {
+              "rawScore": 0.1756,
+              "reasoningTokensPerTask": 24598.2564,
+              "answerTokensPerTask": 366.0776
+            },
+            "lcr25": {
+              "rawScore": 0.4432,
+              "reasoningTokensPerTask": 1431.2384,
+              "answerTokensPerTask": 135.7488
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-14",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "sambanova",
+          "provider_namespace": "sambanova",
+          "provider_name": "SambaNova",
+          "endpoint_id": "/providers/sambanova",
+          "identity_key": "gpt-oss-120b:sambanova:/providers/sambanova",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 98.5,
+            "as_reference_percent": 98.5,
+            "lower": 91.7,
+            "upper": 105.3
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.3347,
+              "reasoningTokensPerTask": 1642.852,
+              "answerTokensPerTask": 357.19466666666665
+            },
+            "hle250": {
+              "rawScore": 0.1792,
+              "reasoningTokensPerTask": 24690.626,
+              "answerTokensPerTask": 487.4504
+            },
+            "lcr25": {
+              "rawScore": 0.488,
+              "reasoningTokensPerTask": 1498.0752,
+              "answerTokensPerTask": 153.6992
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "parasail",
+          "provider_namespace": "parasail",
+          "provider_name": "Parasail",
+          "endpoint_id": "/providers/parasail",
+          "identity_key": "gpt-oss-120b:parasail:/providers/parasail",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 97.2,
+            "as_reference_percent": 97.2,
+            "lower": 89.8,
+            "upper": 104.60000000000001
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.374,
+              "reasoningTokensPerTask": 1993.282,
+              "answerTokensPerTask": 456.05133333333333
+            },
+            "hle250": {
+              "rawScore": 0.1756,
+              "reasoningTokensPerTask": 25655.8616,
+              "answerTokensPerTask": 497.7012
+            },
+            "lcr25": {
+              "rawScore": 0.4272,
+              "reasoningTokensPerTask": 1463.6192,
+              "answerTokensPerTask": 146.2512
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-13",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "nebius",
+          "provider_namespace": "nebius",
+          "provider_name": "Nebius (Base)",
+          "endpoint_id": "/providers/nebius",
+          "identity_key": "gpt-oss-120b:nebius:/providers/nebius",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 101.7,
+            "as_reference_percent": 101.7,
+            "lower": 93.4,
+            "upper": 110.0
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.362,
+              "reasoningTokensPerTask": 1980.4193333333333,
+              "answerTokensPerTask": 442.40066666666667
+            },
+            "hle250": {
+              "rawScore": 0.1916,
+              "reasoningTokensPerTask": 26271.8832,
+              "answerTokensPerTask": 468.676
+            },
+            "lcr25": {
+              "rawScore": 0.4624,
+              "reasoningTokensPerTask": 1469.6096,
+              "answerTokensPerTask": 152.6944
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
+          "provider_id": "amazon_bedrock",
+          "provider_namespace": "amazon_bedrock",
+          "provider_name": "Amazon",
+          "endpoint_id": "/providers/amazon_bedrock",
+          "identity_key": "gpt-oss-120b:amazon_bedrock:/providers/amazon_bedrock",
+          "index_version": "1.0",
+          "accuracy": {
+            "mid": 104.0,
+            "as_reference_percent": 104.0,
+            "lower": 96.7,
+            "upper": 111.3
+          },
+          "classification": "reference_consistent",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.376,
+              "reasoningTokensPerTask": 1925.6346666666666,
+              "answerTokensPerTask": 422.208
+            },
+            "hle250": {
+              "rawScore": 0.2008,
+              "reasoningTokensPerTask": 25393.2492,
+              "answerTokensPerTask": 456.214
+            },
+            "lcr25": {
+              "rawScore": 0.4512,
+              "reasoningTokensPerTask": 1488.1792,
+              "answerTokensPerTask": 153.0528
+            }
+          },
+          "output_tokens_per_task": null,
+          "repeat_counts": {},
+          "measurement_date": "2026-10-08",
+          "reference": {},
+          "notes": null,
+          "provenance": {
+            "source": "artificial_analysis_endpoint_accuracy",
+            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
+            "point_in_time": true
+          }
+        },
+        {
+          "observation_type": "endpoint_accuracy",
+          "source_model_id": "gpt-oss-120b",
+          "model_slug": "gpt-oss-120b",
+          "model_name": "gpt-oss-120b",
           "provider_id": "google",
           "provider_namespace": "google",
-          "provider_name": "Google Vertex",
+          "provider_name": "Google (Vertex)",
           "endpoint_id": "/providers/google",
           "identity_key": "gpt-oss-120b:google:/providers/google",
           "index_version": "1.0",
           "accuracy": {
-            "mid": 72.2,
-            "as_reference_percent": 72.2,
-            "lower": 65.41,
-            "upper": 78.99000000000001
+            "mid": 78.2,
+            "as_reference_percent": 78.2,
+            "lower": 71.7,
+            "upper": 84.7
           },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
+          "classification": "below_reference",
+          "derived_classification": null,
+          "components": {
+            "bfcl500": {
+              "rawScore": 0.2227,
+              "reasoningTokensPerTask": 3079.6513333333332,
+              "answerTokensPerTask": 675.8593333333333
+            },
+            "hle250": {
+              "rawScore": 0.1484,
+              "reasoningTokensPerTask": 15841.1592,
+              "answerTokensPerTask": 917.1236
+            },
+            "lcr25": {
+              "rawScore": 0.4256,
+              "reasoningTokensPerTask": 1387.7184,
+              "answerTokensPerTask": 146.8192
+            }
+          },
           "output_tokens_per_task": null,
           "repeat_counts": {},
-          "measurement_date": null,
+          "measurement_date": "2026-10-14",
           "reference": {},
-          "notes": null,
+          "notes": "On tool use (BFCL), this endpoint fills optional function arguments with placeholder values (such as 0 or -1) more often than other endpoints, so many calls are marked incorrect. On HLE it also uses fewer reasoning tokens than the reference (about 9,000 vs 14,500 per question).",
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
-            "point_in_time": true
-          }
-        },
-        {
-          "observation_type": "endpoint_accuracy",
-          "source_model_id": "gpt-oss-120b",
-          "model_slug": "gpt-oss-120b",
-          "model_name": "gpt-oss-120b (high)",
-          "provider_id": "cloudflare",
-          "provider_namespace": "cloudflare",
-          "provider_name": "Cloudflare",
-          "endpoint_id": "/providers/cloudflare",
-          "identity_key": "gpt-oss-120b:cloudflare:/providers/cloudflare",
-          "index_version": "1.0",
-          "accuracy": {
-            "mid": 69.83,
-            "as_reference_percent": 69.83,
-            "lower": 61.33,
-            "upper": 78.33
-          },
-          "classification": "unknown",
-          "derived_classification": "below_reference",
-          "components": {},
-          "output_tokens_per_task": null,
-          "repeat_counts": {},
-          "measurement_date": null,
-          "reference": {},
-          "notes": null,
-          "provenance": {
-            "source": "artificial_analysis_endpoint_accuracy",
-            "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-09-20T21:07:47Z",
-            "parser_version": "0.4.0",
+            "fetched_at": "2026-12-26T22:39:23Z",
+            "parser_version": "0.5.0",
             "point_in_time": true
           }
         }
       ],
       "coverage": {
-        "endpoints": 16
+        "endpoints": 13
       }
     }
   ],
@@ -550,383 +659,20 @@
     "successful_models": 1,
     "retained_stale_models": 0,
     "models": 1,
-    "endpoints": 16,
+    "endpoints": 13,
     "index_versions": [
       "1.0"
     ],
     "retention_days": 14,
     "partial": false
   },
-  "observation_count": 16,
+  "observation_count": 13,
   "observations": [
     {
       "observation_type": "endpoint_accuracy",
       "source_model_id": "gpt-oss-120b",
       "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "sglang",
-      "provider_namespace": "sglang",
-      "provider_name": "SGLang",
-      "endpoint_id": "SGLang",
-      "identity_key": "gpt-oss-120b:sglang:SGLang",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 100.0,
-        "as_reference_percent": 100.0,
-        "lower": 100.0,
-        "upper": 100.0
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "amazon_bedrock",
-      "provider_namespace": "amazon_bedrock",
-      "provider_name": "Amazon",
-      "endpoint_id": "/providers/amazon_bedrock",
-      "identity_key": "gpt-oss-120b:amazon_bedrock:/providers/amazon_bedrock",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 100.77,
-        "as_reference_percent": 100.77,
-        "lower": 92.67,
-        "upper": 108.86999999999999
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "sambanova",
-      "provider_namespace": "sambanova",
-      "provider_name": "SambaNova",
-      "endpoint_id": "/providers/sambanova",
-      "identity_key": "gpt-oss-120b:sambanova:/providers/sambanova",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 98.15,
-        "as_reference_percent": 98.15,
-        "lower": 91.03,
-        "upper": 105.27000000000001
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "parasail",
-      "provider_namespace": "parasail",
-      "provider_name": "Parasail",
-      "endpoint_id": "/providers/parasail",
-      "identity_key": "gpt-oss-120b:parasail:/providers/parasail",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 97.9,
-        "as_reference_percent": 97.9,
-        "lower": 89.25,
-        "upper": 106.55000000000001
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "coreweave",
-      "provider_namespace": "coreweave",
-      "provider_name": "CoreWeave",
-      "endpoint_id": "/providers/coreweave",
-      "identity_key": "gpt-oss-120b:coreweave:/providers/coreweave",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 97.63,
-        "as_reference_percent": 97.63,
-        "lower": 90.53,
-        "upper": 104.72999999999999
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "deepinfra/base",
-      "provider_namespace": "deepinfra",
-      "provider_name": "DeepInfra",
-      "endpoint_id": "/providers/deepinfra",
-      "identity_key": "gpt-oss-120b:deepinfra/base:/providers/deepinfra",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 97.01,
-        "as_reference_percent": 97.01,
-        "lower": 86.74000000000001,
-        "upper": 107.28
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "scaleway",
-      "provider_namespace": "scaleway",
-      "provider_name": "Scaleway",
-      "endpoint_id": "/providers/scaleway",
-      "identity_key": "gpt-oss-120b:scaleway:/providers/scaleway",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 96.61,
-        "as_reference_percent": 96.61,
-        "lower": 88.67,
-        "upper": 104.55
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "nebius",
-      "provider_namespace": "nebius",
-      "provider_name": "Nebius (Base)",
-      "endpoint_id": "/providers/nebius",
-      "identity_key": "gpt-oss-120b:nebius:/providers/nebius",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 96.59,
-        "as_reference_percent": 96.59,
-        "lower": 88.09,
-        "upper": 105.09
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "azure",
-      "provider_namespace": "azure",
-      "provider_name": "Azure",
-      "endpoint_id": "/providers/azure",
-      "identity_key": "gpt-oss-120b:azure:/providers/azure",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 92.9,
-        "as_reference_percent": 92.9,
-        "lower": 85.7,
-        "upper": 100.10000000000001
-      },
-      "classification": "unknown",
-      "derived_classification": "reference_consistent",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "novita",
-      "provider_namespace": "novita",
-      "provider_name": "Novita",
-      "endpoint_id": "/providers/novita",
-      "identity_key": "gpt-oss-120b:novita:/providers/novita",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 90.84,
-        "as_reference_percent": 90.84,
-        "lower": 81.83,
-        "upper": 99.85000000000001
-      },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "cerebras",
-      "provider_namespace": "cerebras",
-      "provider_name": "Cerebras",
-      "endpoint_id": "/providers/cerebras",
-      "identity_key": "gpt-oss-120b:cerebras:/providers/cerebras",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 87.28,
-        "as_reference_percent": 87.28,
-        "lower": 79.36,
-        "upper": 95.2
-      },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
+      "model_name": "gpt-oss-120b",
       "provider_id": "groq",
       "provider_namespace": "groq",
       "provider_name": "Groq",
@@ -934,24 +680,40 @@
       "identity_key": "gpt-oss-120b:groq:/providers/groq",
       "index_version": "1.0",
       "accuracy": {
-        "mid": 86.36,
-        "as_reference_percent": 86.36,
-        "lower": 77.73,
-        "upper": 94.99
+        "mid": 90.3,
+        "as_reference_percent": 90.3,
+        "lower": 82.7,
+        "upper": 97.89999999999999
       },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
+      "classification": "below_reference",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.278,
+          "reasoningTokensPerTask": 1969.25,
+          "answerTokensPerTask": 387.814
+        },
+        "hle250": {
+          "rawScore": 0.1664,
+          "reasoningTokensPerTask": 22466.2388,
+          "answerTokensPerTask": 456.4856
+        },
+        "lcr25": {
+          "rawScore": 0.4784,
+          "reasoningTokensPerTask": 1568.16,
+          "answerTokensPerTask": 153.5632
+        }
+      },
       "output_tokens_per_task": null,
       "repeat_counts": {},
-      "measurement_date": null,
+      "measurement_date": "2026-10-08",
       "reference": {},
-      "notes": null,
+      "notes": "On tool use, about 7% of tasks fail because Groq's API rejects function calls whose arguments don't exactly match the tool's schema (e.g. a year sent as text, not a number). The model keeps producing the same arguments, so retries don't help. On HLE, some long answers are cut off at Groq's 65,000-token output limit.",
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
         "point_in_time": true
       }
     },
@@ -959,32 +721,195 @@
       "observation_type": "endpoint_accuracy",
       "source_model_id": "gpt-oss-120b",
       "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "deepinfra/turbo",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "scaleway",
+      "provider_namespace": "scaleway",
+      "provider_name": "Scaleway",
+      "endpoint_id": "/providers/scaleway",
+      "identity_key": "gpt-oss-120b:scaleway:/providers/scaleway",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 97.6,
+        "as_reference_percent": 97.6,
+        "lower": 90.39999999999999,
+        "upper": 104.8
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.3793,
+          "reasoningTokensPerTask": 1950.6686666666667,
+          "answerTokensPerTask": 451.5606666666667
+        },
+        "hle250": {
+          "rawScore": 0.158,
+          "reasoningTokensPerTask": 17710.6756,
+          "answerTokensPerTask": 326.172
+        },
+        "lcr25": {
+          "rawScore": 0.4768,
+          "reasoningTokensPerTask": 1536.4576,
+          "answerTokensPerTask": 152.9872
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": "This endpoint caps output at 32,000 tokens, which slightly lowers the HLE score.",
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "coreweave",
+      "provider_namespace": "coreweave",
+      "provider_name": "CoreWeave",
+      "endpoint_id": "/providers/coreweave",
+      "identity_key": "gpt-oss-120b:coreweave:/providers/coreweave",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 99.7,
+        "as_reference_percent": 99.7,
+        "lower": 92.8,
+        "upper": 106.60000000000001
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.3607,
+          "reasoningTokensPerTask": 1980.5233333333333,
+          "answerTokensPerTask": 447
+        },
+        "hle250": {
+          "rawScore": 0.1832,
+          "reasoningTokensPerTask": 25821.3756,
+          "answerTokensPerTask": 431.086
+        },
+        "lcr25": {
+          "rawScore": 0.4592,
+          "reasoningTokensPerTask": 1498.544,
+          "answerTokensPerTask": 163.84
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "azure",
+      "provider_namespace": "azure",
+      "provider_name": "Azure",
+      "endpoint_id": "/providers/azure",
+      "identity_key": "gpt-oss-120b:azure:/providers/azure",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 96.6,
+        "as_reference_percent": 96.6,
+        "lower": 89.6,
+        "upper": 103.6
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.3433,
+          "reasoningTokensPerTask": 2066.25,
+          "answerTokensPerTask": 408.7853333333333
+        },
+        "hle250": {
+          "rawScore": 0.1756,
+          "reasoningTokensPerTask": 22987.926,
+          "answerTokensPerTask": 454.0792
+        },
+        "lcr25": {
+          "rawScore": 0.4592,
+          "reasoningTokensPerTask": 1434.6864,
+          "answerTokensPerTask": 156.952
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": "BFCL: A small (4.3%) portion of tool-use requests fail on this endpoint due to a server-side tool handling error.",
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "deepinfra",
       "provider_namespace": "deepinfra",
-      "provider_name": "DeepInfra (Turbo)",
+      "provider_name": "DeepInfra",
       "endpoint_id": "/providers/deepinfra",
-      "identity_key": "gpt-oss-120b:deepinfra/turbo:/providers/deepinfra",
+      "identity_key": "gpt-oss-120b:deepinfra:/providers/deepinfra",
       "index_version": "1.0",
       "accuracy": {
-        "mid": 84.4,
-        "as_reference_percent": 84.4,
-        "lower": 75.59,
-        "upper": 93.21000000000001
+        "mid": 97.6,
+        "as_reference_percent": 97.6,
+        "lower": 87.69999999999999,
+        "upper": 107.5
       },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.376,
+          "reasoningTokensPerTask": 1883.8906666666667,
+          "answerTokensPerTask": 382.7246666666667
+        },
+        "hle250": {
+          "rawScore": 0.1816,
+          "reasoningTokensPerTask": 26387.1188,
+          "answerTokensPerTask": 343.0672
+        },
+        "lcr25": {
+          "rawScore": 0.4128,
+          "reasoningTokensPerTask": 1299.2672,
+          "answerTokensPerTask": 133.7024
+        }
+      },
       "output_tokens_per_task": null,
       "repeat_counts": {},
-      "measurement_date": null,
+      "measurement_date": "2026-10-08",
       "reference": {},
       "notes": null,
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
         "point_in_time": true
       }
     },
@@ -992,32 +917,48 @@
       "observation_type": "endpoint_accuracy",
       "source_model_id": "gpt-oss-120b",
       "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "togetherai",
-      "provider_namespace": "togetherai",
-      "provider_name": "Together AI",
-      "endpoint_id": "/providers/togetherai",
-      "identity_key": "gpt-oss-120b:togetherai:/providers/togetherai",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "cerebras",
+      "provider_namespace": "cerebras",
+      "provider_name": "Cerebras",
+      "endpoint_id": "/providers/cerebras",
+      "identity_key": "gpt-oss-120b:cerebras:/providers/cerebras",
       "index_version": "1.0",
       "accuracy": {
-        "mid": 76.71,
-        "as_reference_percent": 76.71,
-        "lower": 68.21,
-        "upper": 85.21
+        "mid": 91.8,
+        "as_reference_percent": 91.8,
+        "lower": 84.89999999999999,
+        "upper": 98.7
       },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
+      "classification": "below_reference",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.352,
+          "reasoningTokensPerTask": 1270.3866666666668,
+          "answerTokensPerTask": 412.76733333333334
+        },
+        "hle250": {
+          "rawScore": 0.1572,
+          "reasoningTokensPerTask": 22679.88,
+          "answerTokensPerTask": 505.4876
+        },
+        "lcr25": {
+          "rawScore": 0.4304,
+          "reasoningTokensPerTask": 1647.0992,
+          "answerTokensPerTask": 137.9168
+        }
+      },
       "output_tokens_per_task": null,
       "repeat_counts": {},
-      "measurement_date": null,
+      "measurement_date": "2026-10-13",
       "reference": {},
-      "notes": null,
+      "notes": "Long-context (AA-LCR) and reasoning (HLE) scores measure below the reference. We did not observe output truncation or reduced reasoning token counts on this endpoint.",
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
         "point_in_time": true
       }
     },
@@ -1025,65 +966,342 @@
       "observation_type": "endpoint_accuracy",
       "source_model_id": "gpt-oss-120b",
       "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "crusoe",
+      "provider_namespace": "crusoe",
+      "provider_name": "Crusoe",
+      "endpoint_id": "/providers/crusoe",
+      "identity_key": "gpt-oss-120b:crusoe:/providers/crusoe",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 99.6,
+        "as_reference_percent": 99.6,
+        "lower": 92.39999999999999,
+        "upper": 106.8
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.3933,
+          "reasoningTokensPerTask": 1925.8193333333334,
+          "answerTokensPerTask": 445.9033333333333
+        },
+        "hle250": {
+          "rawScore": 0.1812,
+          "reasoningTokensPerTask": 21432.982,
+          "answerTokensPerTask": 352.2548
+        },
+        "lcr25": {
+          "rawScore": 0.4208,
+          "reasoningTokensPerTask": 1466.7312,
+          "answerTokensPerTask": 151.4992
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-22",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "baseten",
+      "provider_namespace": "baseten",
+      "provider_name": "Baseten",
+      "endpoint_id": "/providers/baseten",
+      "identity_key": "gpt-oss-120b:baseten:/providers/baseten",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 99.9,
+        "as_reference_percent": 99.9,
+        "lower": 92.2,
+        "upper": 107.60000000000001
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.392,
+          "reasoningTokensPerTask": 2186.4473333333335,
+          "answerTokensPerTask": 498.19933333333336
+        },
+        "hle250": {
+          "rawScore": 0.1756,
+          "reasoningTokensPerTask": 24598.2564,
+          "answerTokensPerTask": 366.0776
+        },
+        "lcr25": {
+          "rawScore": 0.4432,
+          "reasoningTokensPerTask": 1431.2384,
+          "answerTokensPerTask": 135.7488
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-14",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "sambanova",
+      "provider_namespace": "sambanova",
+      "provider_name": "SambaNova",
+      "endpoint_id": "/providers/sambanova",
+      "identity_key": "gpt-oss-120b:sambanova:/providers/sambanova",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 98.5,
+        "as_reference_percent": 98.5,
+        "lower": 91.7,
+        "upper": 105.3
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.3347,
+          "reasoningTokensPerTask": 1642.852,
+          "answerTokensPerTask": 357.19466666666665
+        },
+        "hle250": {
+          "rawScore": 0.1792,
+          "reasoningTokensPerTask": 24690.626,
+          "answerTokensPerTask": 487.4504
+        },
+        "lcr25": {
+          "rawScore": 0.488,
+          "reasoningTokensPerTask": 1498.0752,
+          "answerTokensPerTask": 153.6992
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "parasail",
+      "provider_namespace": "parasail",
+      "provider_name": "Parasail",
+      "endpoint_id": "/providers/parasail",
+      "identity_key": "gpt-oss-120b:parasail:/providers/parasail",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 97.2,
+        "as_reference_percent": 97.2,
+        "lower": 89.8,
+        "upper": 104.60000000000001
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.374,
+          "reasoningTokensPerTask": 1993.282,
+          "answerTokensPerTask": 456.05133333333333
+        },
+        "hle250": {
+          "rawScore": 0.1756,
+          "reasoningTokensPerTask": 25655.8616,
+          "answerTokensPerTask": 497.7012
+        },
+        "lcr25": {
+          "rawScore": 0.4272,
+          "reasoningTokensPerTask": 1463.6192,
+          "answerTokensPerTask": 146.2512
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-13",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "nebius",
+      "provider_namespace": "nebius",
+      "provider_name": "Nebius (Base)",
+      "endpoint_id": "/providers/nebius",
+      "identity_key": "gpt-oss-120b:nebius:/providers/nebius",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 101.7,
+        "as_reference_percent": 101.7,
+        "lower": 93.4,
+        "upper": 110.0
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.362,
+          "reasoningTokensPerTask": 1980.4193333333333,
+          "answerTokensPerTask": 442.40066666666667
+        },
+        "hle250": {
+          "rawScore": 0.1916,
+          "reasoningTokensPerTask": 26271.8832,
+          "answerTokensPerTask": 468.676
+        },
+        "lcr25": {
+          "rawScore": 0.4624,
+          "reasoningTokensPerTask": 1469.6096,
+          "answerTokensPerTask": 152.6944
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "provider_id": "amazon_bedrock",
+      "provider_namespace": "amazon_bedrock",
+      "provider_name": "Amazon",
+      "endpoint_id": "/providers/amazon_bedrock",
+      "identity_key": "gpt-oss-120b:amazon_bedrock:/providers/amazon_bedrock",
+      "index_version": "1.0",
+      "accuracy": {
+        "mid": 104.0,
+        "as_reference_percent": 104.0,
+        "lower": 96.7,
+        "upper": 111.3
+      },
+      "classification": "reference_consistent",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.376,
+          "reasoningTokensPerTask": 1925.6346666666666,
+          "answerTokensPerTask": 422.208
+        },
+        "hle250": {
+          "rawScore": 0.2008,
+          "reasoningTokensPerTask": 25393.2492,
+          "answerTokensPerTask": 456.214
+        },
+        "lcr25": {
+          "rawScore": 0.4512,
+          "reasoningTokensPerTask": 1488.1792,
+          "answerTokensPerTask": 153.0528
+        }
+      },
+      "output_tokens_per_task": null,
+      "repeat_counts": {},
+      "measurement_date": "2026-10-08",
+      "reference": {},
+      "notes": null,
+      "provenance": {
+        "source": "artificial_analysis_endpoint_accuracy",
+        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
+        "point_in_time": true
+      }
+    },
+    {
+      "observation_type": "endpoint_accuracy",
+      "source_model_id": "gpt-oss-120b",
+      "model_slug": "gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
       "provider_id": "google",
       "provider_namespace": "google",
-      "provider_name": "Google Vertex",
+      "provider_name": "Google (Vertex)",
       "endpoint_id": "/providers/google",
       "identity_key": "gpt-oss-120b:google:/providers/google",
       "index_version": "1.0",
       "accuracy": {
-        "mid": 72.2,
-        "as_reference_percent": 72.2,
-        "lower": 65.41,
-        "upper": 78.99000000000001
+        "mid": 78.2,
+        "as_reference_percent": 78.2,
+        "lower": 71.7,
+        "upper": 84.7
       },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
+      "classification": "below_reference",
+      "derived_classification": null,
+      "components": {
+        "bfcl500": {
+          "rawScore": 0.2227,
+          "reasoningTokensPerTask": 3079.6513333333332,
+          "answerTokensPerTask": 675.8593333333333
+        },
+        "hle250": {
+          "rawScore": 0.1484,
+          "reasoningTokensPerTask": 15841.1592,
+          "answerTokensPerTask": 917.1236
+        },
+        "lcr25": {
+          "rawScore": 0.4256,
+          "reasoningTokensPerTask": 1387.7184,
+          "answerTokensPerTask": 146.8192
+        }
+      },
       "output_tokens_per_task": null,
       "repeat_counts": {},
-      "measurement_date": null,
+      "measurement_date": "2026-10-14",
       "reference": {},
-      "notes": null,
+      "notes": "On tool use (BFCL), this endpoint fills optional function arguments with placeholder values (such as 0 or -1) more often than other endpoints, so many calls are marked incorrect. On HLE it also uses fewer reasoning tokens than the reference (about 9,000 vs 14,500 per question).",
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
-        "point_in_time": true
-      }
-    },
-    {
-      "observation_type": "endpoint_accuracy",
-      "source_model_id": "gpt-oss-120b",
-      "model_slug": "gpt-oss-120b",
-      "model_name": "gpt-oss-120b (high)",
-      "provider_id": "cloudflare",
-      "provider_namespace": "cloudflare",
-      "provider_name": "Cloudflare",
-      "endpoint_id": "/providers/cloudflare",
-      "identity_key": "gpt-oss-120b:cloudflare:/providers/cloudflare",
-      "index_version": "1.0",
-      "accuracy": {
-        "mid": 69.83,
-        "as_reference_percent": 69.83,
-        "lower": 61.33,
-        "upper": 78.33
-      },
-      "classification": "unknown",
-      "derived_classification": "below_reference",
-      "components": {},
-      "output_tokens_per_task": null,
-      "repeat_counts": {},
-      "measurement_date": null,
-      "reference": {},
-      "notes": null,
-      "provenance": {
-        "source": "artificial_analysis_endpoint_accuracy",
-        "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-09-20T21:07:47Z",
-        "parser_version": "0.4.0",
+        "fetched_at": "2026-12-26T22:39:23Z",
+        "parser_version": "0.5.0",
         "point_in_time": true
       }
     }

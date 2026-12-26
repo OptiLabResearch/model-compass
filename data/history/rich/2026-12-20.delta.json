@@ -1,0 +1,36 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 94,
+          "before": 89
+        }
+      },
+      "name": "Inkling 2 Mini",
+      "slug": "inkling-2-mini"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 15,
+          "before": 14
+        }
+      },
+      "name": "Phi-4 Mini Instruct",
+      "slug": "phi-4-mini"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "changed": 2,
+    "current": 814,
+    "previous": 814,
+    "removed": 0
+  },
+  "generated_at": "2026-12-20T22:17:07Z",
+  "previous_generated_at": "2026-12-20T20:15:05Z",
+  "removed": [],
+  "version": 1
+}
