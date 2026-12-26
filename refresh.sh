@@ -38,6 +38,7 @@ python3 scripts/build_site_from_aa.py --days 0
 python3 scripts/release_articles.py --refresh
 python3 scripts/export_history_csv.py
 python3 scripts/export_benchmarks_json.py
+python3 scripts/export_public_extras.py
 python3 scripts/prune_aa_cache.py --max-age-days 7 --apply --quiet
 python3 scripts/check.py --scope site
 

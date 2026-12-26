@@ -53,8 +53,11 @@ jobs:
       - name: Export static benchmarks JSON
         run: python3 scripts/export_benchmarks_json.py
 
+      - name: Export compact public summary, schema, alerts, and trends
+        run: python3 scripts/export_public_extras.py
+
       - name: Refresh provider observations (OpenRouter public API)
-        run: python3 scripts/aa/openrouter_source.py --max-endpoints 25
+        run: python3 scripts/aa/openrouter_source.py --max-endpoints 25 --always-include openai/gpt-oss-120b
 
       - name: Refresh Gate-D Endpoint Accuracy evidence
         run: python3 -m scripts.aa.endpoint_accuracy gpt-oss-120b
@@ -73,7 +76,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/data/models.json public/data/benchmarks.json \
-            public/data/changelog.json data/release_articles.json \
+            public/data/changelog.json public/data/latest-summary.json \
+            public/data/alerts.json public/data/history-trends.json \
+            public/data/schema/models.schema.json \
+            data/release_articles.json data/alerts.json \
             data/enrichment_cache.json data/history/ \
             data/aa_models_v2.json data/aa_pipeline_report.json \
             data/openrouter_observations.json data/coding_agent_observations.json \

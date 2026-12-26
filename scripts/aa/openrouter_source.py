@@ -73,14 +73,19 @@ def merge_retained_observations(previous: list[dict], fresh: list[dict], *, now:
 
 def fetch_observations(*, max_endpoints: int = 25, timeout: int = 30,
                        previous: dict | None = None, state: dict | None = None,
-                       retention_days: int = 14) -> dict:
+                       retention_days: int = 14,
+                       always_include: list[str] | None = None) -> dict:
     fetched_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     payload, response = fetch_json(MODELS_URL, timeout=timeout, retries=2)
     models = payload.get("data") or []
     state = state or {}
     cursor = int(state.get("cursor", 0))
     catalog_ids = {str(item.get("id")) for item in models if item.get("id")}
-    priority_ids = state.get("priority_ids") or DEFAULT_PRIORITY_IDS
+    base_priority = list(state.get("priority_ids") or DEFAULT_PRIORITY_IDS)
+    if always_include:
+        priority_ids = list(dict.fromkeys([*always_include, *base_priority]))
+    else:
+        priority_ids = base_priority
     valid_priority_count = len({str(x) for x in priority_ids if str(x) in catalog_ids})
     selected_ids = select_cohort(models, limit=max_endpoints, cursor=cursor,
                                  priority_ids=priority_ids)
@@ -125,12 +130,21 @@ def main(argv=None) -> int:
     parser.add_argument("--output", type=Path, default=Path("data/openrouter_observations.json"))
     parser.add_argument("--state", type=Path, default=Path("data/openrouter_sampling_state.json"))
     parser.add_argument("--retention-days", type=int, default=14)
+    parser.add_argument("--always-include", action="append", default=[],
+                        help="model id(s) to always include in the cohort (repeatable or comma-separated)")
     args = parser.parse_args(argv)
+    extra_ids = [
+        item.strip()
+        for raw in args.always_include
+        for item in raw.split(",")
+        if item.strip()
+    ]
     previous = json.loads(args.output.read_text(encoding="utf-8")) if args.output.exists() else None
     state = json.loads(args.state.read_text(encoding="utf-8")) if args.state.exists() else None
     result = fetch_observations(max_endpoints=max(0, min(args.max_endpoints, 100)),
                                 previous=previous, state=state,
-                                retention_days=max(1, args.retention_days))
+                                retention_days=max(1, args.retention_days),
+                                always_include=extra_ids or None)
     atomic_write_json(args.output, result)
     atomic_write_json(args.state, result["next_state"])
     print(f"OpenRouter models={result['model_catalog_count']} selected={result['endpoint_models_requested']} endpoint_observations={result['endpoint_observation_count']} errors={len(result['endpoint_errors'])}")

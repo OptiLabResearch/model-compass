@@ -24,7 +24,7 @@
 <script src="assets/theme-init.js"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=4">
 <link rel="stylesheet" href="assets/style.css?v=11">
-<link rel="stylesheet" href="assets/index.css?v=11">
+<link rel="stylesheet" href="assets/index.css?v=14">
 </head>
 <body>
 <div id="site-nav"></div>
@@ -33,20 +33,19 @@
 <header>
   <!-- Presets -->
   <div class="presets">
-    <button class="preset-btn" data-preset="best-overall">🏆 Best Overall</button>
-    <button class="preset-btn" data-preset="best-value">💰 Best Value</button>
-    <button class="preset-btn" data-preset="coding">💻 Coding</button>
-    <button class="preset-btn" data-preset="coding-value">⚡ Coding Value</button>
-    <button class="preset-btn" data-preset="reasoning">🧠 Reasoning</button>
-    <button class="preset-btn" data-preset="life-advice">💬 Life Advice</button>
-    <button class="preset-btn" data-preset="cheapest">💸 Cheapest</button>
-    <button class="preset-btn" data-preset="agentic">🤖 Agentic</button>
+    <button class="preset-btn" data-preset="best-overall">Best Overall</button>
+    <button class="preset-btn" data-preset="best-value">Best Value</button>
+    <button class="preset-btn" data-preset="coding">Coding</button>
+    <button class="preset-btn" data-preset="coding-value">Coding Value</button>
+    <button class="preset-btn" data-preset="reasoning">Reasoning</button>
+    <button class="preset-btn" data-preset="cheapest">Cheapest</button>
+    <button class="preset-btn" data-preset="agentic">Agentic</button>
   </div>
 
-  <div id="staleness-banner" class="staleness-banner page-staleness-banner" hidden>⚠️ <span id="staleness-text"></span></div>
+  <div id="staleness-banner" class="staleness-banner page-staleness-banner" hidden>Warning: <span id="staleness-text"></span></div>
 
   <div class="top-filters">
-    <div class="search-wrap"><span class="icon">🔍</span><input id="q" name="q" type="text" placeholder="Search name, creator, slug…" aria-label="Search models"></div>
+    <div class="search-wrap"><span class="icon">&#128269;</span><input id="q" name="q" type="text" placeholder="Search name, creator, slug…" aria-label="Search models"></div>
     <div class="creator-dropdown-wrap">
       <button type="button" id="creator-btn" class="creator-btn">
         <span id="creator-btn-label">All Creators</span>
@@ -60,7 +59,9 @@
         <label class="creator-opt" for="creator-DeepSeek"><input type="checkbox" value="DeepSeek" class="creator-cb" id="creator-DeepSeek" name="creator-DeepSeek"> DeepSeek</label>
         <label class="creator-opt" for="creator-Google"><input type="checkbox" value="Google" class="creator-cb" id="creator-Google" name="creator-Google"> Google</label>
         <label class="creator-opt" for="creator-Kimi"><input type="checkbox" value="Kimi" class="creator-cb" id="creator-Kimi" name="creator-Kimi"> Kimi</label>
+        <label class="creator-opt" for="creator-Meta"><input type="checkbox" value="Meta" class="creator-cb" id="creator-Meta" name="creator-Meta"> Meta</label>
         <label class="creator-opt" for="creator-MiniMax"><input type="checkbox" value="MiniMax" class="creator-cb" id="creator-MiniMax" name="creator-MiniMax"> MiniMax</label>
+        <label class="creator-opt" for="creator-Mistral"><input type="checkbox" value="Mistral" class="creator-cb" id="creator-Mistral" name="creator-Mistral"> Mistral</label>
         <label class="creator-opt" for="creator-OpenAI"><input type="checkbox" value="OpenAI" class="creator-cb" id="creator-OpenAI" name="creator-OpenAI"> OpenAI</label>
         <label class="creator-opt" for="creator-Xiaomi"><input type="checkbox" value="Xiaomi" class="creator-cb" id="creator-Xiaomi" name="creator-Xiaomi"> Xiaomi</label>
         <label class="creator-opt" for="creator-Z_AI"><input type="checkbox" value="Z AI" class="creator-cb" id="creator-Z_AI" name="creator-Z_AI"> Z AI</label>
@@ -71,6 +72,9 @@
       <label for="from" class="date-label">From</label>
       <input id="from" name="from" type="date" class="date-input">
     </div>
+    <button type="button" id="toggle-ow" class="chip-btn" aria-pressed="false" title="Show only open-weights models">Open Weights</button>
+    <button type="button" id="toggle-v5" class="chip-btn" aria-pressed="false" title="Show only AA Index v5 evaluated models">v5 Only</button>
+    <button type="button" id="pareto-toggle" class="chip-btn pareto-toggle-btn" aria-expanded="false" aria-controls="pareto-panel">Pareto Chart</button>
     <div class="creator-dropdown-wrap" id="col-dropdown">
       <button type="button" class="creator-btn" id="col-btn" aria-expanded="false" aria-haspopup="listbox">
         <span id="col-btn-label">Columns</span>
@@ -86,16 +90,21 @@
         <label class="creator-opt" for="col-toggle-6"><input type="checkbox" class="col-cb" data-col-idx="6" id="col-toggle-6" checked> Blended</label>
         <label class="creator-opt" for="col-toggle-7"><input type="checkbox" class="col-cb" data-col-idx="7" id="col-toggle-7" checked> Cache Hit</label>
         <label class="creator-opt" for="col-toggle-8"><input type="checkbox" class="col-cb" data-col-idx="8" id="col-toggle-8" checked> Intelligence</label>
-        <label class="creator-opt" for="col-toggle-9"><input type="checkbox" class="col-cb" data-col-idx="9" id="col-toggle-9" checked> Engineering</label>
-        <label class="creator-opt" for="col-toggle-10"><input type="checkbox" class="col-cb" data-col-idx="10" id="col-toggle-10" checked> Strategy &amp; Ops</label>
-        <label class="creator-opt" for="col-toggle-11"><input type="checkbox" class="col-cb" data-col-idx="11" id="col-toggle-11" checked> Finance</label>
-        <label class="creator-opt" for="col-toggle-12"><input type="checkbox" class="col-cb" data-col-idx="12" id="col-toggle-12" checked> Economics</label>
-        <label class="creator-opt" for="col-toggle-13"><input type="checkbox" class="col-cb" data-col-idx="13" id="col-toggle-13"> Legal</label>
-        <label class="creator-opt" for="col-toggle-14"><input type="checkbox" class="col-cb" data-col-idx="14" id="col-toggle-14"> Healthcare</label>
-        <label class="creator-opt" for="col-toggle-15"><input type="checkbox" class="col-cb" data-col-idx="15" id="col-toggle-15" checked> Spd t/s</label>
-        <label class="creator-opt" for="col-toggle-16"><input type="checkbox" class="col-cb" data-col-idx="16" id="col-toggle-16" checked> TTFT s</label>
-        <label class="creator-opt" for="col-toggle-17"><input type="checkbox" class="col-cb" data-col-idx="17" id="col-toggle-17" checked> TTFA s</label>
-        <label class="creator-opt" for="col-toggle-18"><input type="checkbox" class="col-cb" data-col-idx="18" id="col-toggle-18" checked> Slug</label>
+        <label class="creator-opt" for="col-toggle-9"><input type="checkbox" class="col-cb" data-col-idx="9" id="col-toggle-9" checked> Cost/Task</label>
+        <label class="creator-opt" for="col-toggle-10"><input type="checkbox" class="col-cb" data-col-idx="10" id="col-toggle-10" checked> TB 4.1 %</label>
+        <label class="creator-opt" for="col-toggle-11"><input type="checkbox" class="col-cb" data-col-idx="11" id="col-toggle-11" checked> FC 2.0 %</label>
+        <label class="creator-opt" for="col-toggle-12"><input type="checkbox" class="col-cb" data-col-idx="12" id="col-toggle-12"> HLE-D %</label>
+        <label class="creator-opt" for="col-toggle-13"><input type="checkbox" class="col-cb" data-col-idx="13" id="col-toggle-13" checked> Engineering</label>
+        <label class="creator-opt" for="col-toggle-14"><input type="checkbox" class="col-cb" data-col-idx="14" id="col-toggle-14"> Strategy &amp; Ops</label>
+        <label class="creator-opt" for="col-toggle-15"><input type="checkbox" class="col-cb" data-col-idx="15" id="col-toggle-15"> Finance</label>
+        <label class="creator-opt" for="col-toggle-16"><input type="checkbox" class="col-cb" data-col-idx="16" id="col-toggle-16"> Economics</label>
+        <label class="creator-opt" for="col-toggle-17"><input type="checkbox" class="col-cb" data-col-idx="17" id="col-toggle-17"> Legal</label>
+        <label class="creator-opt" for="col-toggle-18"><input type="checkbox" class="col-cb" data-col-idx="18" id="col-toggle-18"> Healthcare</label>
+        <label class="creator-opt" for="col-toggle-19"><input type="checkbox" class="col-cb" data-col-idx="19" id="col-toggle-19" checked> Spd t/s</label>
+        <label class="creator-opt" for="col-toggle-20"><input type="checkbox" class="col-cb" data-col-idx="20" id="col-toggle-20" checked> TTFT s</label>
+        <label class="creator-opt" for="col-toggle-21"><input type="checkbox" class="col-cb" data-col-idx="21" id="col-toggle-21"> TTFA s</label>
+        <label class="creator-opt" for="col-toggle-22"><input type="checkbox" class="col-cb" data-col-idx="22" id="col-toggle-22"> Context</label>
+        <label class="creator-opt" for="col-toggle-23"><input type="checkbox" class="col-cb" data-col-idx="23" id="col-toggle-23" checked> Slug</label>
       </div>
     </div>
   </div>
@@ -113,20 +122,22 @@
       </div>
     </div>
     <div class="filters-body" id="filters-body">
-    <div class="filter-group"><h3>Cost ($/M tokens)</h3>
+    <div class="filter-group"><h3>Cost</h3>
       <div class="filter-row" data-stat="in_$/M"><label for="filter-in_M-min">Input</label><input type="number" class="num-filter" id="filter-in_M-min" name="filter-in_M-min" data-stat="in_$/M" data-bound="min" placeholder="min" step="any" aria-label="Input cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-in_M-max" name="filter-in_M-max" data-stat="in_$/M" data-bound="max" placeholder="max" step="any" aria-label="Input cost max"></div>
       <div class="filter-row" data-stat="out_$/M"><label for="filter-out_M-min">Output</label><input type="number" class="num-filter" id="filter-out_M-min" name="filter-out_M-min" data-stat="out_$/M" data-bound="min" placeholder="min" step="any" aria-label="Output cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-out_M-max" name="filter-out_M-max" data-stat="out_$/M" data-bound="max" placeholder="max" step="any" aria-label="Output cost max"></div>
       <div class="filter-row" data-stat="blend_3to1_$/M"><label for="filter-blend_3to1_M-min">Blended</label><input type="number" class="num-filter" id="filter-blend_3to1_M-min" name="filter-blend_3to1_M-min" data-stat="blend_3to1_$/M" data-bound="min" placeholder="min" step="any" aria-label="Blended cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-blend_3to1_M-max" name="filter-blend_3to1_M-max" data-stat="blend_3to1_$/M" data-bound="max" placeholder="max" step="any" aria-label="Blended cost max"></div>
       <div class="filter-row" data-stat="cache_hit_$/M"><label for="filter-cache_hit_M-min">Cache Hit</label><input type="number" class="num-filter" id="filter-cache_hit_M-min" name="filter-cache_hit_M-min" data-stat="cache_hit_$/M" data-bound="min" placeholder="min" step="any" aria-label="Cache Hit cost min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-cache_hit_M-max" name="filter-cache_hit_M-max" data-stat="cache_hit_$/M" data-bound="max" placeholder="max" step="any" aria-label="Cache Hit cost max"></div>
+      <div class="filter-row" data-stat="cost_per_task"><label for="filter-cost_per_task-min">Cost/Task</label><input type="number" class="num-filter" id="filter-cost_per_task-min" name="filter-cost_per_task-min" data-stat="cost_per_task" data-bound="min" placeholder="min" step="any" aria-label="Cost per task min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-cost_per_task-max" name="filter-cost_per_task-max" data-stat="cost_per_task" data-bound="max" placeholder="max" step="any" aria-label="Cost per task max"></div>
     </div>
-    <div class="filter-group"><h3>AA Indices (0-100)</h3>
+    <div class="filter-group"><h3>Benchmarks (0-100)</h3>
       <div class="filter-row" data-stat="intelligence"><label for="filter-intelligence-min">Intelligence</label><input type="number" class="num-filter" id="filter-intelligence-min" name="filter-intelligence-min" data-stat="intelligence" data-bound="min" placeholder="min" step="any" aria-label="Intelligence min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-intelligence-max" name="filter-intelligence-max" data-stat="intelligence" data-bound="max" placeholder="max" step="any" aria-label="Intelligence max"></div>
+      <div class="filter-row" data-stat="tb41"><label for="filter-tb41-min">TB 4.1 %</label><input type="number" class="num-filter" id="filter-tb41-min" name="filter-tb41-min" data-stat="tb41" data-bound="min" placeholder="min" step="any" aria-label="Terminal-Bench 4.1 min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-tb41-max" name="filter-tb41-max" data-stat="tb41" data-bound="max" placeholder="max" step="any" aria-label="Terminal-Bench 4.1 max"></div>
+      <div class="filter-row" data-stat="fc20"><label for="filter-fc20-min">FC 2.0 %</label><input type="number" class="num-filter" id="filter-fc20-min" name="filter-fc20-min" data-stat="fc20" data-bound="min" placeholder="min" step="any" aria-label="FrontierCode 2.0 min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-fc20-max" name="filter-fc20-max" data-stat="fc20" data-bound="max" placeholder="max" step="any" aria-label="FrontierCode 2.0 max"></div>
+      <div class="filter-row" data-stat="hle_d"><label for="filter-hle_d-min">HLE-D %</label><input type="number" class="num-filter" id="filter-hle_d-min" name="filter-hle_d-min" data-stat="hle_d" data-bound="min" placeholder="min" step="any" aria-label="HLE Diamond min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-hle_d-max" name="filter-hle_d-max" data-stat="hle_d" data-bound="max" placeholder="max" step="any" aria-label="HLE Diamond max"></div>
       <div class="filter-row" data-stat="engineering"><label for="filter-engineering-min">Engineering</label><input type="number" class="num-filter" id="filter-engineering-min" name="filter-engineering-min" data-stat="engineering" data-bound="min" placeholder="min" step="any" aria-label="Engineering min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-engineering-max" name="filter-engineering-max" data-stat="engineering" data-bound="max" placeholder="max" step="any" aria-label="Engineering max"></div>
       <div class="filter-row" data-stat="strategy_and_ops"><label for="filter-strategy_and_ops-min">Strategy &amp; Ops</label><input type="number" class="num-filter" id="filter-strategy_and_ops-min" name="filter-strategy_and_ops-min" data-stat="strategy_and_ops" data-bound="min" placeholder="min" step="any" aria-label="Strategy &amp; Ops min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-strategy_and_ops-max" name="filter-strategy_and_ops-max" data-stat="strategy_and_ops" data-bound="max" placeholder="max" step="any" aria-label="Strategy &amp; Ops max"></div>
       <div class="filter-row" data-stat="finance"><label for="filter-finance-min">Finance</label><input type="number" class="num-filter" id="filter-finance-min" name="filter-finance-min" data-stat="finance" data-bound="min" placeholder="min" step="any" aria-label="Finance min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-finance-max" name="filter-finance-max" data-stat="finance" data-bound="max" placeholder="max" step="any" aria-label="Finance max"></div>
       <div class="filter-row" data-stat="economics"><label for="filter-economics-min">Economics</label><input type="number" class="num-filter" id="filter-economics-min" name="filter-economics-min" data-stat="economics" data-bound="min" placeholder="min" step="any" aria-label="Economics min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-economics-max" name="filter-economics-max" data-stat="economics" data-bound="max" placeholder="max" step="any" aria-label="Economics max"></div>
-      <div class="filter-row" data-stat="legal"><label for="filter-legal-min">Legal</label><input type="number" class="num-filter" id="filter-legal-min" name="filter-legal-min" data-stat="legal" data-bound="min" placeholder="min" step="any" aria-label="Legal min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-legal-max" name="filter-legal-max" data-stat="legal" data-bound="max" placeholder="max" step="any" aria-label="Legal max"></div>
-      <div class="filter-row" data-stat="healthcare"><label for="filter-healthcare-min">Healthcare</label><input type="number" class="num-filter" id="filter-healthcare-min" name="filter-healthcare-min" data-stat="healthcare" data-bound="min" placeholder="min" step="any" aria-label="Healthcare min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-healthcare-max" name="filter-healthcare-max" data-stat="healthcare" data-bound="max" placeholder="max" step="any" aria-label="Healthcare max"></div>
     </div>
     <div class="filter-group"><h3>Performance</h3>
       <div class="filter-row" data-stat="speed_tps"><label for="filter-speed_tps-min">Speed t/s</label><input type="number" class="num-filter" id="filter-speed_tps-min" name="filter-speed_tps-min" data-stat="speed_tps" data-bound="min" placeholder="min" step="any" aria-label="Speed t/s min"><span class="arrow">→</span><input type="number" class="num-filter" id="filter-speed_tps-max" name="filter-speed_tps-max" data-stat="speed_tps" data-bound="max" placeholder="max" step="any" aria-label="Speed t/s max"></div>
@@ -136,38 +147,75 @@
     </div>
   </aside>
   <main>
+<section class="card pareto-card" id="pareto-panel" hidden aria-label="Cost vs Quality Pareto Frontier">
+  <div class="pareto-header">
+    <div>
+      <h2>Cost vs. Quality Pareto Frontier</h2>
+      <p class="pareto-sub">Highlighted line connects models where no alternative is both cheaper and higher-scoring. Click any dot for details.</p>
+    </div>
+    <div class="pareto-controls">
+      <label class="pareto-ctrl">X
+        <select id="pareto-x" aria-label="Pareto X axis">
+          <option value="cost_per_task">Cost / Task ($)</option>
+          <option value="blend_3to1_$/M">Blended $/M</option>
+        </select>
+      </label>
+      <label class="pareto-ctrl">Y
+        <select id="pareto-y" aria-label="Pareto Y axis">
+          <option value="intelligence">Intelligence</option>
+          <option value="tb41">Terminal-Bench 4.1 %</option>
+          <option value="fc20">FrontierCode 2.0 %</option>
+          <option value="hle_d">HLE-Diamond %</option>
+        </select>
+      </label>
+      <label class="pareto-ctrl pareto-log"><input type="checkbox" id="pareto-log" checked> Log X</label>
+    </div>
+  </div>
+  <div class="pareto-canvas" id="pareto-canvas"></div>
+</section>
 <div class="table-caption">
   <span class="count" id="table-count"><strong id="table-count-n">0</strong> models</span>
   <span class="sort-state" id="table-sort-state">Sorted: <b>Intelligence</b> ↓</span>
+  <div class="view-tabs" role="tablist" aria-label="Column view presets">
+    <button type="button" class="view-tab active" data-view="overview" role="tab" aria-selected="true">Overview</button>
+    <button type="button" class="view-tab" data-view="coding" role="tab" aria-selected="false">Coding</button>
+    <button type="button" class="view-tab" data-view="domain" role="tab" aria-selected="false">Domain</button>
+    <button type="button" class="view-tab" data-view="speed" role="tab" aria-selected="false">Speed</button>
+  </div>
   <div id="compare-bar">
     <span id="cmp-count">0</span> selected
     <button id="cmp-go">Compare</button>
-    <button id="cmp-copy-md" title="Copy selected models table as Markdown">📋 Copy MD</button>
-    <button id="cmp-save-csv" title="Save selected models table as CSV">📥 Save CSV</button>
+    <button id="cmp-copy-md" title="Copy selected models table as Markdown">Copy MD</button>
+    <button id="cmp-save-csv" title="Save selected models table as CSV">Save CSV</button>
     <button id="cmp-clear">Show All</button>
   </div>
 </div>
 <div class="card table-card"><div class="scroll">
 <table id="t"><thead><tr>
   <th class="cb-col"><input type="checkbox" id="check-all" name="check-all" class="compare-cb" title="Select all" aria-label="Select all models"></th>
-  <th class="l name-col" data-i="1" data-t="s" data-tip="The model and, when relevant, its reasoning-effort variant.">Name</th>
+  <th class="l name-col" data-i="1" data-t="s" data-tip="Model name and reasoning-effort variant. Click any name to open specs, cost estimator, and trend sparkline.">Name</th>
   <th class="l creator-col" data-i="2" data-t="s" data-tip="The company or organization that built the model.">Creator</th>
-  <th data-i="3" data-t="d" data-tip="When this model version was released. Newer can mean better features, but not always better results.">Released</th>
-  <th data-i="4" data-t="n" data-tip="Cost to send 1 million tokens to the model. Important for long prompts, documents, and chat history; lower is cheaper.">In $/M</th>
-  <th data-i="5" data-t="n" data-tip="Cost for 1 million generated tokens. Important for long answers, reports, and reasoning-heavy use; lower is cheaper.">Out $/M</th>
-  <th data-i="6" data-t="n" data-tip="Estimated everyday cost using 3 input tokens for every 1 output token. Use it for a quick overall price comparison.">Blended</th>
-  <th data-i="7" data-t="n" data-tip="Cost for 1 million cached input tokens (prompt cache hit). Lower is cheaper for repeated context.">Cache Hit</th>
-  <th data-i="8" data-t="n" data-tip="Broad ability across AA Intelligence Index v5 tasks. Use as a general starting point.">Intelligence</th>
-  <th data-i="9" data-t="n" data-tip="Engineering, software development, and technical problem-solving capability.">Engineering</th>
-  <th data-i="10" data-t="n" data-tip="Multi-step planning, strategy, and operational execution capability.">Strategy &amp; Ops</th>
-  <th data-i="11" data-t="n" data-tip="Financial analysis and accounting reasoning capability.">Finance</th>
-  <th data-i="12" data-t="n" data-tip="Economic reasoning and quantitative analysis capability.">Economics</th>
-  <th data-i="13" data-t="n" data-tip="Legal reasoning, contract analysis, and compliance capability.">Legal</th>
-  <th data-i="14" data-t="n" data-tip="Healthcare and medical reasoning capability.">Healthcare</th>
-  <th data-i="15" data-t="n" data-tip="Mean output generation speed in tokens per second.">Spd t/s</th>
-  <th data-i="16" data-t="n" data-tip="Mean time to first token in seconds. Lower is more responsive.">TTFT s</th>
-  <th data-i="17" data-t="n" data-tip="Mean time to first answer token in seconds, excluding hidden reasoning.">TTFA s</th>
-  <th class="l" data-i="18" data-t="s" data-tip="The model’s unique Artificial Analysis identifier, used in links and data matching.">Slug</th>
+  <th data-i="3" data-t="d" data-tip="When this model version was released.">Released</th>
+  <th data-i="4" data-t="n" data-tip="Cost per 1 million input tokens ($). Lower is cheaper.">In $/M</th>
+  <th data-i="5" data-t="n" data-tip="Cost per 1 million output tokens ($). Lower is cheaper.">Out $/M</th>
+  <th data-i="6" data-t="n" data-tip="Blended price (3 input : 1 output per 1M tokens).">Blended</th>
+  <th data-i="7" data-t="n" data-tip="Cost per 1 million cached input tokens (prompt cache hit).">Cache Hit</th>
+  <th data-i="8" data-t="n" data-tip="AA Intelligence Index composite score (badge indicates v5 vs v4.1).">Intelligence</th>
+  <th data-i="9" data-t="n" data-tip="Actual mean USD spent per AA Intelligence Index evaluation task. Captures verbosity/reasoning tokens.">Cost/Task</th>
+  <th data-i="10" data-t="n" data-tip="Terminal-Bench 4.1 resolution rate (%). Measures real autonomous terminal and devops work.">TB 4.1 %</th>
+  <th data-i="11" data-t="n" data-tip="FrontierCode 2.0 score (%). Measures hard real-world software engineering edits.">FC 2.0 %</th>
+  <th data-i="12" data-t="n" data-tip="Humanity's Last Exam — Diamond split (%). Hard frontier reasoning.">HLE-D %</th>
+  <th data-i="13" data-t="n" data-tip="Engineering, software development, and technical problem-solving capability.">Engineering</th>
+  <th data-i="14" data-t="n" data-tip="Multi-step planning, strategy, and operational execution capability.">Strategy &amp; Ops</th>
+  <th data-i="15" data-t="n" data-tip="Financial analysis and accounting reasoning capability.">Finance</th>
+  <th data-i="16" data-t="n" data-tip="Economic reasoning and quantitative analysis capability.">Economics</th>
+  <th data-i="17" data-t="n" data-tip="Legal reasoning, contract analysis, and compliance capability.">Legal</th>
+  <th data-i="18" data-t="n" data-tip="Healthcare and medical reasoning capability.">Healthcare</th>
+  <th data-i="19" data-t="n" data-tip="Mean output generation speed in tokens per second.">Spd t/s</th>
+  <th data-i="20" data-t="n" data-tip="Mean time to first token in seconds. Lower is more responsive.">TTFT s</th>
+  <th data-i="21" data-t="n" data-tip="Mean time to first answer token in seconds, excluding hidden reasoning.">TTFA s</th>
+  <th data-i="22" data-t="n" data-tip="Maximum context window size in tokens.">Context</th>
+  <th class="l" data-i="23" data-t="s" data-tip="The model's unique Artificial Analysis identifier.">Slug</th>
 </tr></thead><tbody></tbody></table>
 </div></div>
 <section class="card changelog-card" id="changelog-section" aria-labelledby="changelog-heading">
@@ -178,14 +226,27 @@
     </div>
     <span class="changelog-meta" id="changelog-meta"></span>
   </div>
+  <div class="alerts-strip" id="alerts-strip" hidden></div>
   <ul class="changelog-list" id="changelog-list"></ul>
 </section>
 </main>
 </div>
 
+<div class="drawer-backdrop" id="detail-backdrop" hidden></div>
+<aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+  <div class="detail-head">
+    <div>
+      <h2 id="detail-title"></h2>
+      <p class="detail-sub" id="detail-sub"></p>
+    </div>
+    <button type="button" class="detail-close" id="detail-close" aria-label="Close details">&times;</button>
+  </div>
+  <div class="detail-body" id="detail-body"></div>
+</aside>
+
 <div id="tip"></div>
 </div><!-- /.page -->
 
-<script src="assets/models.js?v=13"></script>
+<script src="assets/models.js?v=14"></script>
 <div id="site-footer"></div>
 </body></html>
