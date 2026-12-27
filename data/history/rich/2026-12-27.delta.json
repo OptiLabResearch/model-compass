@@ -1,0 +1,706 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 86,
+          "before": 91
+        }
+      },
+      "name": "Claude 4.5 Sonnet (Non-reasoning)",
+      "slug": "claude-4-5-sonnet"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 82,
+          "before": 88
+        }
+      },
+      "name": "Claude 4.5 Sonnet (Reasoning)",
+      "slug": "claude-4-5-sonnet-thinking"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 79,
+          "before": 86
+        }
+      },
+      "name": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+      "slug": "claude-fable-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 49,
+          "before": 53
+        }
+      },
+      "name": "Claude Sonnet 4.6 (Non-reasoning, Low)",
+      "slug": "claude-sonnet-4-6-non-reasoning-low-effort"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 46,
+          "before": 39
+        }
+      },
+      "name": "DeepSeek V3 (Dec '24)",
+      "slug": "deepseek-v3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 26,
+          "before": 24
+        }
+      },
+      "name": "DeepSeek V3.2 (Reasoning)",
+      "slug": "deepseek-v3-2-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 178,
+          "before": 164
+        }
+      },
+      "name": "DeepSeek V4 Flash 0731 (Max)",
+      "slug": "deepseek-v4-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 355,
+          "before": 329
+        }
+      },
+      "name": "Gemini 2.5 Flash-Lite (Non-reasoning)",
+      "slug": "gemini-2-5-flash-lite"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 236,
+          "before": 275
+        }
+      },
+      "name": "Gemini 2.5 Flash (Reasoning)",
+      "slug": "gemini-2-5-flash-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 124,
+          "before": 113
+        }
+      },
+      "name": "Gemini 2.5 Pro",
+      "slug": "gemini-2-5-pro"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 182,
+          "before": 165
+        }
+      },
+      "name": "Gemini 3.5 Flash (Medium)",
+      "slug": "gemini-3-5-flash-medium"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 114,
+          "before": 106
+        }
+      },
+      "name": "Gemini 3.8 Flash (High)",
+      "slug": "gemini-3-8-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 187,
+          "before": 200
+        }
+      },
+      "name": "Gemini 3 Flash Preview (Non-reasoning)",
+      "slug": "gemini-3-flash"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 50,
+          "before": 42
+        }
+      },
+      "name": "Gemma 3 27B Instruct",
+      "slug": "gemma-3-27b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 125,
+          "before": 99
+        }
+      },
+      "name": "Gemma 3 4B Instruct",
+      "slug": "gemma-3-4b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 54,
+          "before": 59
+        }
+      },
+      "name": "GLM-4.6 (Reasoning)",
+      "slug": "glm-4-6-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 83,
+          "before": 93
+        }
+      },
+      "name": "GLM-4.7 (Reasoning)",
+      "slug": "glm-4-7"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 76,
+          "before": 84
+        }
+      },
+      "name": "GLM-4.7 (Non-reasoning)",
+      "slug": "glm-4-7-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 89,
+          "before": 96
+        }
+      },
+      "name": "GLM-5 (Reasoning)",
+      "slug": "glm-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 88,
+          "before": 94
+        }
+      },
+      "name": "GLM-5.1 (Reasoning)",
+      "slug": "glm-5-1"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 77,
+          "before": 82
+        }
+      },
+      "name": "GLM-5.1 (Non-reasoning)",
+      "slug": "glm-5-1-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 91,
+          "before": 97
+        }
+      },
+      "name": "GLM-5.2 (Max)",
+      "slug": "glm-5-2"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 82,
+          "before": 88
+        }
+      },
+      "name": "GLM-5.3 (Max)",
+      "slug": "glm-5-3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 76,
+          "before": 80
+        }
+      },
+      "name": "GLM-5.3 (Low)",
+      "slug": "glm-5-3-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 76,
+          "before": 81
+        }
+      },
+      "name": "GLM-5 (Non-reasoning)",
+      "slug": "glm-5-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 99,
+          "before": 94
+        }
+      },
+      "name": "GPT-4o (Nov '24)",
+      "slug": "gpt-4o"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 49,
+          "before": 54
+        }
+      },
+      "name": "GPT-4o mini",
+      "slug": "gpt-4o-mini"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 75,
+          "before": 81
+        }
+      },
+      "name": "GPT-5.1 (High)",
+      "slug": "gpt-5-1"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 83,
+          "before": 78
+        }
+      },
+      "name": "GPT-5.1 (Non-reasoning)",
+      "slug": "gpt-5-1-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 138,
+          "before": 130
+        }
+      },
+      "name": "GPT-5.4 nano (Non-reasoning)",
+      "slug": "gpt-5-4-nano-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 78,
+          "before": 73
+        }
+      },
+      "name": "GPT-5.4 (Non-reasoning)",
+      "slug": "gpt-5-4-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 72,
+          "before": 77
+        }
+      },
+      "name": "GPT-5.5 (Xhigh)",
+      "slug": "gpt-5-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 70,
+          "before": 74
+        }
+      },
+      "name": "GPT-5.5 (Low)",
+      "slug": "gpt-5-5-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 128,
+          "before": 120
+        }
+      },
+      "name": "GPT-5.6 Sol (Max)",
+      "slug": "gpt-5-6-sol"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 72,
+          "before": 68
+        }
+      },
+      "name": "GPT-5.6 Terra (Medium)",
+      "slug": "gpt-5-6-terra-medium"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 56,
+          "before": 62
+        }
+      },
+      "name": "GPT-6 Astra (High)",
+      "slug": "gpt-6-astra-high"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 64,
+          "before": 68
+        }
+      },
+      "name": "GPT-6 Astra (Medium)",
+      "slug": "gpt-6-astra-medium"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 58,
+          "before": 63
+        }
+      },
+      "name": "GPT-6 Astra (Xhigh)",
+      "slug": "gpt-6-astra-xhigh"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 94,
+          "before": 104
+        }
+      },
+      "name": "GPT-6 Sol (Low)",
+      "slug": "gpt-6-sol-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 121,
+          "before": 109
+        }
+      },
+      "name": "Grok 4.20 0309 v2 (Reasoning)",
+      "slug": "grok-4-20"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 85,
+          "before": 91
+        }
+      },
+      "name": "Grok 4.3 (High)",
+      "slug": "grok-4-3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 70,
+          "before": 77
+        }
+      },
+      "name": "Grok 4.3 (Non-reasoning)",
+      "slug": "grok-4-3-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 92,
+          "before": 97
+        }
+      },
+      "name": "Grok 4.5 (High)",
+      "slug": "grok-4-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 64,
+          "before": 70
+        }
+      },
+      "name": "Hy3",
+      "slug": "hy3"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 150,
+          "before": 158
+        }
+      },
+      "name": "Inkling Small",
+      "slug": "inkling-small"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 65,
+          "before": 60
+        }
+      },
+      "name": "Kimi K2.5 (Reasoning)",
+      "slug": "kimi-k2-5"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 141,
+          "before": 130
+        }
+      },
+      "name": "Kimi K2 Thinking",
+      "slug": "kimi-k2-thinking"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 45,
+          "before": 48
+        }
+      },
+      "name": "Kimi K3 (Low)",
+      "slug": "kimi-k3-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 66,
+          "before": 71
+        }
+      },
+      "name": "Ling 3.1 Flash",
+      "slug": "ling-3-1-flash-1001"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 37,
+          "before": 35
+        }
+      },
+      "name": "Mistral Small 3.2",
+      "slug": "mistral-small-3-2"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 58,
+          "before": 63
+        }
+      },
+      "name": "Mixtral 8x7B Instruct",
+      "slug": "mixtral-8x7b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 113,
+          "before": 99
+        }
+      },
+      "name": "Muse Glimmer (High)",
+      "slug": "muse-glimmer"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 115,
+          "before": 108
+        }
+      },
+      "name": "Nova Pro",
+      "slug": "nova-pro"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 130,
+          "before": 140
+        }
+      },
+      "name": "Nemotron 3 Super 120B A12B (Reasoning)",
+      "slug": "nvidia-nemotron-3-super-120b-a12b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 45,
+          "before": 38
+        }
+      },
+      "name": "Qwen3 14B (Non-reasoning)",
+      "slug": "qwen3-14b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 92,
+          "before": 81
+        }
+      },
+      "name": "Qwen3 30B A3B 2507 Instruct",
+      "slug": "qwen3-30b-a3b-2507"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 125,
+          "before": 117
+        }
+      },
+      "name": "Qwen3 30B A3B (Non-reasoning)",
+      "slug": "qwen3-30b-a3b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 34,
+          "before": 32
+        }
+      },
+      "name": "Qwen3 32B (Reasoning)",
+      "slug": "qwen3-32b-instruct-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 116,
+          "before": 125
+        }
+      },
+      "name": "Qwen3.5 35B A3B (Reasoning)",
+      "slug": "qwen3-5-35b-a3b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 73,
+          "before": 80
+        }
+      },
+      "name": "Qwen3.6 35B A3B (Non-reasoning)",
+      "slug": "qwen3-6-35b-a3b-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 57,
+          "before": 60
+        }
+      },
+      "name": "Qwen3.8 27B (Xhigh)",
+      "slug": "qwen3-8-27b"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 51,
+          "before": 57
+        }
+      },
+      "name": "Qwen3.8 27B (Low)",
+      "slug": "qwen3-8-27b-low"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 55,
+          "before": 58
+        }
+      },
+      "name": "Qwen3.8 27B (Medium)",
+      "slug": "qwen3-8-27b-medium"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 56,
+          "before": 61
+        }
+      },
+      "name": "Qwen3.8 27B (Non-reasoning)",
+      "slug": "qwen3-8-27b-non-reasoning"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 64,
+          "before": 68
+        }
+      },
+      "name": "Qwen3.8 Max (0902)",
+      "slug": "qwen3-8-max"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 62,
+          "before": 67
+        }
+      },
+      "name": "Qwen3.8 Max",
+      "slug": "qwen3-8-max-0803"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 176,
+          "before": 186
+        }
+      },
+      "name": "Qwen3 Coder 30B A3B Instruct",
+      "slug": "qwen3-coder-30b-a3b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 29,
+          "before": 32
+        }
+      },
+      "name": "Qwen3 VL 235B A22B Instruct",
+      "slug": "qwen3-vl-235b-a22b-instruct"
+    },
+    {
+      "changes": {
+        "speed_tps": {
+          "after": 294,
+          "before": 279
+        }
+      },
+      "name": "Solar Mini 4",
+      "slug": "solar-mini4"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "changed": 69,
+    "current": 828,
+    "previous": 828,
+    "removed": 0
+  },
+  "generated_at": "2026-12-27T03:42:33Z",
+  "previous_generated_at": "2026-12-26T22:39:30Z",
+  "removed": [],
+  "version": 1
+}

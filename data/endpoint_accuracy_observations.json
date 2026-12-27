@@ -1,12 +1,12 @@
 {
   "version": 2,
   "parser_version": "0.5.0",
-  "generated_at": "2026-12-26T22:39:23Z",
+  "generated_at": "2026-12-27T03:42:33Z",
   "source": "artificial_analysis_endpoint_accuracy",
   "model_results": [
     {
       "model_slug": "gpt-oss-120b",
-      "fetched_at": "2026-12-26T22:39:23Z",
+      "fetched_at": "2026-12-27T03:42:33Z",
       "observations": [
         {
           "observation_type": "endpoint_accuracy",
@@ -52,7 +52,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -101,7 +101,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -150,7 +150,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -199,7 +199,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -248,7 +248,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -297,7 +297,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -346,7 +346,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -395,7 +395,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -444,7 +444,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -493,7 +493,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -542,7 +542,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -591,7 +591,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -640,7 +640,7 @@
           "provenance": {
             "source": "artificial_analysis_endpoint_accuracy",
             "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-            "fetched_at": "2026-12-26T22:39:23Z",
+            "fetched_at": "2026-12-27T03:42:33Z",
             "parser_version": "0.5.0",
             "point_in_time": true
           }
@@ -712,7 +712,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -761,7 +761,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -810,7 +810,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -859,7 +859,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -908,7 +908,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -957,7 +957,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1006,7 +1006,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1055,7 +1055,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1104,7 +1104,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1153,7 +1153,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1202,7 +1202,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1251,7 +1251,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }
@@ -1300,7 +1300,7 @@
       "provenance": {
         "source": "artificial_analysis_endpoint_accuracy",
         "source_url": "https://artificialanalysis.ai/models/gpt-oss-120b/providers",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "parser_version": "0.5.0",
         "point_in_time": true
       }

@@ -57,10 +57,16 @@
             "type": "string"
           },
           "is_open_weights": {
-            "type": "boolean"
+            "type": [
+              "boolean",
+              "null"
+            ]
           },
           "is_reasoning": {
-            "type": "boolean"
+            "type": [
+              "boolean",
+              "null"
+            ]
           },
           "context_tokens": {
             "type": [

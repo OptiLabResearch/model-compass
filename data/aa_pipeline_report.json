@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T22:39:30Z",
+  "generated_at": "2026-12-27T03:42:33Z",
   "sources": {
     "rsc": {
       "healthy": true,
       "records": 315,
-      "fetched_at": "2026-12-26T22:39:23Z",
+      "fetched_at": "2026-12-27T03:42:26Z",
       "errors": []
     },
     "official_api": {
       "healthy": true,
       "records": 828,
-      "fetched_at": "2026-12-26T22:39:24Z",
+      "fetched_at": "2026-12-27T03:42:26Z",
       "errors": [],
       "rate_limit": {
         "tier": "free",
         "limit": "100",
-        "remaining": "40",
+        "remaining": "10",
         "reset_epoch": "1798385901",
         "reset_at": "2026-12-27T15:38:21Z"
       }
@@ -23,7 +23,7 @@
     "snapshot": {
       "healthy": true,
       "records": 570,
-      "fetched_at": "2026-12-26T22:39:26Z",
+      "fetched_at": "2026-12-27T03:42:28Z",
       "errors": []
     }
   },
@@ -99,7 +99,7 @@
   "stale": false,
   "freshness": {
     "stale": false,
-    "generated_at": "2026-12-26T22:39:30Z",
+    "generated_at": "2026-12-27T03:42:33Z",
     "cached_sources": [],
     "live_sources": [
       "rsc",
@@ -107,9 +107,9 @@
       "snapshot"
     ],
     "source_fetched_at": {
-      "rsc": "2026-12-26T22:39:23Z",
-      "official_api": "2026-12-26T22:39:24Z",
-      "snapshot": "2026-12-26T22:39:26Z"
+      "rsc": "2026-12-27T03:42:26Z",
+      "official_api": "2026-12-27T03:42:26Z",
+      "snapshot": "2026-12-27T03:42:28Z"
     }
   }
 }

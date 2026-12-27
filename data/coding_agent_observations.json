@@ -1,7 +1,7 @@
 {
   "version": 1,
   "parser_version": "0.3.0",
-  "generated_at": "2026-12-26T22:39:23Z",
+  "generated_at": "2026-12-27T03:42:33Z",
   "source": "artificial_analysis_coding_agents",
   "source_url": "https://artificialanalysis.ai/agents/coding-agents",
   "methodology": "public RSC rows from /agents/coding-agents",
@@ -28,7 +28,7 @@
       "scores": {
         "coding_agent_index": 36.82
       },
-      "cost_per_task_usd": 0.5475,
+      "cost_per_task_usd": 0.8328,
       "execution_time_seconds": 2733.92,
       "tokens": {
         "totalTokens": 15223140.0,
@@ -42,7 +42,7 @@
       "cache_hit_rate": 0.9631,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -61,7 +61,7 @@
       "scores": {
         "coding_agent_index": 37.46
       },
-      "cost_per_task_usd": 0.5556,
+      "cost_per_task_usd": 0.8271,
       "execution_time_seconds": 4469.19,
       "tokens": {
         "totalTokens": 14561688.69,
@@ -75,7 +75,7 @@
       "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -94,7 +94,7 @@
       "scores": {
         "coding_agent_index": 38.95
       },
-      "cost_per_task_usd": 0.5847,
+      "cost_per_task_usd": 0.8583,
       "execution_time_seconds": 4068.26,
       "tokens": {
         "totalTokens": 14759466.25,
@@ -108,7 +108,7 @@
       "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -127,7 +127,7 @@
       "scores": {
         "coding_agent_index": 32.44
       },
-      "cost_per_task_usd": 0.8023,
+      "cost_per_task_usd": 1.2123,
       "execution_time_seconds": 5142.71,
       "tokens": {
         "totalTokens": 22019472.57,
@@ -141,7 +141,7 @@
       "cache_hit_rate": 0.9078,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -160,7 +160,7 @@
       "scores": {
         "coding_agent_index": 35.19
       },
-      "cost_per_task_usd": 0.4691,
+      "cost_per_task_usd": 0.718,
       "execution_time_seconds": 4762.47,
       "tokens": {
         "totalTokens": 13206329.59,
@@ -174,7 +174,7 @@
       "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -193,7 +193,7 @@
       "scores": {
         "coding_agent_index": 27.78
       },
-      "cost_per_task_usd": 0.5921,
+      "cost_per_task_usd": 0.934,
       "execution_time_seconds": 5505.01,
       "tokens": {
         "totalTokens": 17987497.59,
@@ -207,7 +207,7 @@
       "cache_hit_rate": 0.8939,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -226,7 +226,7 @@
       "scores": {
         "coding_agent_index": 36.8
       },
-      "cost_per_task_usd": 0.383,
+      "cost_per_task_usd": 0.5691,
       "execution_time_seconds": 6029.18,
       "tokens": {
         "totalTokens": 9976236.21,
@@ -240,7 +240,7 @@
       "cache_hit_rate": 0.8423,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -259,7 +259,7 @@
       "scores": {
         "coding_agent_index": 36.36
       },
-      "cost_per_task_usd": 0.9114,
+      "cost_per_task_usd": 1.3977,
       "execution_time_seconds": 2690.55,
       "tokens": {
         "totalTokens": 25887695.95,
@@ -273,7 +273,7 @@
       "cache_hit_rate": 0.8654,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -292,7 +292,7 @@
       "scores": {
         "coding_agent_index": 37.89
       },
-      "cost_per_task_usd": 0.6504,
+      "cost_per_task_usd": 0.9952,
       "execution_time_seconds": 5733.68,
       "tokens": {
         "totalTokens": 18378082.71,
@@ -306,7 +306,7 @@
       "cache_hit_rate": 0.9065,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -325,7 +325,7 @@
       "scores": {
         "coding_agent_index": 38.53
       },
-      "cost_per_task_usd": 0.6007,
+      "cost_per_task_usd": 0.9248,
       "execution_time_seconds": 4355.3,
       "tokens": {
         "totalTokens": 17161207.4,
@@ -339,7 +339,7 @@
       "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -358,7 +358,7 @@
       "scores": {
         "coding_agent_index": 34.75
       },
-      "cost_per_task_usd": 0.5425,
+      "cost_per_task_usd": 0.832,
       "execution_time_seconds": 5269.12,
       "tokens": {
         "totalTokens": 15351990.21,
@@ -372,7 +372,7 @@
       "cache_hit_rate": 0.8784,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -391,7 +391,7 @@
       "scores": {
         "coding_agent_index": 29.84
       },
-      "cost_per_task_usd": 0.411,
+      "cost_per_task_usd": 0.6259,
       "execution_time_seconds": 3450.3,
       "tokens": {
         "totalTokens": 11417700.18,
@@ -405,7 +405,7 @@
       "cache_hit_rate": 0.95,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -424,7 +424,7 @@
       "scores": {
         "coding_agent_index": 35.43
       },
-      "cost_per_task_usd": 0.5929,
+      "cost_per_task_usd": 0.9012,
       "execution_time_seconds": 7134.62,
       "tokens": {
         "totalTokens": 16455398.42,
@@ -438,7 +438,7 @@
       "cache_hit_rate": 0.9095,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -457,7 +457,7 @@
       "scores": {
         "coding_agent_index": 37.12
       },
-      "cost_per_task_usd": 0.6702,
+      "cost_per_task_usd": 1.0201,
       "execution_time_seconds": 2541.98,
       "tokens": {
         "totalTokens": 18662995.05,
@@ -471,7 +471,7 @@
       "cache_hit_rate": 0.9711,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }
@@ -490,7 +490,7 @@
       "scores": {
         "coding_agent_index": 37.38
       },
-      "cost_per_task_usd": 0.7039,
+      "cost_per_task_usd": 1.0757,
       "execution_time_seconds": 3849.7,
       "tokens": {
         "totalTokens": 19811965.76,
@@ -504,7 +504,7 @@
       "cache_hit_rate": 0.948,
       "provenance": {
         "source": "artificial_analysis_coding_agents",
-        "fetched_at": "2026-12-26T22:39:23Z",
+        "fetched_at": "2026-12-27T03:42:33Z",
         "source_authority": "artificial_analysis_coding_agents",
         "parser_version": "0.3.0"
       }

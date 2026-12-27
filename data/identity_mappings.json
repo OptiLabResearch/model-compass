@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-26T22:39:30Z",
+  "generated_at": "2026-12-27T03:42:33Z",
   "mappings": [
     {
       "relation": "model_to_model",
@@ -12,7 +12,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -24,7 +24,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -36,7 +36,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -48,7 +48,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -60,7 +60,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -72,7 +72,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -84,7 +84,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -108,7 +108,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -120,7 +120,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -132,7 +132,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -144,7 +144,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "model_to_model",
@@ -156,7 +156,7 @@
       "confidence": 0.95,
       "method": "source_metadata_exact",
       "evidence": "snapshot open_weights.openrouter_api_id exactly equals OpenRouter model ID; OpenRouter model portion equals AA slug; normalized model name/version equality; OpenRouter namespace agrees with AA creator; non-authoritative",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     },
     {
       "relation": "provider_endpoint_to_endpoint",
@@ -179,7 +179,7 @@
       "state": "verified",
       "confidence": 1.0,
       "evidence": "same Artificial Analysis stable slug",
-      "last_verified": "2026-12-26T22:39:30Z"
+      "last_verified": "2026-12-27T03:42:33Z"
     }
   ],
   "unresolved": [

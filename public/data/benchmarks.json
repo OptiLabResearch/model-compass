@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "source": "Artificial Analysis via Model Compass",
   "models": [
     {
@@ -37,9 +37,9 @@
       "frontierphysics": null,
       "scicode": 60.0,
       "mmmu_pro": null,
-      "speed_tps": 86,
-      "ttft_seconds": 61.04,
-      "ttfa_seconds": 61.04
+      "speed_tps": 79,
+      "ttft_seconds": 62.94,
+      "ttfa_seconds": 62.94
     },
     {
       "slug": "gpt-5-6-sol",
@@ -76,9 +76,9 @@
       "frontierphysics": null,
       "scicode": 56.0,
       "mmmu_pro": 83.0,
-      "speed_tps": 120,
-      "ttft_seconds": 48.78,
-      "ttfa_seconds": 48.78
+      "speed_tps": 128,
+      "ttft_seconds": 49.39,
+      "ttfa_seconds": 49.39
     },
     {
       "slug": "claude-opus-4-8",
@@ -115,9 +115,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": null,
-      "speed_tps": 83,
-      "ttft_seconds": 31.81,
-      "ttfa_seconds": 31.81
+      "speed_tps": 80,
+      "ttft_seconds": 30.89,
+      "ttfa_seconds": 30.89
     },
     {
       "slug": "gpt-5-6-terra",
@@ -155,8 +155,8 @@
       "scicode": 54.0,
       "mmmu_pro": 81.0,
       "speed_tps": 71,
-      "ttft_seconds": 102.9,
-      "ttfa_seconds": 102.9
+      "ttft_seconds": 104.4,
+      "ttfa_seconds": 104.4
     },
     {
       "slug": "grok-4-5",
@@ -193,9 +193,9 @@
       "frontierphysics": null,
       "scicode": 54.0,
       "mmmu_pro": 80.0,
-      "speed_tps": 97,
-      "ttft_seconds": 7.32,
-      "ttfa_seconds": 7.32
+      "speed_tps": 92,
+      "ttft_seconds": 7.17,
+      "ttfa_seconds": 7.17
     },
     {
       "slug": "claude-sonnet-5",
@@ -232,9 +232,9 @@
       "frontierphysics": null,
       "scicode": 54.0,
       "mmmu_pro": 77.0,
-      "speed_tps": 105,
-      "ttft_seconds": 125.36,
-      "ttfa_seconds": 125.36
+      "speed_tps": 104,
+      "ttft_seconds": 133.77,
+      "ttfa_seconds": 133.77
     },
     {
       "slug": "gpt-5-6-luna",
@@ -271,9 +271,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 112,
-      "ttft_seconds": 67.43,
-      "ttfa_seconds": 67.43
+      "speed_tps": 117,
+      "ttft_seconds": 67.81,
+      "ttfa_seconds": 67.81
     },
     {
       "slug": "glm-5-2",
@@ -310,9 +310,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": null,
-      "speed_tps": 97,
-      "ttft_seconds": 1.67,
-      "ttfa_seconds": 20.24
+      "speed_tps": 91,
+      "ttft_seconds": 1.87,
+      "ttfa_seconds": 19.76
     },
     {
       "slug": "gemini-3-1-pro-preview",
@@ -388,9 +388,9 @@
       "frontierphysics": null,
       "scicode": 49.0,
       "mmmu_pro": null,
-      "speed_tps": 156,
-      "ttft_seconds": 2.67,
-      "ttfa_seconds": 14.66
+      "speed_tps": 153,
+      "ttft_seconds": 2.66,
+      "ttfa_seconds": 15.74
     },
     {
       "slug": "minimax-m3",
@@ -427,9 +427,9 @@
       "frontierphysics": null,
       "scicode": 45.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 109,
-      "ttft_seconds": 1.89,
-      "ttfa_seconds": 72.64
+      "speed_tps": 108,
+      "ttft_seconds": 1.95,
+      "ttfa_seconds": 74.89
     },
     {
       "slug": "mimo-v2-5-pro",
@@ -622,9 +622,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": 83.2,
-      "speed_tps": 182,
-      "ttft_seconds": 10.66,
-      "ttfa_seconds": 10.66
+      "speed_tps": 186,
+      "ttft_seconds": 10.46,
+      "ttfa_seconds": 10.46
     },
     {
       "slug": "muse-spark-1-1",
@@ -661,9 +661,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 350,
-      "ttft_seconds": 6.17,
-      "ttfa_seconds": 6.17
+      "speed_tps": 334,
+      "ttft_seconds": 6.25,
+      "ttfa_seconds": 6.25
     },
     {
       "slug": "kimi-k3",
@@ -700,9 +700,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": 80.5,
-      "speed_tps": 50,
-      "ttft_seconds": 5.51,
-      "ttfa_seconds": 66.39
+      "speed_tps": 51,
+      "ttft_seconds": 5.25,
+      "ttfa_seconds": 68.2
     },
     {
       "slug": "deepseek-v4-flash",
@@ -739,9 +739,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 164,
-      "ttft_seconds": 1.79,
-      "ttfa_seconds": 25.09
+      "speed_tps": 178,
+      "ttft_seconds": 1.41,
+      "ttfa_seconds": 20.4
     },
     {
       "slug": "claude-opus-5-6",
@@ -1285,9 +1285,9 @@
       "frontierphysics": null,
       "scicode": 56.0,
       "mmmu_pro": 83.0,
-      "speed_tps": 129,
-      "ttft_seconds": 19.09,
-      "ttfa_seconds": 19.09
+      "speed_tps": 134,
+      "ttft_seconds": 20.04,
+      "ttfa_seconds": 20.04
     },
     {
       "slug": "gpt-6-3-astra-high",
@@ -1441,9 +1441,9 @@
       "frontierphysics": null,
       "scicode": 57.0,
       "mmmu_pro": 82.0,
-      "speed_tps": 125,
-      "ttft_seconds": 9.11,
-      "ttfa_seconds": 9.11
+      "speed_tps": 126,
+      "ttft_seconds": 8.57,
+      "ttfa_seconds": 8.57
     },
     {
       "slug": "gemini-4-carbon",
@@ -1558,9 +1558,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 118,
-      "ttft_seconds": 367.11,
-      "ttfa_seconds": 367.11
+      "speed_tps": 114,
+      "ttft_seconds": 363.82,
+      "ttfa_seconds": 363.82
     },
     {
       "slug": "gpt-5-5",
@@ -1597,9 +1597,9 @@
       "frontierphysics": null,
       "scicode": 56.0,
       "mmmu_pro": 80.0,
-      "speed_tps": 77,
-      "ttft_seconds": 38.44,
-      "ttfa_seconds": 38.44
+      "speed_tps": 72,
+      "ttft_seconds": 38.87,
+      "ttfa_seconds": 38.87
     },
     {
       "slug": "claude-sonnet-5-6-high",
@@ -1675,9 +1675,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 114,
-      "ttft_seconds": 86.09,
-      "ttfa_seconds": 86.09
+      "speed_tps": 109,
+      "ttft_seconds": 90.15,
+      "ttfa_seconds": 90.15
     },
     {
       "slug": "gpt-6-2-sol",
@@ -1831,9 +1831,9 @@
       "frontierphysics": null,
       "scicode": 56.0,
       "mmmu_pro": 81.0,
-      "speed_tps": 119,
-      "ttft_seconds": 5.06,
-      "ttfa_seconds": 5.06
+      "speed_tps": 122,
+      "ttft_seconds": 4.84,
+      "ttfa_seconds": 4.84
     },
     {
       "slug": "claude-opus-4-7",
@@ -1870,9 +1870,9 @@
       "frontierphysics": null,
       "scicode": 55.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 84,
-      "ttft_seconds": 19.28,
-      "ttfa_seconds": 19.28
+      "speed_tps": 82,
+      "ttft_seconds": 19.27,
+      "ttfa_seconds": 19.27
     },
     {
       "slug": "gemini-4-carbon-medium",
@@ -1948,9 +1948,9 @@
       "frontierphysics": null,
       "scicode": 56.0,
       "mmmu_pro": 81.0,
-      "speed_tps": 78,
-      "ttft_seconds": 16.5,
-      "ttfa_seconds": 16.5
+      "speed_tps": 76,
+      "ttft_seconds": 17.22,
+      "ttfa_seconds": 17.22
     },
     {
       "slug": "claude-sonnet-5-5",
@@ -1987,9 +1987,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 151,
-      "ttft_seconds": 303.33,
-      "ttfa_seconds": 303.33
+      "speed_tps": 147,
+      "ttft_seconds": 306.98,
+      "ttfa_seconds": 306.98
     },
     {
       "slug": "gpt-6-2-sol-xhigh",
@@ -2065,9 +2065,9 @@
       "frontierphysics": null,
       "scicode": 52.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 77,
-      "ttft_seconds": 32.86,
-      "ttfa_seconds": 32.86
+      "speed_tps": 78,
+      "ttft_seconds": 34.29,
+      "ttfa_seconds": 34.29
     },
     {
       "slug": "gpt-5-4",
@@ -2104,9 +2104,9 @@
       "frontierphysics": null,
       "scicode": 57.0,
       "mmmu_pro": 78.0,
-      "speed_tps": 78,
-      "ttft_seconds": 92.23,
-      "ttfa_seconds": 92.23
+      "speed_tps": 79,
+      "ttft_seconds": 92.61,
+      "ttfa_seconds": 92.61
     },
     {
       "slug": "gpt-6-2-sol-high",
@@ -2299,9 +2299,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": 81.0,
-      "speed_tps": 76,
-      "ttft_seconds": 5.41,
-      "ttfa_seconds": 5.41
+      "speed_tps": 74,
+      "ttft_seconds": 5.49,
+      "ttfa_seconds": 5.49
     },
     {
       "slug": "gemini-4-carbon-low",
@@ -2377,9 +2377,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": 84.0,
-      "speed_tps": 140,
-      "ttft_seconds": 12.8,
-      "ttfa_seconds": 12.8
+      "speed_tps": 139,
+      "ttft_seconds": 13.26,
+      "ttfa_seconds": 13.26
     },
     {
       "slug": "gemini-helium-high",
@@ -2455,9 +2455,9 @@
       "frontierphysics": null,
       "scicode": 55.0,
       "mmmu_pro": 81.0,
-      "speed_tps": 122,
-      "ttft_seconds": 2.38,
-      "ttfa_seconds": 2.38
+      "speed_tps": 123,
+      "ttft_seconds": 2.28,
+      "ttfa_seconds": 2.28
     },
     {
       "slug": "claude-sonnet-5-6-medium",
@@ -2534,8 +2534,8 @@
       "scicode": 50.0,
       "mmmu_pro": 79.0,
       "speed_tps": 105,
-      "ttft_seconds": 31.47,
-      "ttfa_seconds": 31.47
+      "ttft_seconds": 29.63,
+      "ttfa_seconds": 29.63
     },
     {
       "slug": "gpt-5-6-terra-high",
@@ -2572,9 +2572,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 72,
-      "ttft_seconds": 7.75,
-      "ttfa_seconds": 7.75
+      "speed_tps": 73,
+      "ttft_seconds": 7.87,
+      "ttfa_seconds": 7.87
     },
     {
       "slug": "claude-opus-5-5-high",
@@ -2611,9 +2611,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 118,
-      "ttft_seconds": 27.64,
-      "ttfa_seconds": 27.64
+      "speed_tps": 119,
+      "ttft_seconds": 29.55,
+      "ttfa_seconds": 29.55
     },
     {
       "slug": "gpt-6-2-sol-medium",
@@ -2728,9 +2728,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 73.0,
-      "speed_tps": 62,
-      "ttft_seconds": 109.53,
-      "ttfa_seconds": 109.53
+      "speed_tps": 59,
+      "ttft_seconds": 123.24,
+      "ttfa_seconds": 123.24
     },
     {
       "slug": "gpt-6-1-terra",
@@ -2846,8 +2846,8 @@
       "scicode": 51.0,
       "mmmu_pro": 78.0,
       "speed_tps": 101,
-      "ttft_seconds": 10.3,
-      "ttfa_seconds": 10.3
+      "ttft_seconds": 10,
+      "ttfa_seconds": 10
     },
     {
       "slug": "claude-sonnet-5-5-xhigh",
@@ -2885,8 +2885,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 149,
-      "ttft_seconds": 26.09,
-      "ttfa_seconds": 26.09
+      "ttft_seconds": 27.72,
+      "ttfa_seconds": 27.72
     },
     {
       "slug": "claude-sonnet-5-6-low",
@@ -2962,9 +2962,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 77.0,
-      "speed_tps": 68,
-      "ttft_seconds": 4.29,
-      "ttfa_seconds": 4.29
+      "speed_tps": 72,
+      "ttft_seconds": 3.35,
+      "ttfa_seconds": 3.35
     },
     {
       "slug": "gemini-3-5-flash-medium",
@@ -3001,9 +3001,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": 84.0,
-      "speed_tps": 165,
-      "ttft_seconds": 8.57,
-      "ttfa_seconds": 8.57
+      "speed_tps": 182,
+      "ttft_seconds": 8.55,
+      "ttfa_seconds": 8.55
     },
     {
       "slug": "claude-opus-5-5-medium",
@@ -3040,9 +3040,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 113,
-      "ttft_seconds": 11.72,
-      "ttfa_seconds": 11.72
+      "speed_tps": 109,
+      "ttft_seconds": 12.81,
+      "ttfa_seconds": 12.81
     },
     {
       "slug": "gpt-5-3-codex",
@@ -3119,8 +3119,8 @@
       "scicode": 50.0,
       "mmmu_pro": null,
       "speed_tps": 101,
-      "ttft_seconds": 1.99,
-      "ttfa_seconds": 22.71
+      "ttft_seconds": 1.97,
+      "ttfa_seconds": 20.61
     },
     {
       "slug": "kimi-k2-6",
@@ -3157,9 +3157,9 @@
       "frontierphysics": null,
       "scicode": 53.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 72,
-      "ttft_seconds": 6.07,
-      "ttfa_seconds": 36.39
+      "speed_tps": 70,
+      "ttft_seconds": 6.08,
+      "ttfa_seconds": 36.04
     },
     {
       "slug": "claude-opus-4-6-adaptive",
@@ -3196,9 +3196,9 @@
       "frontierphysics": null,
       "scicode": 52.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 55,
-      "ttft_seconds": 33.6,
-      "ttfa_seconds": 33.6
+      "speed_tps": 54,
+      "ttft_seconds": 43.56,
+      "ttfa_seconds": 43.56
     },
     {
       "slug": "kimi-k3-2-flash",
@@ -3274,9 +3274,9 @@
       "frontierphysics": null,
       "scicode": 52.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 74,
-      "ttft_seconds": 2.41,
-      "ttfa_seconds": 2.41
+      "speed_tps": 70,
+      "ttft_seconds": 2.32,
+      "ttfa_seconds": 2.32
     },
     {
       "slug": "minimax-m4",
@@ -3430,7 +3430,7 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 78,
+      "speed_tps": 76,
       "ttft_seconds": 1.3,
       "ttfa_seconds": 1.3
     },
@@ -3469,9 +3469,9 @@
       "frontierphysics": null,
       "scicode": 52.0,
       "mmmu_pro": null,
-      "speed_tps": 68,
-      "ttft_seconds": 65.39,
-      "ttfa_seconds": 65.39
+      "speed_tps": 71,
+      "ttft_seconds": 69.47,
+      "ttfa_seconds": 69.47
     },
     {
       "slug": "kimi-k2-7-code",
@@ -3547,9 +3547,9 @@
       "frontierphysics": null,
       "scicode": 49.0,
       "mmmu_pro": 72.0,
-      "speed_tps": 105,
-      "ttft_seconds": 0.87,
-      "ttfa_seconds": 0.87
+      "speed_tps": 101,
+      "ttft_seconds": 0.88,
+      "ttfa_seconds": 0.88
     },
     {
       "slug": "gpt-5-6-sol-non-reasoning",
@@ -3586,9 +3586,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 72.0,
-      "speed_tps": 122,
-      "ttft_seconds": 1.61,
-      "ttfa_seconds": 1.61
+      "speed_tps": 124,
+      "ttft_seconds": 1.36,
+      "ttfa_seconds": 1.36
     },
     {
       "slug": "ling-3-3-flash",
@@ -3781,9 +3781,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 74.0,
-      "speed_tps": 65,
-      "ttft_seconds": 27.79,
-      "ttfa_seconds": 27.79
+      "speed_tps": 64,
+      "ttft_seconds": 25.42,
+      "ttfa_seconds": 25.42
     },
     {
       "slug": "gpt-5-6-terra-low",
@@ -3820,9 +3820,9 @@
       "frontierphysics": null,
       "scicode": 49.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 75,
-      "ttft_seconds": 2.94,
-      "ttfa_seconds": 2.94
+      "speed_tps": 72,
+      "ttft_seconds": 2.98,
+      "ttfa_seconds": 2.98
     },
     {
       "slug": "muse-wonder",
@@ -3938,8 +3938,8 @@
       "scicode": 45.0,
       "mmmu_pro": null,
       "speed_tps": 147,
-      "ttft_seconds": 1.56,
-      "ttfa_seconds": 5.03
+      "ttft_seconds": 1.65,
+      "ttfa_seconds": 4.21
     },
     {
       "slug": "glm-5-1",
@@ -3976,9 +3976,9 @@
       "frontierphysics": null,
       "scicode": 44.0,
       "mmmu_pro": null,
-      "speed_tps": 94,
-      "ttft_seconds": 1.81,
-      "ttfa_seconds": 24.45
+      "speed_tps": 88,
+      "ttft_seconds": 1.75,
+      "ttfa_seconds": 21.93
     },
     {
       "slug": "gpt-5-2-codex",
@@ -4015,9 +4015,9 @@
       "frontierphysics": null,
       "scicode": 55.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 100,
-      "ttft_seconds": 45.44,
-      "ttfa_seconds": 45.44
+      "speed_tps": 96,
+      "ttft_seconds": 49.01,
+      "ttfa_seconds": 49.01
     },
     {
       "slug": "qwen3-6-max",
@@ -4093,9 +4093,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 73.0,
-      "speed_tps": 177,
-      "ttft_seconds": 113.63,
-      "ttfa_seconds": 113.63
+      "speed_tps": 175,
+      "ttft_seconds": 98.6,
+      "ttfa_seconds": 98.6
     },
     {
       "slug": "gemini-helium-medium",
@@ -4249,9 +4249,9 @@
       "frontierphysics": null,
       "scicode": 41.0,
       "mmmu_pro": 78.0,
-      "speed_tps": 51,
-      "ttft_seconds": 2.37,
-      "ttfa_seconds": 41.04
+      "speed_tps": 49,
+      "ttft_seconds": 2.28,
+      "ttfa_seconds": 40.11
     },
     {
       "slug": "gemini-3-pro",
@@ -4327,9 +4327,9 @@
       "frontierphysics": null,
       "scicode": 46.0,
       "mmmu_pro": null,
-      "speed_tps": 96,
-      "ttft_seconds": 1.61,
-      "ttfa_seconds": 20.89
+      "speed_tps": 89,
+      "ttft_seconds": 1.67,
+      "ttfa_seconds": 18.89
     },
     {
       "slug": "qwen4-max",
@@ -4405,9 +4405,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 78.0,
-      "speed_tps": 68,
-      "ttft_seconds": 3.25,
-      "ttfa_seconds": 3.25
+      "speed_tps": 69,
+      "ttft_seconds": 2.87,
+      "ttfa_seconds": 2.87
     },
     {
       "slug": "jt-4-1-flash-236b-a21b-0709-non-reasoning",
@@ -4561,9 +4561,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 65.0,
-      "speed_tps": 168,
-      "ttft_seconds": 76.45,
-      "ttfa_seconds": 76.45
+      "speed_tps": 165,
+      "ttft_seconds": 74.66,
+      "ttfa_seconds": 74.66
     },
     {
       "slug": "minimax-m2-7",
@@ -4639,9 +4639,9 @@
       "frontierphysics": null,
       "scicode": 49.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 60,
-      "ttft_seconds": 2.35,
-      "ttfa_seconds": 72.3
+      "speed_tps": 65,
+      "ttft_seconds": 2.48,
+      "ttfa_seconds": 77.81
     },
     {
       "slug": "glm-5-turbo",
@@ -4717,9 +4717,9 @@
       "frontierphysics": null,
       "scicode": 46.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 112,
-      "ttft_seconds": 2.97,
-      "ttfa_seconds": 2.97
+      "speed_tps": 115,
+      "ttft_seconds": 2.89,
+      "ttfa_seconds": 2.89
     },
     {
       "slug": "claude-sonnet-5-5-high",
@@ -4756,9 +4756,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 145,
-      "ttft_seconds": 12.7,
-      "ttfa_seconds": 12.7
+      "speed_tps": 138,
+      "ttft_seconds": 13.27,
+      "ttfa_seconds": 13.27
     },
     {
       "slug": "gpt-5-2-medium",
@@ -4796,8 +4796,8 @@
       "scicode": 46.0,
       "mmmu_pro": 75.0,
       "speed_tps": 65,
-      "ttft_seconds": 6.43,
-      "ttfa_seconds": 6.43
+      "ttft_seconds": 6.72,
+      "ttfa_seconds": 6.72
     },
     {
       "slug": "gpt-6-1-terra-high",
@@ -4913,8 +4913,8 @@
       "scicode": 46.0,
       "mmmu_pro": 73.0,
       "speed_tps": 55,
-      "ttft_seconds": 1.88,
-      "ttfa_seconds": 1.88
+      "ttft_seconds": 1.82,
+      "ttfa_seconds": 1.82
     },
     {
       "slug": "nvidia-nemotron-3-ultra-550b-a55b",
@@ -4990,9 +4990,9 @@
       "frontierphysics": null,
       "scicode": 51.0,
       "mmmu_pro": 80.0,
-      "speed_tps": 220,
-      "ttft_seconds": 8.07,
-      "ttfa_seconds": 8.07
+      "speed_tps": 213,
+      "ttft_seconds": 6.48,
+      "ttfa_seconds": 6.48
     },
     {
       "slug": "grok-4-3",
@@ -5029,9 +5029,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 78.0,
-      "speed_tps": 91,
-      "ttft_seconds": 12.29,
-      "ttfa_seconds": 12.29
+      "speed_tps": 85,
+      "ttft_seconds": 11.92,
+      "ttfa_seconds": 11.92
     },
     {
       "slug": "subq-savant-1-5",
@@ -5264,8 +5264,8 @@
       "scicode": 40.0,
       "mmmu_pro": 75.0,
       "speed_tps": 53,
-      "ttft_seconds": 8.57,
-      "ttfa_seconds": 39.81
+      "ttft_seconds": 8.28,
+      "ttfa_seconds": 39.83
     },
     {
       "slug": "grok-4-20",
@@ -5302,9 +5302,9 @@
       "frontierphysics": null,
       "scicode": 46.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 109,
-      "ttft_seconds": 11.92,
-      "ttfa_seconds": 11.92
+      "speed_tps": 121,
+      "ttft_seconds": 10.81,
+      "ttfa_seconds": 10.81
     },
     {
       "slug": "gpt-5-1",
@@ -5341,9 +5341,9 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 81,
-      "ttft_seconds": 33.15,
-      "ttfa_seconds": 33.15
+      "speed_tps": 75,
+      "ttft_seconds": 29.18,
+      "ttfa_seconds": 29.18
     },
     {
       "slug": "muse-wonder-high",
@@ -5536,9 +5536,9 @@
       "frontierphysics": null,
       "scicode": 45.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 88,
-      "ttft_seconds": 18.37,
-      "ttfa_seconds": 18.37
+      "speed_tps": 82,
+      "ttft_seconds": 17.21,
+      "ttfa_seconds": 17.21
     },
     {
       "slug": "gemini-4-hydrogen-medium",
@@ -5653,9 +5653,9 @@
       "frontierphysics": null,
       "scicode": 41.0,
       "mmmu_pro": 74.0,
-      "speed_tps": 123,
-      "ttft_seconds": 11.29,
-      "ttfa_seconds": 11.29
+      "speed_tps": 124,
+      "ttft_seconds": 10.83,
+      "ttfa_seconds": 10.83
     },
     {
       "slug": "grok-4-3-medium",
@@ -5692,9 +5692,9 @@
       "frontierphysics": null,
       "scicode": 45.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 88,
-      "ttft_seconds": 9.49,
-      "ttfa_seconds": 9.49
+      "speed_tps": 86,
+      "ttft_seconds": 8.65,
+      "ttfa_seconds": 8.65
     },
     {
       "slug": "gpt-6-2-sol-low",
@@ -5770,9 +5770,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 71.0,
-      "speed_tps": 56,
-      "ttft_seconds": 1.24,
-      "ttfa_seconds": 1.24
+      "speed_tps": 54,
+      "ttft_seconds": 1.44,
+      "ttfa_seconds": 1.44
     },
     {
       "slug": "muse-ember-1-1-xhigh",
@@ -5848,9 +5848,9 @@
       "frontierphysics": null,
       "scicode": 42.0,
       "mmmu_pro": 73.0,
-      "speed_tps": 79,
-      "ttft_seconds": 6.18,
-      "ttfa_seconds": 6.18
+      "speed_tps": 78,
+      "ttft_seconds": 6.19,
+      "ttfa_seconds": 6.19
     },
     {
       "slug": "kat-coder-pro-v2",
@@ -5927,8 +5927,8 @@
       "scicode": 47.0,
       "mmmu_pro": 71.0,
       "speed_tps": 79,
-      "ttft_seconds": 1.59,
-      "ttfa_seconds": 1.59
+      "ttft_seconds": 1.51,
+      "ttfa_seconds": 1.51
     },
     {
       "slug": "glm-5-1-non-reasoning",
@@ -5965,9 +5965,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 82,
-      "ttft_seconds": 1.53,
-      "ttfa_seconds": 1.53
+      "speed_tps": 77,
+      "ttft_seconds": 1.51,
+      "ttfa_seconds": 1.51
     },
     {
       "slug": "amazon-ergo",
@@ -6082,9 +6082,9 @@
       "frontierphysics": null,
       "scicode": 49.0,
       "mmmu_pro": 80.0,
-      "speed_tps": 169,
-      "ttft_seconds": 2.55,
-      "ttfa_seconds": 2.55
+      "speed_tps": 174,
+      "ttft_seconds": 2.53,
+      "ttfa_seconds": 2.53
     },
     {
       "slug": "gpt-5-1-codex",
@@ -6121,9 +6121,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 72.0,
-      "speed_tps": 106,
-      "ttft_seconds": 13.81,
-      "ttfa_seconds": 13.81
+      "speed_tps": 108,
+      "ttft_seconds": 10.94,
+      "ttfa_seconds": 10.94
     },
     {
       "slug": "claude-opus-4-5",
@@ -6160,9 +6160,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 71.0,
-      "speed_tps": 64,
-      "ttft_seconds": 1.16,
-      "ttfa_seconds": 1.16
+      "speed_tps": 62,
+      "ttft_seconds": 1.12,
+      "ttfa_seconds": 1.12
     },
     {
       "slug": "gpt-5",
@@ -6199,7 +6199,7 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 74.0,
-      "speed_tps": 95,
+      "speed_tps": 93,
       "ttft_seconds": 37.44,
       "ttfa_seconds": 37.44
     },
@@ -6278,8 +6278,8 @@
       "scicode": 39.0,
       "mmmu_pro": null,
       "speed_tps": 74,
-      "ttft_seconds": 6.23,
-      "ttfa_seconds": 6.23
+      "ttft_seconds": 6.24,
+      "ttfa_seconds": 6.24
     },
     {
       "slug": "glm-5v-turbo",
@@ -6394,9 +6394,9 @@
       "frontierphysics": null,
       "scicode": 44.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 53,
-      "ttft_seconds": 1.83,
-      "ttfa_seconds": 1.83
+      "speed_tps": 49,
+      "ttft_seconds": 2.15,
+      "ttfa_seconds": 2.15
     },
     {
       "slug": "claude-haiku-5-5",
@@ -6472,9 +6472,9 @@
       "frontierphysics": null,
       "scicode": 45.0,
       "mmmu_pro": 67.0,
-      "speed_tps": 74,
-      "ttft_seconds": 1.56,
-      "ttfa_seconds": 1.56
+      "speed_tps": 75,
+      "ttft_seconds": 1.25,
+      "ttfa_seconds": 1.25
     },
     {
       "slug": "muse-ember-1-1-high",
@@ -6550,9 +6550,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 22,
-      "ttft_seconds": 12.31,
-      "ttfa_seconds": 74.41
+      "speed_tps": 21,
+      "ttft_seconds": 12.38,
+      "ttfa_seconds": 74.3
     },
     {
       "slug": "gpt-5-medium",
@@ -6706,9 +6706,9 @@
       "frontierphysics": null,
       "scicode": 45.0,
       "mmmu_pro": null,
-      "speed_tps": 93,
-      "ttft_seconds": 2.58,
-      "ttfa_seconds": 24.1
+      "speed_tps": 83,
+      "ttft_seconds": 2.71,
+      "ttfa_seconds": 21.87
     },
     {
       "slug": "grok-4-7-high",
@@ -6823,9 +6823,9 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": null,
-      "speed_tps": 59,
-      "ttft_seconds": 3.07,
-      "ttfa_seconds": 15.55
+      "speed_tps": 57,
+      "ttft_seconds": 3.08,
+      "ttfa_seconds": 16.05
     },
     {
       "slug": "hy3-preview",
@@ -6979,9 +6979,9 @@
       "frontierphysics": null,
       "scicode": 46.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 69,
-      "ttft_seconds": 20.84,
-      "ttfa_seconds": 20.84
+      "speed_tps": 70,
+      "ttft_seconds": 15.91,
+      "ttfa_seconds": 15.91
     },
     {
       "slug": "gpt-5-6-luna-low",
@@ -7018,9 +7018,9 @@
       "frontierphysics": null,
       "scicode": 46.0,
       "mmmu_pro": 74.0,
-      "speed_tps": 100,
-      "ttft_seconds": 1.84,
-      "ttfa_seconds": 1.84
+      "speed_tps": 97,
+      "ttft_seconds": 1.62,
+      "ttfa_seconds": 1.62
     },
     {
       "slug": "mimo-v2-0206",
@@ -7135,9 +7135,9 @@
       "frontierphysics": null,
       "scicode": 42.0,
       "mmmu_pro": null,
-      "speed_tps": 130,
-      "ttft_seconds": 2.48,
-      "ttfa_seconds": 11.24
+      "speed_tps": 141,
+      "ttft_seconds": 2.4,
+      "ttfa_seconds": 10.15
     },
     {
       "slug": "o3-pro",
@@ -7213,9 +7213,9 @@
       "frontierphysics": null,
       "scicode": 38.0,
       "mmmu_pro": null,
-      "speed_tps": 81,
-      "ttft_seconds": 1.65,
-      "ttfa_seconds": 1.65
+      "speed_tps": 76,
+      "ttft_seconds": 1.51,
+      "ttfa_seconds": 1.51
     },
     {
       "slug": "qwen3-5-122b-a10b",
@@ -7330,9 +7330,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": null,
-      "speed_tps": 24,
-      "ttft_seconds": 3.59,
-      "ttfa_seconds": 29.77
+      "speed_tps": 26,
+      "ttft_seconds": 3.37,
+      "ttfa_seconds": 25.96
     },
     {
       "slug": "claude-opus-5-5-low",
@@ -7369,9 +7369,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 111,
-      "ttft_seconds": 4.94,
-      "ttfa_seconds": 4.94
+      "speed_tps": 107,
+      "ttft_seconds": 5.02,
+      "ttfa_seconds": 5.02
     },
     {
       "slug": "qwen3-5-397b-a17b-non-reasoning",
@@ -7486,9 +7486,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 88,
-      "ttft_seconds": 3.16,
-      "ttfa_seconds": 20.66
+      "speed_tps": 87,
+      "ttft_seconds": 3.18,
+      "ttfa_seconds": 20
     },
     {
       "slug": "minimax-m2-1",
@@ -7564,9 +7564,9 @@
       "frontierphysics": null,
       "scicode": 42.0,
       "mmmu_pro": null,
-      "speed_tps": 150,
-      "ttft_seconds": 1.46,
-      "ttfa_seconds": 1.46
+      "speed_tps": 148,
+      "ttft_seconds": 1.44,
+      "ttfa_seconds": 1.44
     },
     {
       "slug": "claude-haiku-5-5-xhigh",
@@ -7720,9 +7720,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 257,
-      "ttft_seconds": 0.86,
-      "ttfa_seconds": 30.77
+      "speed_tps": 262,
+      "ttft_seconds": 0.84,
+      "ttfa_seconds": 30.39
     },
     {
       "slug": "claude-4-opus-thinking",
@@ -7915,9 +7915,9 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 158,
-      "ttft_seconds": 11.08,
-      "ttfa_seconds": 11.08
+      "speed_tps": 155,
+      "ttft_seconds": 12.15,
+      "ttfa_seconds": 12.15
     },
     {
       "slug": "grok-4-1-fast-reasoning",
@@ -8032,9 +8032,9 @@
       "frontierphysics": null,
       "scicode": 37.0,
       "mmmu_pro": 72.0,
-      "speed_tps": 53,
-      "ttft_seconds": 7.13,
-      "ttfa_seconds": 7.13
+      "speed_tps": 51,
+      "ttft_seconds": 7.16,
+      "ttfa_seconds": 7.16
     },
     {
       "slug": "deepseek-v3-1-terminus-reasoning",
@@ -8149,9 +8149,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 160,
-      "ttft_seconds": 2.28,
-      "ttfa_seconds": 15.55
+      "speed_tps": 154,
+      "ttft_seconds": 2.41,
+      "ttfa_seconds": 16.01
     },
     {
       "slug": "gpt-5-4-nano-medium",
@@ -8189,8 +8189,8 @@
       "scicode": 38.0,
       "mmmu_pro": 60.0,
       "speed_tps": 148,
-      "ttft_seconds": 4.78,
-      "ttfa_seconds": 4.78
+      "ttft_seconds": 4.67,
+      "ttfa_seconds": 4.67
     },
     {
       "slug": "mistral-medium-3-5",
@@ -8266,9 +8266,9 @@
       "frontierphysics": null,
       "scicode": 44.0,
       "mmmu_pro": 71.0,
-      "speed_tps": 180,
-      "ttft_seconds": 4.05,
-      "ttfa_seconds": 4.05
+      "speed_tps": 186,
+      "ttft_seconds": 4.04,
+      "ttfa_seconds": 4.04
     },
     {
       "slug": "claude-4-5-haiku-reasoning",
@@ -8305,9 +8305,9 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 59.0,
-      "speed_tps": 105,
-      "ttft_seconds": 24,
-      "ttfa_seconds": 24
+      "speed_tps": 104,
+      "ttft_seconds": 24.98,
+      "ttfa_seconds": 24.98
     },
     {
       "slug": "ling-3-2-flash",
@@ -8383,9 +8383,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 73.0,
-      "speed_tps": 184,
-      "ttft_seconds": 2.3,
-      "ttfa_seconds": 2.3
+      "speed_tps": 183,
+      "ttft_seconds": 2.32,
+      "ttfa_seconds": 2.32
     },
     {
       "slug": "gemma-4-31b",
@@ -8461,7 +8461,7 @@
       "frontierphysics": null,
       "scicode": 37.0,
       "mmmu_pro": 70.0,
-      "speed_tps": 21,
+      "speed_tps": 20,
       "ttft_seconds": 12.16,
       "ttfa_seconds": 12.16
     },
@@ -8500,7 +8500,7 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 65.0,
-      "speed_tps": 91,
+      "speed_tps": 86,
       "ttft_seconds": 1.53,
       "ttfa_seconds": 1.53
     },
@@ -8539,9 +8539,9 @@
       "frontierphysics": null,
       "scicode": 38.0,
       "mmmu_pro": 73.0,
-      "speed_tps": 125,
+      "speed_tps": 116,
       "ttft_seconds": 3.7,
-      "ttfa_seconds": 14.48
+      "ttfa_seconds": 14.36
     },
     {
       "slug": "claude-4-sonnet-thinking",
@@ -8695,9 +8695,9 @@
       "frontierphysics": null,
       "scicode": 38.0,
       "mmmu_pro": null,
-      "speed_tps": 59,
-      "ttft_seconds": 2.18,
-      "ttfa_seconds": 20.8
+      "speed_tps": 54,
+      "ttft_seconds": 2.05,
+      "ttfa_seconds": 16.89
     },
     {
       "slug": "deepseek-v4-flash-0420-non-reasoning",
@@ -8814,7 +8814,7 @@
       "mmmu_pro": null,
       "speed_tps": 102,
       "ttft_seconds": 1.29,
-      "ttfa_seconds": 7.24
+      "ttfa_seconds": 7.79
     },
     {
       "slug": "gpt-6-1-terra-non-reasoning",
@@ -8929,9 +8929,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 144,
-      "ttft_seconds": 3.85,
-      "ttfa_seconds": 3.85
+      "speed_tps": 140,
+      "ttft_seconds": 4.03,
+      "ttfa_seconds": 4.03
     },
     {
       "slug": "grok-4-7-low",
@@ -9085,9 +9085,9 @@
       "frontierphysics": null,
       "scicode": 47.0,
       "mmmu_pro": 71.0,
-      "speed_tps": 73,
-      "ttft_seconds": 1.57,
-      "ttfa_seconds": 1.57
+      "speed_tps": 78,
+      "ttft_seconds": 1.2,
+      "ttfa_seconds": 1.2
     },
     {
       "slug": "qwen3-5-122b-a10b-non-reasoning",
@@ -9241,9 +9241,9 @@
       "frontierphysics": null,
       "scicode": 50.0,
       "mmmu_pro": 79.0,
-      "speed_tps": 200,
-      "ttft_seconds": 1.18,
-      "ttfa_seconds": 1.18
+      "speed_tps": 187,
+      "ttft_seconds": 1.16,
+      "ttfa_seconds": 1.16
     },
     {
       "slug": "claude-3-7-sonnet-thinking",
@@ -9319,9 +9319,9 @@
       "frontierphysics": null,
       "scicode": 35.0,
       "mmmu_pro": null,
-      "speed_tps": 84,
-      "ttft_seconds": 2.79,
-      "ttfa_seconds": 2.79
+      "speed_tps": 76,
+      "ttft_seconds": 2.8,
+      "ttfa_seconds": 2.8
     },
     {
       "slug": "gpt-5-6-luna-non-reasoning",
@@ -9358,9 +9358,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 60.0,
-      "speed_tps": 109,
-      "ttft_seconds": 1.21,
-      "ttfa_seconds": 1.21
+      "speed_tps": 108,
+      "ttft_seconds": 1.17,
+      "ttfa_seconds": 1.17
     },
     {
       "slug": "glm-5-4-low",
@@ -9553,9 +9553,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 66.0,
-      "speed_tps": 62,
-      "ttft_seconds": 1.27,
-      "ttfa_seconds": 1.27
+      "speed_tps": 64,
+      "ttft_seconds": 1.24,
+      "ttfa_seconds": 1.24
     },
     {
       "slug": "step-3-5-flash",
@@ -9592,9 +9592,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": null,
-      "speed_tps": 113,
-      "ttft_seconds": 3.81,
-      "ttfa_seconds": 22.88
+      "speed_tps": 108,
+      "ttft_seconds": 3.8,
+      "ttfa_seconds": 21.79
     },
     {
       "slug": "doubao-seed-code",
@@ -9709,9 +9709,9 @@
       "frontierphysics": null,
       "scicode": 43.0,
       "mmmu_pro": 75.0,
-      "speed_tps": 113,
-      "ttft_seconds": 14.94,
-      "ttfa_seconds": 14.94
+      "speed_tps": 124,
+      "ttft_seconds": 15.25,
+      "ttfa_seconds": 15.25
     },
     {
       "slug": "gemma-4-26b-a4b",
@@ -9866,8 +9866,8 @@
       "scicode": 40.0,
       "mmmu_pro": null,
       "speed_tps": 102,
-      "ttft_seconds": 3.82,
-      "ttfa_seconds": 23.51
+      "ttft_seconds": 3.81,
+      "ttfa_seconds": 22.69
     },
     {
       "slug": "claude-4-sonnet",
@@ -9982,9 +9982,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 140,
-      "ttft_seconds": 1.15,
-      "ttfa_seconds": 15.03
+      "speed_tps": 130,
+      "ttft_seconds": 1.23,
+      "ttfa_seconds": 14.18
     },
     {
       "slug": "mercury-2",
@@ -10021,9 +10021,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": null,
-      "speed_tps": 347,
-      "ttft_seconds": 5.16,
-      "ttfa_seconds": 5.16
+      "speed_tps": 344,
+      "ttft_seconds": 5.23,
+      "ttfa_seconds": 5.23
     },
     {
       "slug": "gpt-5-mini",
@@ -10060,9 +10060,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": 70.0,
-      "speed_tps": 137,
-      "ttft_seconds": 33.43,
-      "ttfa_seconds": 33.43
+      "speed_tps": 136,
+      "ttft_seconds": 32.69,
+      "ttfa_seconds": 32.69
     },
     {
       "slug": "gemini-helium-low",
@@ -10138,9 +10138,9 @@
       "frontierphysics": null,
       "scicode": 42.0,
       "mmmu_pro": 76.0,
-      "speed_tps": 321,
-      "ttft_seconds": 4.39,
-      "ttfa_seconds": 4.39
+      "speed_tps": 307,
+      "ttft_seconds": 4.03,
+      "ttfa_seconds": 4.03
     },
     {
       "slug": "qwen3-max-thinking-preview",
@@ -10294,9 +10294,9 @@
       "frontierphysics": null,
       "scicode": 37.0,
       "mmmu_pro": 65.0,
-      "speed_tps": 77,
-      "ttft_seconds": 0.91,
-      "ttfa_seconds": 0.91
+      "speed_tps": 70,
+      "ttft_seconds": 0.9,
+      "ttfa_seconds": 0.9
     },
     {
       "slug": "k-exaone",
@@ -10411,9 +10411,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": null,
-      "speed_tps": 38,
-      "ttft_seconds": 2.89,
-      "ttfa_seconds": 2.89
+      "speed_tps": 39,
+      "ttft_seconds": 2.8,
+      "ttfa_seconds": 2.8
     },
     {
       "slug": "trinity-large-thinking",
@@ -10567,9 +10567,9 @@
       "frontierphysics": null,
       "scicode": 1.0,
       "mmmu_pro": 71.0,
-      "speed_tps": 80,
-      "ttft_seconds": 3.95,
-      "ttfa_seconds": 3.95
+      "speed_tps": 73,
+      "ttft_seconds": 3.98,
+      "ttfa_seconds": 3.98
     },
     {
       "slug": "qwen3-max",
@@ -10762,9 +10762,9 @@
       "frontierphysics": null,
       "scicode": 34.0,
       "mmmu_pro": 55.0,
-      "speed_tps": 95,
-      "ttft_seconds": 1.12,
-      "ttfa_seconds": 1.12
+      "speed_tps": 91,
+      "ttft_seconds": 1.47,
+      "ttfa_seconds": 1.47
     },
     {
       "slug": "kimi-k2-0905",
@@ -10802,8 +10802,8 @@
       "scicode": 31.0,
       "mmmu_pro": null,
       "speed_tps": 68,
-      "ttft_seconds": 6.99,
-      "ttfa_seconds": 40.87
+      "ttft_seconds": 7.03,
+      "ttfa_seconds": 40.32
     },
     {
       "slug": "claude-3-7-sonnet",
@@ -10918,7 +10918,7 @@
       "frontierphysics": null,
       "scicode": 29.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 111,
+      "speed_tps": 112,
       "ttft_seconds": 3.69,
       "ttfa_seconds": 3.69
     },
@@ -10996,9 +10996,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 142,
-      "ttft_seconds": 1.83,
-      "ttfa_seconds": 1.83
+      "speed_tps": 140,
+      "ttft_seconds": 1.56,
+      "ttfa_seconds": 1.56
     },
     {
       "slug": "glm-4-6",
@@ -11035,9 +11035,9 @@
       "frontierphysics": null,
       "scicode": 33.0,
       "mmmu_pro": null,
-      "speed_tps": 83,
-      "ttft_seconds": 1.5,
-      "ttfa_seconds": 1.5
+      "speed_tps": 79,
+      "ttft_seconds": 1.49,
+      "ttfa_seconds": 1.49
     },
     {
       "slug": "exaone-4-5-33b",
@@ -11113,9 +11113,9 @@
       "frontierphysics": null,
       "scicode": 34.0,
       "mmmu_pro": null,
-      "speed_tps": 185,
-      "ttft_seconds": 2.1,
-      "ttfa_seconds": 7.79
+      "speed_tps": 189,
+      "ttft_seconds": 2.09,
+      "ttfa_seconds": 7.54
     },
     {
       "slug": "solar-mini-4-5",
@@ -11542,9 +11542,9 @@
       "frontierphysics": null,
       "scicode": 33.0,
       "mmmu_pro": 65.0,
-      "speed_tps": 130,
-      "ttft_seconds": 0.82,
-      "ttfa_seconds": 0.82
+      "speed_tps": 134,
+      "ttft_seconds": 0.8,
+      "ttfa_seconds": 0.8
     },
     {
       "slug": "nova-2-0-pro-reasoning-medium",
@@ -11893,9 +11893,9 @@
       "frontierphysics": null,
       "scicode": 37.0,
       "mmmu_pro": null,
-      "speed_tps": 74,
-      "ttft_seconds": 2.43,
-      "ttfa_seconds": 2.43
+      "speed_tps": 76,
+      "ttft_seconds": 2.4,
+      "ttfa_seconds": 2.4
     },
     {
       "slug": "nova-2-0-omni-reasoning-medium",
@@ -12010,9 +12010,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": null,
-      "speed_tps": 105,
-      "ttft_seconds": 2.56,
-      "ttfa_seconds": 9.69
+      "speed_tps": 108,
+      "ttft_seconds": 2.6,
+      "ttfa_seconds": 10.81
     },
     {
       "slug": "qwen3-vl-235b-a22b-reasoning",
@@ -12166,9 +12166,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": 62.0,
-      "speed_tps": 78,
-      "ttft_seconds": 2.67,
-      "ttfa_seconds": 2.67
+      "speed_tps": 83,
+      "ttft_seconds": 2.49,
+      "ttfa_seconds": 2.49
     },
     {
       "slug": "qwen3-5-9b-non-reasoning",
@@ -12322,9 +12322,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": null,
-      "speed_tps": 62,
-      "ttft_seconds": 2.77,
-      "ttfa_seconds": 42.75
+      "speed_tps": 63,
+      "ttft_seconds": 2.74,
+      "ttfa_seconds": 29.4
     },
     {
       "slug": "gemini-2-5-flash-reasoning",
@@ -12361,9 +12361,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": 69.0,
-      "speed_tps": 275,
-      "ttft_seconds": 4.67,
-      "ttfa_seconds": 4.67
+      "speed_tps": 236,
+      "ttft_seconds": 5.26,
+      "ttfa_seconds": 5.26
     },
     {
       "slug": "gpt-5-nano",
@@ -12400,9 +12400,9 @@
       "frontierphysics": null,
       "scicode": 37.0,
       "mmmu_pro": 61.0,
-      "speed_tps": 269,
-      "ttft_seconds": 34.41,
-      "ttfa_seconds": 34.41
+      "speed_tps": 276,
+      "ttft_seconds": 31.22,
+      "ttfa_seconds": 31.22
     },
     {
       "slug": "nova-2-0-pro-reasoning-low",
@@ -12595,9 +12595,9 @@
       "frontierphysics": null,
       "scicode": 34.0,
       "mmmu_pro": null,
-      "speed_tps": 71,
-      "ttft_seconds": 7.58,
-      "ttfa_seconds": 47.98
+      "speed_tps": 70,
+      "ttft_seconds": 7.64,
+      "ttfa_seconds": 43.23
     },
     {
       "slug": "gpt-4-1",
@@ -12635,8 +12635,8 @@
       "scicode": 38.0,
       "mmmu_pro": 61.0,
       "speed_tps": 101,
-      "ttft_seconds": 1.89,
-      "ttfa_seconds": 1.89
+      "ttft_seconds": 1.88,
+      "ttfa_seconds": 1.88
     },
     {
       "slug": "qwen3-max-preview",
@@ -13102,9 +13102,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 135,
-      "ttft_seconds": 2.62,
-      "ttfa_seconds": 11.8
+      "speed_tps": 131,
+      "ttft_seconds": 2.61,
+      "ttfa_seconds": 10.15
     },
     {
       "slug": "grok-3",
@@ -13180,9 +13180,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 39,
-      "ttft_seconds": 5.41,
-      "ttfa_seconds": 65.38
+      "speed_tps": 40,
+      "ttft_seconds": 5.26,
+      "ttfa_seconds": 55.24
     },
     {
       "slug": "nova-2-0-lite-reasoning",
@@ -13258,9 +13258,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 50,
-      "ttft_seconds": 2.64,
-      "ttfa_seconds": 2.64
+      "speed_tps": 49,
+      "ttft_seconds": 2.73,
+      "ttfa_seconds": 2.73
     },
     {
       "slug": "qwen3-coder-480b-a35b-instruct",
@@ -13297,9 +13297,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": null,
-      "speed_tps": 72,
-      "ttft_seconds": 3.27,
-      "ttfa_seconds": 3.27
+      "speed_tps": 75,
+      "ttft_seconds": 4.06,
+      "ttfa_seconds": 4.06
     },
     {
       "slug": "qwen3-vl-32b-reasoning",
@@ -13609,9 +13609,9 @@
       "frontierphysics": null,
       "scicode": 35.0,
       "mmmu_pro": 44.0,
-      "speed_tps": 130,
-      "ttft_seconds": 1.1,
-      "ttfa_seconds": 1.1
+      "speed_tps": 138,
+      "ttft_seconds": 1.03,
+      "ttfa_seconds": 1.03
     },
     {
       "slug": "gemini-2-5-flash-reasoning-04-2025",
@@ -13804,9 +13804,9 @@
       "frontierphysics": null,
       "scicode": 39.0,
       "mmmu_pro": 62.0,
-      "speed_tps": 106,
-      "ttft_seconds": 2.13,
-      "ttfa_seconds": 2.13
+      "speed_tps": 111,
+      "ttft_seconds": 2.15,
+      "ttfa_seconds": 2.15
     },
     {
       "slug": "claude-haiku-5-5-low",
@@ -14116,9 +14116,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 60.0,
-      "speed_tps": 124,
-      "ttft_seconds": 1.18,
-      "ttfa_seconds": 1.18
+      "speed_tps": 121,
+      "ttft_seconds": 1.09,
+      "ttfa_seconds": 1.09
     },
     {
       "slug": "nova-2-0-omni-reasoning-low",
@@ -14194,9 +14194,9 @@
       "frontierphysics": null,
       "scicode": 31.0,
       "mmmu_pro": null,
-      "speed_tps": 49,
-      "ttft_seconds": 1,
-      "ttfa_seconds": 16.54
+      "speed_tps": 48,
+      "ttft_seconds": 1.05,
+      "ttfa_seconds": 19.09
     },
     {
       "slug": "grok-4-fast",
@@ -14428,9 +14428,9 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": 56.0,
-      "speed_tps": 85,
-      "ttft_seconds": 3.01,
-      "ttfa_seconds": 3.01
+      "speed_tps": 81,
+      "ttft_seconds": 3,
+      "ttfa_seconds": 3
     },
     {
       "slug": "o3-mini-high",
@@ -14545,9 +14545,9 @@
       "frontierphysics": null,
       "scicode": 25.0,
       "mmmu_pro": null,
-      "speed_tps": 168,
-      "ttft_seconds": 2.08,
-      "ttfa_seconds": 2.08
+      "speed_tps": 162,
+      "ttft_seconds": 2.06,
+      "ttfa_seconds": 2.06
     },
     {
       "slug": "deepseek-v3-0324",
@@ -14896,9 +14896,9 @@
       "frontierphysics": null,
       "scicode": 40.0,
       "mmmu_pro": 59.0,
-      "speed_tps": 55,
-      "ttft_seconds": 2.42,
-      "ttfa_seconds": 2.42
+      "speed_tps": 54,
+      "ttft_seconds": 2.18,
+      "ttfa_seconds": 2.18
     },
     {
       "slug": "mistral-small-3-1",
@@ -15169,7 +15169,7 @@
       "frontierphysics": null,
       "scicode": 36.0,
       "mmmu_pro": 68.0,
-      "speed_tps": 32,
+      "speed_tps": 29,
       "ttft_seconds": 2.91,
       "ttfa_seconds": 2.91
     },
@@ -15364,9 +15364,9 @@
       "frontierphysics": null,
       "scicode": 35.0,
       "mmmu_pro": null,
-      "speed_tps": 39,
-      "ttft_seconds": 3.05,
-      "ttfa_seconds": 3.05
+      "speed_tps": 46,
+      "ttft_seconds": 0.66,
+      "ttfa_seconds": 0.66
     },
     {
       "slug": "gemini-2-5-flash",
@@ -15403,7 +15403,7 @@
       "frontierphysics": null,
       "scicode": 29.0,
       "mmmu_pro": 65.0,
-      "speed_tps": 252,
+      "speed_tps": 251,
       "ttft_seconds": 0.61,
       "ttfa_seconds": 0.61
     },
@@ -15676,9 +15676,9 @@
       "frontierphysics": null,
       "scicode": 28.0,
       "mmmu_pro": null,
-      "speed_tps": 186,
-      "ttft_seconds": 2.05,
-      "ttfa_seconds": 7.58
+      "speed_tps": 176,
+      "ttft_seconds": 2.07,
+      "ttfa_seconds": 7.83
     },
     {
       "slug": "gpt-4-5",
@@ -17080,9 +17080,9 @@
       "frontierphysics": null,
       "scicode": 35.0,
       "mmmu_pro": null,
-      "speed_tps": 32,
+      "speed_tps": 34,
       "ttft_seconds": 1.15,
-      "ttfa_seconds": 33.54
+      "ttfa_seconds": 36.61
     },
     {
       "slug": "gemini-2-5-flash-lite-reasoning",
@@ -17119,9 +17119,9 @@
       "frontierphysics": null,
       "scicode": 19.0,
       "mmmu_pro": 58.0,
-      "speed_tps": 360,
-      "ttft_seconds": 13.27,
-      "ttfa_seconds": 13.27
+      "speed_tps": 362,
+      "ttft_seconds": 9.66,
+      "ttfa_seconds": 9.66
     },
     {
       "slug": "magistral-small-2509",
@@ -17197,7 +17197,7 @@
       "frontierphysics": null,
       "scicode": 33.0,
       "mmmu_pro": null,
-      "speed_tps": 94,
+      "speed_tps": 99,
       "ttft_seconds": 1.83,
       "ttfa_seconds": 1.83
     },
@@ -17626,9 +17626,9 @@
       "frontierphysics": null,
       "scicode": 26.0,
       "mmmu_pro": 48.0,
-      "speed_tps": 35,
-      "ttft_seconds": 2.37,
-      "ttfa_seconds": 2.37
+      "speed_tps": 37,
+      "ttft_seconds": 2.39,
+      "ttfa_seconds": 2.39
     },
     {
       "slug": "nova-2-0-omni",
@@ -17704,9 +17704,9 @@
       "frontierphysics": null,
       "scicode": 32.0,
       "mmmu_pro": null,
-      "speed_tps": 30,
-      "ttft_seconds": 2.74,
-      "ttfa_seconds": 29.06
+      "speed_tps": 29,
+      "ttft_seconds": 3.08,
+      "ttfa_seconds": 27.34
     },
     {
       "slug": "deepseek-r1-qwen3-8b",
@@ -18173,8 +18173,8 @@
       "scicode": 29.0,
       "mmmu_pro": null,
       "speed_tps": 42,
-      "ttft_seconds": 3.23,
-      "ttfa_seconds": 3.23
+      "ttft_seconds": 3.24,
+      "ttfa_seconds": 3.24
     },
     {
       "slug": "qwen3-omni-30b-a3b-reasoning",
@@ -18250,9 +18250,9 @@
       "frontierphysics": null,
       "scicode": 26.0,
       "mmmu_pro": 40.0,
-      "speed_tps": 175,
-      "ttft_seconds": 0.98,
-      "ttfa_seconds": 0.98
+      "speed_tps": 181,
+      "ttft_seconds": 0.88,
+      "ttfa_seconds": 0.88
     },
     {
       "slug": "gpt-4o-2024-08-06",
@@ -18290,8 +18290,8 @@
       "scicode": 33.0,
       "mmmu_pro": 56.0,
       "speed_tps": 95,
-      "ttft_seconds": 2.12,
-      "ttfa_seconds": 2.12
+      "ttft_seconds": 2.05,
+      "ttfa_seconds": 2.05
     },
     {
       "slug": "qwen2-5-72b-instruct",
@@ -18329,8 +18329,8 @@
       "scicode": 27.0,
       "mmmu_pro": null,
       "speed_tps": 34,
-      "ttft_seconds": 1.64,
-      "ttfa_seconds": 1.64
+      "ttft_seconds": 1.48,
+      "ttfa_seconds": 1.48
     },
     {
       "slug": "sonar",
@@ -18484,9 +18484,9 @@
       "frontierphysics": null,
       "scicode": 28.0,
       "mmmu_pro": null,
-      "speed_tps": 136,
-      "ttft_seconds": 0.38,
-      "ttfa_seconds": 6.31
+      "speed_tps": 135,
+      "ttft_seconds": 0.42,
+      "ttfa_seconds": 6.37
     },
     {
       "slug": "sonar-pro",
@@ -18796,9 +18796,9 @@
       "frontierphysics": null,
       "scicode": 30.0,
       "mmmu_pro": null,
-      "speed_tps": 81,
-      "ttft_seconds": 2.27,
-      "ttfa_seconds": 2.27
+      "speed_tps": 92,
+      "ttft_seconds": 2.24,
+      "ttfa_seconds": 2.24
     },
     {
       "slug": "ernie-4-5-300b-a47b",
@@ -19382,7 +19382,7 @@
       "scicode": 28.0,
       "mmmu_pro": null,
       "speed_tps": 133,
-      "ttft_seconds": 0.82,
+      "ttft_seconds": 0.81,
       "ttfa_seconds": 0.9
     },
     {
@@ -19420,9 +19420,9 @@
       "frontierphysics": null,
       "scicode": 31.0,
       "mmmu_pro": null,
-      "speed_tps": 88,
-      "ttft_seconds": 1.95,
-      "ttfa_seconds": 1.95
+      "speed_tps": 86,
+      "ttft_seconds": 1.84,
+      "ttfa_seconds": 1.84
     },
     {
       "slug": "gemini-2-0-flash-lite-preview",
@@ -20239,9 +20239,9 @@
       "frontierphysics": null,
       "scicode": 32.0,
       "mmmu_pro": null,
-      "speed_tps": 102,
-      "ttft_seconds": 0.99,
-      "ttfa_seconds": 0.99
+      "speed_tps": 100,
+      "ttft_seconds": 0.97,
+      "ttfa_seconds": 0.97
     },
     {
       "slug": "solar-pro-2",
@@ -20318,8 +20318,8 @@
       "scicode": 28.0,
       "mmmu_pro": null,
       "speed_tps": 62,
-      "ttft_seconds": 4.96,
-      "ttfa_seconds": 4.96
+      "ttft_seconds": 5.02,
+      "ttfa_seconds": 5.02
     },
     {
       "slug": "nova-pro",
@@ -20356,9 +20356,9 @@
       "frontierphysics": null,
       "scicode": 21.0,
       "mmmu_pro": 44.0,
-      "speed_tps": 108,
-      "ttft_seconds": 2.64,
-      "ttfa_seconds": 2.64
+      "speed_tps": 115,
+      "ttft_seconds": 2.63,
+      "ttfa_seconds": 2.63
     },
     {
       "slug": "qwen3-5-2b",
@@ -20474,8 +20474,8 @@
       "scicode": 13.0,
       "mmmu_pro": null,
       "speed_tps": 116,
-      "ttft_seconds": 1.37,
-      "ttfa_seconds": 1.37
+      "ttft_seconds": 1.38,
+      "ttfa_seconds": 1.38
     },
     {
       "slug": "grok-beta",
@@ -20590,9 +20590,9 @@
       "frontierphysics": null,
       "scicode": 21.0,
       "mmmu_pro": 48.0,
-      "speed_tps": 42,
-      "ttft_seconds": 2.41,
-      "ttfa_seconds": 2.41
+      "speed_tps": 50,
+      "ttft_seconds": 2.64,
+      "ttfa_seconds": 2.64
     },
     {
       "slug": "nvidia-nemotron-3-nano-30b-a3b",
@@ -20824,9 +20824,9 @@
       "frontierphysics": null,
       "scicode": 27.0,
       "mmmu_pro": null,
-      "speed_tps": 38,
-      "ttft_seconds": 1.43,
-      "ttfa_seconds": 27.46
+      "speed_tps": 45,
+      "ttft_seconds": 1.54,
+      "ttfa_seconds": 16.03
     },
     {
       "slug": "gpt-4",
@@ -20941,9 +20941,9 @@
       "frontierphysics": null,
       "scicode": 24.0,
       "mmmu_pro": null,
-      "speed_tps": 61,
-      "ttft_seconds": 0.66,
-      "ttfa_seconds": 0.66
+      "speed_tps": 64,
+      "ttft_seconds": 0.67,
+      "ttfa_seconds": 0.67
     },
     {
       "slug": "gemini-2-5-flash-lite",
@@ -20980,9 +20980,9 @@
       "frontierphysics": null,
       "scicode": 18.0,
       "mmmu_pro": 54.0,
-      "speed_tps": 329,
-      "ttft_seconds": 0.34,
-      "ttfa_seconds": 0.34
+      "speed_tps": 355,
+      "ttft_seconds": 0.36,
+      "ttfa_seconds": 0.36
     },
     {
       "slug": "nova-lite",
@@ -21019,9 +21019,9 @@
       "frontierphysics": null,
       "scicode": 14.0,
       "mmmu_pro": 38.0,
-      "speed_tps": 140,
-      "ttft_seconds": 1.61,
-      "ttfa_seconds": 1.61
+      "speed_tps": 138,
+      "ttft_seconds": 1.6,
+      "ttfa_seconds": 1.6
     },
     {
       "slug": "gpt-4o-mini",
@@ -21058,9 +21058,9 @@
       "frontierphysics": null,
       "scicode": 23.0,
       "mmmu_pro": 42.0,
-      "speed_tps": 54,
-      "ttft_seconds": 2.22,
-      "ttfa_seconds": 2.22
+      "speed_tps": 49,
+      "ttft_seconds": 2.04,
+      "ttfa_seconds": 2.04
     },
     {
       "slug": "hermes-4-llama-3-1-70b",
@@ -21175,7 +21175,7 @@
       "frontierphysics": null,
       "scicode": 26.0,
       "mmmu_pro": null,
-      "speed_tps": 117,
+      "speed_tps": 125,
       "ttft_seconds": 0.33,
       "ttfa_seconds": 0.34
     },
@@ -22072,9 +22072,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": 74.3,
-      "speed_tps": 99,
-      "ttft_seconds": 1.51,
-      "ttfa_seconds": 23.58
+      "speed_tps": 113,
+      "ttft_seconds": 1.33,
+      "ttfa_seconds": 10.39
     },
     {
       "slug": "command-a-plus",
@@ -22228,9 +22228,9 @@
       "frontierphysics": null,
       "scicode": 17.0,
       "mmmu_pro": 38.0,
-      "speed_tps": 77,
-      "ttft_seconds": 1.89,
-      "ttfa_seconds": 1.89
+      "speed_tps": 75,
+      "ttft_seconds": 1.88,
+      "ttfa_seconds": 1.88
     },
     {
       "slug": "qwen3-5-0-8b",
@@ -24061,9 +24061,9 @@
       "frontierphysics": null,
       "scicode": 19.0,
       "mmmu_pro": null,
-      "speed_tps": 43,
-      "ttft_seconds": 0.61,
-      "ttfa_seconds": 0.61
+      "speed_tps": 42,
+      "ttft_seconds": 0.63,
+      "ttfa_seconds": 0.63
     },
     {
       "slug": "qwen-chat-72b",
@@ -25114,7 +25114,7 @@
       "frontierphysics": null,
       "scicode": 3.0,
       "mmmu_pro": null,
-      "speed_tps": 63,
+      "speed_tps": 58,
       "ttft_seconds": 0.78,
       "ttfa_seconds": 0.78
     },
@@ -25310,8 +25310,8 @@
       "scicode": 2.0,
       "mmmu_pro": null,
       "speed_tps": 101,
-      "ttft_seconds": 0.42,
-      "ttfa_seconds": 0.42
+      "ttft_seconds": 0.41,
+      "ttfa_seconds": 0.41
     },
     {
       "slug": "claude-instant",
@@ -25738,9 +25738,9 @@
       "frontierphysics": null,
       "scicode": 12.0,
       "mmmu_pro": null,
-      "speed_tps": 69,
-      "ttft_seconds": 0.64,
-      "ttfa_seconds": 0.64
+      "speed_tps": 70,
+      "ttft_seconds": 0.65,
+      "ttfa_seconds": 0.65
     },
     {
       "slug": "gemma-3n-e4b",
@@ -25855,9 +25855,9 @@
       "frontierphysics": null,
       "scicode": 7.0,
       "mmmu_pro": 30.0,
-      "speed_tps": 99,
-      "ttft_seconds": 1.36,
-      "ttfa_seconds": 1.36
+      "speed_tps": 125,
+      "ttft_seconds": 1.43,
+      "ttfa_seconds": 1.43
     },
     {
       "slug": "llama-3-2-instruct-1b",
@@ -29170,9 +29170,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 104,
-      "ttft_seconds": 1.75,
-      "ttfa_seconds": 1.75
+      "speed_tps": 94,
+      "ttft_seconds": 1.7,
+      "ttfa_seconds": 1.7
     },
     {
       "slug": "muse-spark-1-2",
@@ -29209,9 +29209,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 327,
-      "ttft_seconds": 4.18,
-      "ttfa_seconds": 4.18
+      "speed_tps": 328,
+      "ttft_seconds": 3.4,
+      "ttfa_seconds": 3.4
     },
     {
       "slug": "claude-fable-5-1-low",
@@ -29248,9 +29248,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 85,
-      "ttft_seconds": 5.96,
-      "ttfa_seconds": 5.96
+      "speed_tps": 82,
+      "ttft_seconds": 6.48,
+      "ttfa_seconds": 6.48
     },
     {
       "slug": "gpt-6-1-sol-xhigh",
@@ -29287,9 +29287,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 48,
-      "ttft_seconds": 90.57,
-      "ttfa_seconds": 90.57
+      "speed_tps": 47,
+      "ttft_seconds": 94.34,
+      "ttfa_seconds": 94.34
     },
     {
       "slug": "step-5-preview",
@@ -29326,9 +29326,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 177,
+      "speed_tps": 172,
       "ttft_seconds": 0.77,
-      "ttfa_seconds": 32.72
+      "ttfa_seconds": 33.3
     },
     {
       "slug": "claude-opus-5-xhigh",
@@ -29365,9 +29365,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 81,
-      "ttft_seconds": 19.54,
-      "ttfa_seconds": 19.54
+      "speed_tps": 78,
+      "ttft_seconds": 21.09,
+      "ttfa_seconds": 21.09
     },
     {
       "slug": "claude-sonnet-5-low",
@@ -29404,9 +29404,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 104,
-      "ttft_seconds": 2.62,
-      "ttfa_seconds": 2.62
+      "speed_tps": 102,
+      "ttft_seconds": 2.12,
+      "ttfa_seconds": 2.12
     },
     {
       "slug": "gpt-6-astra-xhigh",
@@ -29443,9 +29443,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 63,
-      "ttft_seconds": 73.16,
-      "ttfa_seconds": 73.16
+      "speed_tps": 58,
+      "ttft_seconds": 74.31,
+      "ttfa_seconds": 74.31
     },
     {
       "slug": "claude-opus-5-low",
@@ -29482,9 +29482,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 83,
-      "ttft_seconds": 2.21,
-      "ttfa_seconds": 2.21
+      "speed_tps": 82,
+      "ttft_seconds": 2.37,
+      "ttfa_seconds": 2.37
     },
     {
       "slug": "grok-4-6-medium",
@@ -29521,9 +29521,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 89,
-      "ttft_seconds": 13.72,
-      "ttfa_seconds": 13.72
+      "speed_tps": 85,
+      "ttft_seconds": 13.68,
+      "ttfa_seconds": 13.68
     },
     {
       "slug": "gpt-6-astra",
@@ -29560,9 +29560,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 60,
-      "ttft_seconds": 172.04,
-      "ttfa_seconds": 172.04
+      "speed_tps": 59,
+      "ttft_seconds": 172.45,
+      "ttfa_seconds": 172.45
     },
     {
       "slug": "mistral-large-4-preview",
@@ -29599,9 +29599,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 107,
-      "ttft_seconds": 2.24,
-      "ttfa_seconds": 44.23
+      "speed_tps": 106,
+      "ttft_seconds": 2.18,
+      "ttfa_seconds": 44.82
     },
     {
       "slug": "qwen3-8-27b-non-reasoning",
@@ -29638,9 +29638,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 61,
-      "ttft_seconds": 4.62,
-      "ttfa_seconds": 4.62
+      "speed_tps": 56,
+      "ttft_seconds": 4.72,
+      "ttfa_seconds": 4.72
     },
     {
       "slug": "claude-fable-5-1-medium",
@@ -29678,8 +29678,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 86,
-      "ttft_seconds": 7.82,
-      "ttfa_seconds": 7.82
+      "ttft_seconds": 8.59,
+      "ttfa_seconds": 8.59
     },
     {
       "slug": "gpt-6-1-sol-high",
@@ -29717,8 +29717,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 48,
-      "ttft_seconds": 46.24,
-      "ttfa_seconds": 46.24
+      "ttft_seconds": 47.32,
+      "ttfa_seconds": 47.32
     },
     {
       "slug": "claude-fable-5-1",
@@ -29755,9 +29755,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 88,
-      "ttft_seconds": 196.94,
-      "ttfa_seconds": 196.94
+      "speed_tps": 86,
+      "ttft_seconds": 201.16,
+      "ttfa_seconds": 201.16
     },
     {
       "slug": "gpt-4o-mini-realtime-dec-2024",
@@ -29872,9 +29872,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 48,
-      "ttft_seconds": 4.36,
-      "ttfa_seconds": 7.19
+      "speed_tps": 45,
+      "ttft_seconds": 4.3,
+      "ttfa_seconds": 7.32
     },
     {
       "slug": "gpt-6-sol-high",
@@ -29911,9 +29911,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 120,
-      "ttft_seconds": 8.32,
-      "ttfa_seconds": 8.32
+      "speed_tps": 118,
+      "ttft_seconds": 8.47,
+      "ttfa_seconds": 8.47
     },
     {
       "slug": "ling-3-1-flash",
@@ -29989,9 +29989,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 195,
-      "ttft_seconds": 0.95,
-      "ttfa_seconds": 0.95
+      "speed_tps": 194,
+      "ttft_seconds": 0.93,
+      "ttfa_seconds": 0.93
     },
     {
       "slug": "gpt-6-2-astra-xhigh",
@@ -30028,9 +30028,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 54,
-      "ttft_seconds": 37.06,
-      "ttfa_seconds": 37.06
+      "speed_tps": 53,
+      "ttft_seconds": 38.67,
+      "ttfa_seconds": 38.67
     },
     {
       "slug": "gpt-5-4-pro",
@@ -30106,9 +30106,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 67,
-      "ttft_seconds": 3.16,
-      "ttfa_seconds": 112.2
+      "speed_tps": 62,
+      "ttft_seconds": 3.15,
+      "ttfa_seconds": 99.4
     },
     {
       "slug": "solar-mini4",
@@ -30145,9 +30145,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 279,
-      "ttft_seconds": 1.77,
-      "ttfa_seconds": 18.18
+      "speed_tps": 294,
+      "ttft_seconds": 1.82,
+      "ttfa_seconds": 17.82
     },
     {
       "slug": "qwen3-8-27b-medium",
@@ -30184,9 +30184,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 58,
-      "ttft_seconds": 4.97,
-      "ttfa_seconds": 21.67
+      "speed_tps": 55,
+      "ttft_seconds": 5.07,
+      "ttfa_seconds": 21.49
     },
     {
       "slug": "claude-opus-5-high",
@@ -30223,9 +30223,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 82,
-      "ttft_seconds": 9.89,
-      "ttfa_seconds": 9.89
+      "speed_tps": 80,
+      "ttft_seconds": 9.99,
+      "ttfa_seconds": 9.99
     },
     {
       "slug": "inkling-small",
@@ -30262,9 +30262,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 158,
-      "ttft_seconds": 1.27,
-      "ttfa_seconds": 14.57
+      "speed_tps": 150,
+      "ttft_seconds": 1.29,
+      "ttfa_seconds": 14.46
     },
     {
       "slug": "deepseek-v4-1-flash-non-reasoning",
@@ -30301,9 +30301,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 312,
-      "ttft_seconds": 0.68,
-      "ttfa_seconds": 0.68
+      "speed_tps": 303,
+      "ttft_seconds": 0.71,
+      "ttfa_seconds": 0.71
     },
     {
       "slug": "gemini-3-8-flash-medium",
@@ -30340,9 +30340,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 106,
-      "ttft_seconds": 8.94,
-      "ttfa_seconds": 8.94
+      "speed_tps": 111,
+      "ttft_seconds": 9.25,
+      "ttfa_seconds": 9.25
     },
     {
       "slug": "gpt-6-2-astra",
@@ -30379,9 +30379,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 58,
-      "ttft_seconds": 136.12,
-      "ttfa_seconds": 136.12
+      "speed_tps": 56,
+      "ttft_seconds": 141.45,
+      "ttfa_seconds": 141.45
     },
     {
       "slug": "gpt-6-sol-medium",
@@ -30457,9 +30457,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 460,
-      "ttft_seconds": 3.64,
-      "ttfa_seconds": 3.64
+      "speed_tps": 455,
+      "ttft_seconds": 3.57,
+      "ttfa_seconds": 3.57
     },
     {
       "slug": "qwen3-8-27b-low",
@@ -30496,9 +30496,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 57,
-      "ttft_seconds": 4.83,
-      "ttfa_seconds": 21.32
+      "speed_tps": 51,
+      "ttft_seconds": 4.91,
+      "ttfa_seconds": 21.04
     },
     {
       "slug": "gemini-3-8-flash",
@@ -30535,9 +30535,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 106,
-      "ttft_seconds": 13.31,
-      "ttfa_seconds": 13.31
+      "speed_tps": 114,
+      "ttft_seconds": 13.8,
+      "ttfa_seconds": 13.8
     },
     {
       "slug": "gpt-3-5-turbo-0613",
@@ -30613,9 +30613,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 54,
-      "ttft_seconds": 2.77,
-      "ttfa_seconds": 2.77
+      "speed_tps": 52,
+      "ttft_seconds": 2.66,
+      "ttfa_seconds": 2.66
     },
     {
       "slug": "muse-spark-1-3",
@@ -30652,9 +30652,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 122,
-      "ttft_seconds": 22.83,
-      "ttfa_seconds": 22.83
+      "speed_tps": 125,
+      "ttft_seconds": 21.84,
+      "ttfa_seconds": 21.84
     },
     {
       "slug": "claude-sonnet-5-xhigh",
@@ -30691,9 +30691,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 103,
-      "ttft_seconds": 27.2,
-      "ttfa_seconds": 27.2
+      "speed_tps": 101,
+      "ttft_seconds": 27.99,
+      "ttfa_seconds": 27.99
     },
     {
       "slug": "claude-fable-5-1-xhigh",
@@ -30730,9 +30730,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 85,
-      "ttft_seconds": 59.58,
-      "ttfa_seconds": 59.58
+      "speed_tps": 82,
+      "ttft_seconds": 65.35,
+      "ttfa_seconds": 65.35
     },
     {
       "slug": "claude-fable-5-1-high",
@@ -30770,8 +30770,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 87,
-      "ttft_seconds": 10.38,
-      "ttfa_seconds": 10.38
+      "ttft_seconds": 10.96,
+      "ttfa_seconds": 10.96
     },
     {
       "slug": "gpt-6-1-sol-medium",
@@ -30809,8 +30809,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 49,
-      "ttft_seconds": 6.25,
-      "ttfa_seconds": 6.25
+      "ttft_seconds": 5.82,
+      "ttfa_seconds": 5.82
     },
     {
       "slug": "motif-0714",
@@ -30886,9 +30886,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 60,
-      "ttft_seconds": 2.36,
-      "ttfa_seconds": 2.36
+      "speed_tps": 59,
+      "ttft_seconds": 2.33,
+      "ttfa_seconds": 2.33
     },
     {
       "slug": "ling-3-1-flash-1001",
@@ -30925,9 +30925,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 71,
-      "ttft_seconds": 4.34,
-      "ttfa_seconds": 78.59
+      "speed_tps": 66,
+      "ttft_seconds": 4.3,
+      "ttfa_seconds": 80.62
     },
     {
       "slug": "qwen3-8-27b",
@@ -30964,9 +30964,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 60,
-      "ttft_seconds": 5.33,
-      "ttfa_seconds": 114.41
+      "speed_tps": 57,
+      "ttft_seconds": 5.42,
+      "ttfa_seconds": 115.57
     },
     {
       "slug": "qwen3-8-max",
@@ -31003,9 +31003,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": 82.3,
-      "speed_tps": 68,
-      "ttft_seconds": 3.75,
-      "ttfa_seconds": 94.56
+      "speed_tps": 64,
+      "ttft_seconds": 3.56,
+      "ttfa_seconds": 91.5
     },
     {
       "slug": "gemini-3-7-flash",
@@ -31081,9 +31081,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 70,
-      "ttft_seconds": 4.18,
-      "ttfa_seconds": 33.71
+      "speed_tps": 64,
+      "ttft_seconds": 4.14,
+      "ttfa_seconds": 34.66
     },
     {
       "slug": "gpt-6-1-sol",
@@ -31120,9 +31120,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 48,
-      "ttft_seconds": 181.52,
-      "ttfa_seconds": 181.52
+      "speed_tps": 47,
+      "ttft_seconds": 181.55,
+      "ttfa_seconds": 181.55
     },
     {
       "slug": "claude-opus-5",
@@ -31159,9 +31159,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": 84.7,
-      "speed_tps": 82,
-      "ttft_seconds": 33.93,
-      "ttfa_seconds": 33.93
+      "speed_tps": 79,
+      "ttft_seconds": 36.78,
+      "ttfa_seconds": 36.78
     },
     {
       "slug": "claude-sonnet-5-high",
@@ -31198,9 +31198,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 105,
-      "ttft_seconds": 15.55,
-      "ttfa_seconds": 15.55
+      "speed_tps": 102,
+      "ttft_seconds": 14.83,
+      "ttfa_seconds": 14.83
     },
     {
       "slug": "grok-4-6-low",
@@ -31237,9 +31237,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 94,
-      "ttft_seconds": 8.47,
-      "ttfa_seconds": 8.47
+      "speed_tps": 91,
+      "ttft_seconds": 8.9,
+      "ttfa_seconds": 8.9
     },
     {
       "slug": "deepseek-v4-1-flash-1017-high",
@@ -31315,9 +31315,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 134,
-      "ttft_seconds": 42.67,
-      "ttfa_seconds": 42.67
+      "speed_tps": 133,
+      "ttft_seconds": 43.45,
+      "ttfa_seconds": 43.45
     },
     {
       "slug": "grok-4-6",
@@ -31354,9 +31354,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 93,
-      "ttft_seconds": 19.39,
-      "ttfa_seconds": 19.39
+      "speed_tps": 95,
+      "ttft_seconds": 16.98,
+      "ttfa_seconds": 16.98
     },
     {
       "slug": "glm-5-3-low",
@@ -31393,9 +31393,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 80,
-      "ttft_seconds": 1.89,
-      "ttfa_seconds": 3.85
+      "speed_tps": 76,
+      "ttft_seconds": 1.88,
+      "ttfa_seconds": 3.68
     },
     {
       "slug": "gpt-6-2-astra-low",
@@ -31432,9 +31432,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 51,
-      "ttft_seconds": 2.18,
-      "ttfa_seconds": 2.18
+      "speed_tps": 50,
+      "ttft_seconds": 1.94,
+      "ttfa_seconds": 1.94
     },
     {
       "slug": "glm-5-3",
@@ -31471,9 +31471,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 88,
-      "ttft_seconds": 1.65,
-      "ttfa_seconds": 46.48
+      "speed_tps": 82,
+      "ttft_seconds": 1.64,
+      "ttfa_seconds": 44.26
     },
     {
       "slug": "gpt-6-sol-non-reasoning",
@@ -31510,9 +31510,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 113,
-      "ttft_seconds": 1.39,
-      "ttfa_seconds": 1.39
+      "speed_tps": 115,
+      "ttft_seconds": 1.34,
+      "ttfa_seconds": 1.34
     },
     {
       "slug": "muse-spark-1-3-xhigh",
@@ -31549,9 +31549,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 269,
-      "ttft_seconds": 7.59,
-      "ttfa_seconds": 7.59
+      "speed_tps": 273,
+      "ttft_seconds": 7.67,
+      "ttfa_seconds": 7.67
     },
     {
       "slug": "grok-4-6-xhigh",
@@ -31588,9 +31588,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 92,
-      "ttft_seconds": 20.56,
-      "ttfa_seconds": 20.56
+      "speed_tps": 93,
+      "ttft_seconds": 20.02,
+      "ttfa_seconds": 20.02
     },
     {
       "slug": "gpt-6-sol-xhigh",
@@ -31627,9 +31627,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 125,
-      "ttft_seconds": 17.03,
-      "ttfa_seconds": 17.03
+      "speed_tps": 124,
+      "ttft_seconds": 18.01,
+      "ttfa_seconds": 18.01
     },
     {
       "slug": "deepseek-v4-1-flash-0910",
@@ -31666,9 +31666,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 264,
-      "ttft_seconds": 0.73,
-      "ttfa_seconds": 30.27
+      "speed_tps": 270,
+      "ttft_seconds": 0.72,
+      "ttfa_seconds": 30.35
     },
     {
       "slug": "muse-ember",
@@ -31705,9 +31705,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 491,
-      "ttft_seconds": 5.13,
-      "ttfa_seconds": 5.13
+      "speed_tps": 477,
+      "ttft_seconds": 5.29,
+      "ttfa_seconds": 5.29
     },
     {
       "slug": "gemini-3-7-flash-low",
@@ -31822,9 +31822,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 62,
-      "ttft_seconds": 46.99,
-      "ttfa_seconds": 46.99
+      "speed_tps": 56,
+      "ttft_seconds": 49.28,
+      "ttfa_seconds": 49.28
     },
     {
       "slug": "gpt-4o-realtime-dec-2024",
@@ -31900,9 +31900,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 280,
-      "ttft_seconds": 2,
-      "ttfa_seconds": 4.97
+      "speed_tps": 269,
+      "ttft_seconds": 2.05,
+      "ttfa_seconds": 5.18
     },
     {
       "slug": "gpt-6-1-sol-low",
@@ -31939,9 +31939,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 46,
-      "ttft_seconds": 2.81,
-      "ttfa_seconds": 2.81
+      "speed_tps": 45,
+      "ttft_seconds": 2.69,
+      "ttfa_seconds": 2.69
     },
     {
       "slug": "glm-5-2-non-reasoning",
@@ -31978,9 +31978,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 177,
-      "ttft_seconds": 1.42,
-      "ttfa_seconds": 1.69
+      "speed_tps": 172,
+      "ttft_seconds": 1.52,
+      "ttfa_seconds": 1.84
     },
     {
       "slug": "gpt-6-astra-medium",
@@ -32017,9 +32017,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 68,
-      "ttft_seconds": 5.85,
-      "ttfa_seconds": 5.85
+      "speed_tps": 64,
+      "ttft_seconds": 6.01,
+      "ttfa_seconds": 6.01
     },
     {
       "slug": "gemini-3-7-flash-medium",
@@ -32095,9 +32095,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 103,
-      "ttft_seconds": 4.82,
-      "ttfa_seconds": 4.82
+      "speed_tps": 100,
+      "ttft_seconds": 5.09,
+      "ttfa_seconds": 5.09
     },
     {
       "slug": "agnes-2-5-pro-beta",
@@ -32173,9 +32173,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 161,
-      "ttft_seconds": 1.34,
-      "ttfa_seconds": 10.44
+      "speed_tps": 159,
+      "ttft_seconds": 1.27,
+      "ttfa_seconds": 10.01
     },
     {
       "slug": "gemini-3-8-flash-low",
@@ -32212,9 +32212,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 117,
-      "ttft_seconds": 4.16,
-      "ttfa_seconds": 4.16
+      "speed_tps": 115,
+      "ttft_seconds": 4.14,
+      "ttfa_seconds": 4.14
     },
     {
       "slug": "gpt-6-2-astra-high",
@@ -32251,9 +32251,9 @@
       "frontierphysics": null,
       "scicode": null,
       "mmmu_pro": null,
-      "speed_tps": 54,
-      "ttft_seconds": 18.71,
-      "ttfa_seconds": 18.71
+      "speed_tps": 53,
+      "ttft_seconds": 19.57,
+      "ttfa_seconds": 19.57
     },
     {
       "slug": "claude-opus-5-medium",
@@ -32291,8 +32291,8 @@
       "scicode": null,
       "mmmu_pro": null,
       "speed_tps": 84,
-      "ttft_seconds": 4.42,
-      "ttfa_seconds": 4.42
+      "ttft_seconds": 4.48,
+      "ttfa_seconds": 4.48
     }
   ]
 }

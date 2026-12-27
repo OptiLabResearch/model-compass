@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T22:39:30Z",
+  "generated_at": "2026-12-27T03:42:33Z",
   "intelligence_index_version": "5.1",
   "total_catalog_models": 828,
   "count": 120,
@@ -155,7 +155,7 @@
       "creator": "Anthropic",
       "released": "2026-06-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -172,8 +172,8 @@
       "blended": 20.0,
       "cache_hit": 1,
       "cost_per_task": null,
-      "speed_tps": 86,
-      "ttft_s": 61.04,
+      "speed_tps": 79,
+      "ttft_s": 62.94,
       "aa_url": "https://artificialanalysis.ai/models/claude-fable-5"
     },
     {
@@ -302,7 +302,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -319,8 +319,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 120,
-      "ttft_s": 48.78,
+      "speed_tps": 128,
+      "ttft_s": 49.39,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol"
     },
     {
@@ -377,7 +377,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -394,8 +394,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 129,
-      "ttft_s": 19.09,
+      "speed_tps": 134,
+      "ttft_s": 20.04,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-xhigh"
     },
     {
@@ -476,7 +476,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -493,8 +493,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 125,
-      "ttft_s": 9.11,
+      "speed_tps": 126,
+      "ttft_s": 8.57,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-high"
     },
     {
@@ -503,7 +503,7 @@
       "creator": "Anthropic",
       "released": "2026-05-28",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -520,8 +520,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 83,
-      "ttft_s": 31.81,
+      "speed_tps": 80,
+      "ttft_s": 30.89,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-8"
     },
     {
@@ -577,8 +577,8 @@
       "name": "Claude Opus 5.5 (Max, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-22",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 55,
@@ -592,8 +592,8 @@
       "blended": 8.0,
       "cache_hit": 0.2,
       "cost_per_task": 12.22,
-      "speed_tps": 118,
-      "ttft_s": 367.11,
+      "speed_tps": 114,
+      "ttft_s": 363.82,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5"
     },
     {
@@ -602,7 +602,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -620,7 +620,7 @@
       "cache_hit": 0.2,
       "cost_per_task": null,
       "speed_tps": 71,
-      "ttft_s": 102.9,
+      "ttft_s": 104.4,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra"
     },
     {
@@ -629,7 +629,7 @@
       "creator": "OpenAI",
       "released": "2026-04-23",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 922000,
       "modalities": [
         "text",
@@ -646,8 +646,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 77,
-      "ttft_s": 38.44,
+      "speed_tps": 72,
+      "ttft_s": 38.87,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5"
     },
     {
@@ -679,8 +679,8 @@
       "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-22",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 54,
@@ -694,8 +694,8 @@
       "blended": 8.0,
       "cache_hit": 0.2,
       "cost_per_task": 7.4,
-      "speed_tps": 114,
-      "ttft_s": 86.09,
+      "speed_tps": 109,
+      "ttft_s": 90.15,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh"
     },
     {
@@ -704,7 +704,7 @@
       "creator": "SpaceXAI",
       "released": "2026-07-08",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 500000,
       "modalities": [
         "text",
@@ -721,8 +721,8 @@
       "blended": 3.0,
       "cache_hit": 0.3,
       "cost_per_task": null,
-      "speed_tps": 97,
-      "ttft_s": 7.32,
+      "speed_tps": 92,
+      "ttft_s": 7.17,
       "aa_url": "https://artificialanalysis.ai/models/grok-4-5"
     },
     {
@@ -803,7 +803,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -820,8 +820,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 119,
-      "ttft_s": 5.06,
+      "speed_tps": 122,
+      "ttft_s": 4.84,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-medium"
     },
     {
@@ -830,7 +830,7 @@
       "creator": "Anthropic",
       "released": "2026-04-16",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -847,8 +847,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 84,
-      "ttft_s": 19.28,
+      "speed_tps": 82,
+      "ttft_s": 19.27,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-7"
     },
     {
@@ -881,7 +881,7 @@
       "creator": "Anthropic",
       "released": "2026-06-30",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -898,8 +898,8 @@
       "blended": 4.0,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 105,
-      "ttft_s": 125.36,
+      "speed_tps": 104,
+      "ttft_s": 133.77,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5"
     },
     {
@@ -908,7 +908,7 @@
       "creator": "OpenAI",
       "released": "2026-04-23",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 922000,
       "modalities": [
         "text",
@@ -925,8 +925,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 78,
-      "ttft_s": 16.5,
+      "speed_tps": 76,
+      "ttft_s": 17.22,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-high"
     },
     {
@@ -934,8 +934,8 @@
       "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-28",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 52,
@@ -949,8 +949,8 @@
       "blended": 4.0,
       "cache_hit": 0.1,
       "cost_per_task": 12.24,
-      "speed_tps": 151,
-      "ttft_s": 303.33,
+      "speed_tps": 147,
+      "ttft_s": 306.98,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
@@ -983,7 +983,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1000,8 +1000,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 77,
-      "ttft_s": 32.86,
+      "speed_tps": 78,
+      "ttft_s": 34.29,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-xhigh"
     },
     {
@@ -1010,7 +1010,7 @@
       "creator": "OpenAI",
       "released": "2026-03-05",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1050000,
       "modalities": [
         "text",
@@ -1027,8 +1027,8 @@
       "blended": 5.62,
       "cache_hit": 0.25,
       "cost_per_task": null,
-      "speed_tps": 78,
-      "ttft_s": 92.23,
+      "speed_tps": 79,
+      "ttft_s": 92.61,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4"
     },
     {
@@ -1037,7 +1037,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1054,8 +1054,8 @@
       "blended": 0.45,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 112,
-      "ttft_s": 67.43,
+      "speed_tps": 117,
+      "ttft_s": 67.81,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna"
     },
     {
@@ -1064,7 +1064,7 @@
       "creator": "Z.ai",
       "released": "2026-06-16",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -1080,8 +1080,8 @@
       "blended": 2.15,
       "cache_hit": 0.26,
       "cost_per_task": null,
-      "speed_tps": 97,
-      "ttft_s": 1.67,
+      "speed_tps": 91,
+      "ttft_s": 1.87,
       "aa_url": "https://artificialanalysis.ai/models/glm-5-2"
     },
     {
@@ -1186,7 +1186,7 @@
       "creator": "OpenAI",
       "released": "2026-04-23",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 922000,
       "modalities": [
         "text",
@@ -1203,8 +1203,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 76,
-      "ttft_s": 5.41,
+      "speed_tps": 74,
+      "ttft_s": 5.49,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-medium"
     },
     {
@@ -1237,7 +1237,7 @@
       "creator": "Google",
       "released": "2026-05-19",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1256,8 +1256,8 @@
       "blended": 3.38,
       "cache_hit": 0.15,
       "cost_per_task": null,
-      "speed_tps": 140,
-      "ttft_s": 12.8,
+      "speed_tps": 139,
+      "ttft_s": 13.26,
       "aa_url": "https://artificialanalysis.ai/models/gemini-3-5-flash"
     },
     {
@@ -1290,7 +1290,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1307,8 +1307,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 122,
-      "ttft_s": 2.38,
+      "speed_tps": 123,
+      "ttft_s": 2.28,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-low"
     },
     {
@@ -1341,7 +1341,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1359,7 +1359,7 @@
       "cache_hit": 0.02,
       "cost_per_task": null,
       "speed_tps": 105,
-      "ttft_s": 31.47,
+      "ttft_s": 29.63,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-xhigh"
     },
     {
@@ -1368,7 +1368,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1385,8 +1385,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 72,
-      "ttft_s": 7.75,
+      "speed_tps": 73,
+      "ttft_s": 7.87,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-high"
     },
     {
@@ -1394,8 +1394,8 @@
       "name": "Claude Opus 5.5 (High, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-22",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 48,
@@ -1409,8 +1409,8 @@
       "blended": 8.0,
       "cache_hit": 0.2,
       "cost_per_task": 4.17,
-      "speed_tps": 118,
-      "ttft_s": 27.64,
+      "speed_tps": 119,
+      "ttft_s": 29.55,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-high"
     },
     {
@@ -1467,7 +1467,7 @@
       "creator": "Anthropic",
       "released": "2026-02-17",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1484,8 +1484,8 @@
       "blended": 6.0,
       "cache_hit": 0.3,
       "cost_per_task": null,
-      "speed_tps": 62,
-      "ttft_s": 109.53,
+      "speed_tps": 59,
+      "ttft_s": 123.24,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-4-6-adaptive"
     },
     {
@@ -1571,7 +1571,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1589,7 +1589,7 @@
       "cache_hit": 0.02,
       "cost_per_task": null,
       "speed_tps": 101,
-      "ttft_s": 10.3,
+      "ttft_s": 10,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-high"
     },
     {
@@ -1597,8 +1597,8 @@
       "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-28",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 46,
@@ -1613,7 +1613,7 @@
       "cache_hit": 0.1,
       "cost_per_task": 4.94,
       "speed_tps": 149,
-      "ttft_s": 26.09,
+      "ttft_s": 27.72,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh"
     },
     {
@@ -1622,7 +1622,7 @@
       "creator": "Alibaba",
       "released": "2026-05-19",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -1638,8 +1638,8 @@
       "blended": 3.75,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 156,
-      "ttft_s": 2.67,
+      "speed_tps": 153,
+      "ttft_s": 2.66,
       "aa_url": "https://artificialanalysis.ai/models/qwen3-7-max"
     },
     {
@@ -1672,7 +1672,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1689,8 +1689,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 68,
-      "ttft_s": 4.29,
+      "speed_tps": 72,
+      "ttft_s": 3.35,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-medium"
     },
     {
@@ -1699,7 +1699,7 @@
       "creator": "Google",
       "released": "2026-05-19",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1718,8 +1718,8 @@
       "blended": 3.38,
       "cache_hit": 0.15,
       "cost_per_task": null,
-      "speed_tps": 165,
-      "ttft_s": 8.57,
+      "speed_tps": 182,
+      "ttft_s": 8.55,
       "aa_url": "https://artificialanalysis.ai/models/gemini-3-5-flash-medium"
     },
     {
@@ -1727,8 +1727,8 @@
       "name": "Claude Opus 5.5 (Medium, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-22",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 45,
@@ -1742,8 +1742,8 @@
       "blended": 8.0,
       "cache_hit": 0.2,
       "cost_per_task": 2.91,
-      "speed_tps": 113,
-      "ttft_s": 11.72,
+      "speed_tps": 109,
+      "ttft_s": 12.81,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
     },
     {
@@ -1752,7 +1752,7 @@
       "creator": "MiniMax",
       "released": "2026-06-01",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1770,8 +1770,8 @@
       "blended": 0.52,
       "cache_hit": 0.06,
       "cost_per_task": null,
-      "speed_tps": 109,
-      "ttft_s": 1.89,
+      "speed_tps": 108,
+      "ttft_s": 1.95,
       "aa_url": "https://artificialanalysis.ai/models/minimax-m3"
     },
     {
@@ -1807,7 +1807,7 @@
       "creator": "DeepSeek",
       "released": "2026-04-24",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -1824,7 +1824,7 @@
       "cache_hit": 0.14,
       "cost_per_task": null,
       "speed_tps": 101,
-      "ttft_s": 1.99,
+      "ttft_s": 1.97,
       "aa_url": "https://artificialanalysis.ai/models/deepseek-v4-pro-0424"
     },
     {
@@ -1833,7 +1833,7 @@
       "creator": "Kimi",
       "released": "2026-04-20",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 256000,
       "modalities": [
         "text",
@@ -1851,8 +1851,8 @@
       "blended": 1.71,
       "cache_hit": 0.16,
       "cost_per_task": null,
-      "speed_tps": 72,
-      "ttft_s": 6.07,
+      "speed_tps": 70,
+      "ttft_s": 6.08,
       "aa_url": "https://artificialanalysis.ai/models/kimi-k2-6"
     },
     {
@@ -1861,7 +1861,7 @@
       "creator": "Anthropic",
       "released": "2026-02-05",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -1878,8 +1878,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 55,
-      "ttft_s": 33.6,
+      "speed_tps": 54,
+      "ttft_s": 43.56,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-6-adaptive"
     },
     {
@@ -1912,7 +1912,7 @@
       "creator": "OpenAI",
       "released": "2026-04-23",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 922000,
       "modalities": [
         "text",
@@ -1929,8 +1929,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 74,
-      "ttft_s": 2.41,
+      "speed_tps": 70,
+      "ttft_s": 2.32,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-low"
     },
     {
@@ -1987,7 +1987,7 @@
       "creator": "Meta",
       "released": "2026-04-08",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 262144,
       "modalities": [
         "text",
@@ -2015,7 +2015,7 @@
       "creator": "Anthropic",
       "released": "2026-04-16",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2032,7 +2032,7 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 78,
+      "speed_tps": 76,
       "ttft_s": 1.3,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-7-non-reasoning"
     },
@@ -2042,7 +2042,7 @@
       "creator": "Xiaomi",
       "released": "2026-04-22",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -2068,7 +2068,7 @@
       "creator": "OpenAI",
       "released": "2025-12-11",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 400000,
       "modalities": [
         "text",
@@ -2085,8 +2085,8 @@
       "blended": 4.81,
       "cache_hit": 0.17,
       "cost_per_task": null,
-      "speed_tps": 68,
-      "ttft_s": 65.39,
+      "speed_tps": 71,
+      "ttft_s": 69.47,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2"
     },
     {
@@ -2123,7 +2123,7 @@
       "creator": "Anthropic",
       "released": "2026-06-30",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2140,8 +2140,8 @@
       "blended": 4.0,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 105,
-      "ttft_s": 0.87,
+      "speed_tps": 101,
+      "ttft_s": 0.88,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-non-reasoning"
     },
     {
@@ -2150,7 +2150,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2167,8 +2167,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 122,
-      "ttft_s": 1.61,
+      "speed_tps": 124,
+      "ttft_s": 1.36,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-non-reasoning"
     },
     {
@@ -2252,7 +2252,7 @@
       "creator": "DeepSeek",
       "released": "2026-04-24",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -2278,7 +2278,7 @@
       "creator": "Anthropic",
       "released": "2025-11-24",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 200000,
       "modalities": [
         "text",
@@ -2295,8 +2295,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 65,
-      "ttft_s": 27.79,
+      "speed_tps": 64,
+      "ttft_s": 25.42,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-5-thinking"
     },
     {
@@ -2305,7 +2305,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2322,8 +2322,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 75,
-      "ttft_s": 2.94,
+      "speed_tps": 72,
+      "ttft_s": 2.98,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-low"
     },
     {
@@ -2356,7 +2356,7 @@
       "creator": "Xiaomi",
       "released": "2026-03-18",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -2382,7 +2382,7 @@
       "creator": "DeepSeek",
       "released": "2026-04-24",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text"
@@ -2399,7 +2399,7 @@
       "cache_hit": 0.0235,
       "cost_per_task": null,
       "speed_tps": 147,
-      "ttft_s": 1.56,
+      "ttft_s": 1.65,
       "aa_url": "https://artificialanalysis.ai/models/deepseek-v4-flash-0420"
     },
     {
@@ -2408,7 +2408,7 @@
       "creator": "Z.ai",
       "released": "2026-04-07",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 200000,
       "modalities": [
         "text"
@@ -2424,8 +2424,8 @@
       "blended": 1.83,
       "cache_hit": 0.26,
       "cost_per_task": null,
-      "speed_tps": 94,
-      "ttft_s": 1.81,
+      "speed_tps": 88,
+      "ttft_s": 1.75,
       "aa_url": "https://artificialanalysis.ai/models/glm-5-1"
     },
     {
@@ -2434,7 +2434,7 @@
       "creator": "Xiaomi",
       "released": "2026-04-22",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2461,7 +2461,7 @@
       "creator": "OpenAI",
       "released": "2025-12-11",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 400000,
       "modalities": [
         "text",
@@ -2478,8 +2478,8 @@
       "blended": 4.81,
       "cache_hit": 0.17,
       "cost_per_task": null,
-      "speed_tps": 100,
-      "ttft_s": 45.44,
+      "speed_tps": 96,
+      "ttft_s": 49.01,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2-codex"
     },
     {
@@ -2488,7 +2488,7 @@
       "creator": "Alibaba",
       "released": "2026-04-20",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 256000,
       "modalities": [
         "text"
@@ -2514,7 +2514,7 @@
       "creator": "OpenAI",
       "released": "2026-03-17",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 400000,
       "modalities": [
         "text",
@@ -2531,8 +2531,8 @@
       "blended": 1.69,
       "cache_hit": 0.075,
       "cost_per_task": null,
-      "speed_tps": 177,
-      "ttft_s": 113.63,
+      "speed_tps": 175,
+      "ttft_s": 98.6,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-mini"
     },
     {
@@ -2565,7 +2565,7 @@
       "creator": "SpaceXAI",
       "released": "2026-06-16",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 256000,
       "modalities": [
         "text",
@@ -2616,7 +2616,7 @@
       "creator": "Alibaba",
       "released": "2026-04-02",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2634,8 +2634,8 @@
       "blended": 1.12,
       "cache_hit": 0.05,
       "cost_per_task": null,
-      "speed_tps": 51,
-      "ttft_s": 2.37,
+      "speed_tps": 49,
+      "ttft_s": 2.28,
       "aa_url": "https://artificialanalysis.ai/models/qwen3-6-plus"
     },
     {
@@ -2644,7 +2644,7 @@
       "creator": "Google",
       "released": "2025-11-18",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2673,7 +2673,7 @@
       "creator": "Z.ai",
       "released": "2026-02-11",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 200000,
       "modalities": [
         "text"
@@ -2689,8 +2689,8 @@
       "blended": 1.55,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 96,
-      "ttft_s": 1.61,
+      "speed_tps": 89,
+      "ttft_s": 1.67,
       "aa_url": "https://artificialanalysis.ai/models/glm-5"
     },
     {
@@ -2723,7 +2723,7 @@
       "creator": "OpenAI",
       "released": "2026-03-05",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1050000,
       "modalities": [
         "text",
@@ -2740,8 +2740,8 @@
       "blended": 5.62,
       "cache_hit": 0.25,
       "cost_per_task": null,
-      "speed_tps": 68,
-      "ttft_s": 3.25,
+      "speed_tps": 69,
+      "ttft_s": 2.87,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-low"
     },
     {
@@ -2778,7 +2778,7 @@
       "creator": "China Mobile",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 256000,
       "modalities": [
         "text"
@@ -2852,7 +2852,7 @@
       "creator": "OpenAI",
       "released": "2026-03-17",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 400000,
       "modalities": [
         "text",
@@ -2869,8 +2869,8 @@
       "blended": 0.46,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 168,
-      "ttft_s": 76.45,
+      "speed_tps": 165,
+      "ttft_s": 74.66,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-nano"
     },
     {
@@ -2879,7 +2879,7 @@
       "creator": "MiniMax",
       "released": "2026-03-18",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 204800,
       "modalities": [
         "text"
@@ -2905,7 +2905,7 @@
       "creator": "Kimi",
       "released": "2026-01-27",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 256000,
       "modalities": [
         "text",
@@ -2923,8 +2923,8 @@
       "blended": 1.1,
       "cache_hit": 0.33,
       "cost_per_task": null,
-      "speed_tps": 60,
-      "ttft_s": 2.35,
+      "speed_tps": 65,
+      "ttft_s": 2.48,
       "aa_url": "https://artificialanalysis.ai/models/kimi-k2-5"
     },
     {
@@ -2933,7 +2933,7 @@
       "creator": "Z.ai",
       "released": "2026-03-15",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 200000,
       "modalities": [
         "text"
@@ -2959,7 +2959,7 @@
       "creator": "OpenAI",
       "released": "2026-07-09",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 1000000,
       "modalities": [
         "text",
@@ -2976,8 +2976,8 @@
       "blended": 0.45,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 112,
-      "ttft_s": 2.97,
+      "speed_tps": 115,
+      "ttft_s": 2.89,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-medium"
     },
     {
@@ -2985,8 +2985,8 @@
       "name": "Claude Sonnet 5.5 (High, Default Fallback)",
       "creator": "Anthropic",
       "released": "2026-09-28",
-      "open_weights": false,
-      "reasoning": false,
+      "open_weights": null,
+      "reasoning": null,
       "context_tokens": null,
       "modalities": [],
       "intel": 38,
@@ -3000,8 +3000,8 @@
       "blended": 4.0,
       "cache_hit": 0.1,
       "cost_per_task": 1.98,
-      "speed_tps": 145,
-      "ttft_s": 12.7,
+      "speed_tps": 138,
+      "ttft_s": 13.27,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-high"
     },
     {
@@ -3010,7 +3010,7 @@
       "creator": "OpenAI",
       "released": "2025-12-11",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": null,
       "context_tokens": 400000,
       "modalities": [
         "text",
@@ -3028,7 +3028,7 @@
       "cache_hit": 0.17,
       "cost_per_task": null,
       "speed_tps": 65,
-      "ttft_s": 6.43,
+      "ttft_s": 6.72,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2-medium"
     },
     {
