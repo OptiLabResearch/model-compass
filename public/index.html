@@ -24,28 +24,58 @@
 <script src="assets/theme-init.js"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=4">
 <link rel="stylesheet" href="assets/style.css?v=11">
-<link rel="stylesheet" href="assets/index.css?v=15">
+<link rel="stylesheet" href="assets/index.css?v=16">
 </head>
 <body>
 <div id="site-nav"></div>
-<script src="assets/nav.js?v=8"></script>
+<script src="assets/nav.js?v=9"></script>
 <div class="page">
 <header>
-  <!-- Presets -->
+  <h1>Find an AI model</h1>
+  <p class="meta">Compare benchmark evidence and API prices. <span id="stamp"></span></p>
+  <noscript>Enable JavaScript to compare models, or download the <a href="data/models.json">full dataset</a>.</noscript>
+  <details id="guide" class="card tools"><summary>Help me choose · estimate monthly costs</summary>
+    <div id="scenario">
+      <label>Use <select id="access"><option>API</option><option>Chat subscription</option><option>Local</option></select></label>
+      <label>Task <select id="task"><option value="8">General</option><option value="10">Terminal coding</option><option value="11">Software engineering</option><option value="12">Hard questions</option><option value="13">Engineering</option><option value="15">Finance benchmark</option><option value="14">Strategy</option><option value="16">Economics</option><option value="17">Legal benchmark</option><option value="18">Healthcare benchmark</option><option value="19">Fast output</option></select></label>
+      <label>Input <select id="media"><option value="">Any</option><option>image</option><option>audio</option><option>video</option></select></label>
+      <label>Quality weight % <input type="number" id="weight" value="80" min="0" max="100"></label>
+      <label>Example <select id="example"><option>Custom</option><option>Documents</option><option>Code</option><option>Chat</option></select></label>
+      <label>Requests/day <input type="number" id="requests" min="1" value="20"></label>
+      <label>Input tokens <input type="number" id="inputs" min="0" value="5000"></label>
+      <label>Output tokens <input type="number" id="outputs" min="0" value="1000"></label>
+      <label>Cache hit % <input type="number" id="hits" min="0" max="100" value="0"></label>
+      <label>Budget $/mo <input type="number" id="budget" placeholder="Any" min="0"></label>
+      <label>Current $/mo <input type="number" id="baseline" placeholder="Optional" min="0"></label>
+      <label><input type="checkbox" id="variants"> Include variants</label>
+    </div>
+    <details id="quotes"><summary>Compare two provider quotes or subscriptions</summary>
+      <p>Enter your own USD prices. Each estimate uses the workload above and regular input rates without caching. A fixed plan needs only its monthly fee. Check plan limits separately. Quotes stay in this tab.</p>
+      <div id="providers"></div>
+    </details>
+    <p id="method"></p><div id="picks"></div>
+  </details>
+  <details class="tools"><summary>How to read the numbers · data downloads</summary>
+  <p>Artificial Analysis scores reflect benchmark tasks. Higher is better. Compare like versions. Dashes mean unavailable. Blended price assumes three input tokens per output token per million total. Cost/task uses an intelligence benchmark. TTFT measures time to first token, TTFA time to first answer. Lower times are better. TB tests terminal work, FC tests coding, HLE tests difficult questions.</p>
+  <a href="data/models.json">Catalog</a> · <a href="data/schema/models.schema.json">Schema</a> · <a href="data/alerts.json">Changes JSON</a> · <a href="data/history-trends.json">History</a></details>
+  <button class="chip-btn" id="watch" aria-pressed="false">Watchlist</button>
+  <select id="version" aria-label="Index version"><option value="">All versions</option></select>
+  <button class="chip-btn" id="share">Copy link</button>
+  <span role="status" id="notice"></span>
   <div class="presets">
-    <button class="preset-btn" data-preset="best-overall">Best Overall</button>
-    <button class="preset-btn" data-preset="best-value">Best Value</button>
+    <button class="preset-btn" data-preset="best-overall">Fast &amp; capable</button>
+    <button class="preset-btn" data-preset="best-value">Top under $1/task</button>
     <button class="preset-btn" data-preset="coding">Coding</button>
     <button class="preset-btn" data-preset="coding-value">Coding Value</button>
     <button class="preset-btn" data-preset="reasoning">Reasoning</button>
     <button class="preset-btn" data-preset="cheapest">Cheapest</button>
-    <button class="preset-btn" data-preset="agentic">Agentic</button>
+    <button class="preset-btn" data-preset="agentic">Coding agents</button>
   </div>
 
   <div id="staleness-banner" class="staleness-banner page-staleness-banner" hidden>Warning: <span id="staleness-text"></span></div>
 
   <div class="top-filters">
-    <div class="search-wrap"><span class="icon">&#128269;</span><input id="q" name="q" type="text" placeholder="Search name, creator, slug…" aria-label="Search models"></div>
+    <div class="search-wrap"><span class="icon">⌕</span><input id="q" name="q" type="text" placeholder="Search name, creator, slug…" aria-label="Search models"></div>
     <div class="creator-dropdown-wrap">
       <button type="button" id="creator-btn" class="creator-btn">
         <span id="creator-btn-label">All Creators</span>
@@ -54,18 +84,8 @@
       <div id="creator-menu" class="creator-menu" hidden>
         <label class="creator-opt" for="creator-all"><input type="checkbox" value="all" id="creator-all" name="creator-all" checked> <b>All Creators</b></label>
         <div class="creator-divider"></div>
-        <label class="creator-opt" for="creator-Alibaba"><input type="checkbox" value="Alibaba" class="creator-cb" id="creator-Alibaba" name="creator-Alibaba"> Alibaba</label>
-        <label class="creator-opt" for="creator-Anthropic"><input type="checkbox" value="Anthropic" class="creator-cb" id="creator-Anthropic" name="creator-Anthropic"> Anthropic</label>
-        <label class="creator-opt" for="creator-DeepSeek"><input type="checkbox" value="DeepSeek" class="creator-cb" id="creator-DeepSeek" name="creator-DeepSeek"> DeepSeek</label>
-        <label class="creator-opt" for="creator-Google"><input type="checkbox" value="Google" class="creator-cb" id="creator-Google" name="creator-Google"> Google</label>
-        <label class="creator-opt" for="creator-Kimi"><input type="checkbox" value="Kimi" class="creator-cb" id="creator-Kimi" name="creator-Kimi"> Kimi</label>
-        <label class="creator-opt" for="creator-Meta"><input type="checkbox" value="Meta" class="creator-cb" id="creator-Meta" name="creator-Meta"> Meta</label>
-        <label class="creator-opt" for="creator-MiniMax"><input type="checkbox" value="MiniMax" class="creator-cb" id="creator-MiniMax" name="creator-MiniMax"> MiniMax</label>
-        <label class="creator-opt" for="creator-Mistral"><input type="checkbox" value="Mistral" class="creator-cb" id="creator-Mistral" name="creator-Mistral"> Mistral</label>
-        <label class="creator-opt" for="creator-OpenAI"><input type="checkbox" value="OpenAI" class="creator-cb" id="creator-OpenAI" name="creator-OpenAI"> OpenAI</label>
-        <label class="creator-opt" for="creator-Xiaomi"><input type="checkbox" value="Xiaomi" class="creator-cb" id="creator-Xiaomi" name="creator-Xiaomi"> Xiaomi</label>
-        <label class="creator-opt" for="creator-Z_AI"><input type="checkbox" value="Z AI" class="creator-cb" id="creator-Z_AI" name="creator-Z_AI"> Z AI</label>
-        <label class="creator-opt" for="creator-xAI"><input type="checkbox" value="xAI" class="creator-cb" id="creator-xAI" name="creator-xAI"> xAI</label>
+        <input id="creator-find" aria-label="Find creator" placeholder="Find creator">
+        <div id="creators"></div>
       </div>
     </div>
     <div class="date-filter-wrap">
@@ -73,8 +93,8 @@
       <input id="from" name="from" type="date" class="date-input">
     </div>
     <button type="button" id="toggle-ow" class="chip-btn" aria-pressed="false" title="Show only open-weights models">Open Weights</button>
-    <button type="button" id="toggle-v5" class="chip-btn" aria-pressed="false" title="Show only AA Index v5 evaluated models">v5 Only</button>
-    <button type="button" id="pareto-toggle" class="chip-btn pareto-toggle-btn" aria-expanded="false" aria-controls="pareto-panel">Pareto Chart</button>
+    <button type="button" id="toggle-v5" class="chip-btn" aria-pressed="false" title="Require measured intelligence">Has score</button>
+    <button type="button" id="pareto-toggle" class="chip-btn pareto-toggle-btn" aria-expanded="false" aria-controls="pareto-panel">Cost vs quality</button>
     <div class="creator-dropdown-wrap" id="col-dropdown">
       <button type="button" class="creator-btn" id="col-btn" aria-expanded="false" aria-haspopup="listbox">
         <span id="col-btn-label">Columns</span>
@@ -183,6 +203,7 @@
     <button type="button" class="view-tab" data-view="speed" role="tab" aria-selected="false">Speed</button>
   </div>
   <div id="compare-bar">
+    <button id="report">Report</button>
     <span id="cmp-count">0</span> selected
     <button id="cmp-go">Compare</button>
     <button id="cmp-copy-md" title="Copy selected models table as Markdown">Copy MD</button>
@@ -190,9 +211,12 @@
     <button id="cmp-clear">Show All</button>
   </div>
 </div>
+<button id="expand" class="chip-btn" aria-pressed="false">Full table</button><div id="matrix"></div>
+<div class="tools" role="status" id="results">Loading models…</div>
+<button id="retry" hidden>Retry</button>
 <div class="card table-card"><div class="scroll">
 <table id="t"><thead><tr>
-  <th class="cb-col"><input type="checkbox" id="check-all" name="check-all" class="compare-cb" title="Select all" aria-label="Select all models"></th>
+  <th class="cb-col"><input type="checkbox" id="check-all" name="check-all" class="compare-cb" title="Select all" aria-label="Select all matching models"></th>
   <th class="l name-col" data-i="1" data-t="s" data-tip="Model name and reasoning-effort variant. Click any name to open specs, cost estimator, and trend sparkline.">Name</th>
   <th class="l creator-col" data-i="2" data-t="s" data-tip="The company or organization that built the model.">Creator</th>
   <th data-i="3" data-t="d" data-tip="When this model version was released.">Released</th>
@@ -200,7 +224,7 @@
   <th data-i="5" data-t="n" data-tip="Cost per 1 million output tokens ($). Lower is cheaper.">Out $/M</th>
   <th data-i="6" data-t="n" data-tip="Blended price (3 input : 1 output per 1M tokens).">Blended</th>
   <th data-i="7" data-t="n" data-tip="Cost per 1 million cached input tokens (prompt cache hit).">Cache Hit</th>
-  <th data-i="8" data-t="n" data-tip="AA Intelligence Index composite score (badge indicates v5 vs v4.1).">Intelligence</th>
+  <th data-i="8" data-t="n" data-tip="AA Intelligence Index composite score (badge indicates source version).">Intelligence</th>
   <th data-i="9" data-t="n" data-tip="Actual mean USD spent per AA Intelligence Index evaluation task. Captures verbosity/reasoning tokens.">Cost/Task</th>
   <th data-i="10" data-t="n" data-tip="Terminal-Bench 4.1 resolution rate (%). Measures real autonomous terminal and devops work.">TB 4.1 %</th>
   <th data-i="11" data-t="n" data-tip="FrontierCode 2.0 score (%). Measures hard real-world software engineering edits.">FC 2.0 %</th>
@@ -218,6 +242,7 @@
   <th class="l" data-i="23" data-t="s" data-tip="The model's unique Artificial Analysis identifier.">Slug</th>
 </tr></thead><tbody></tbody></table>
 </div></div>
+<div class="tools"><button id="prev">Previous</button> <span id="page"></span> <button id="next">Next</button></div>
 <section class="card changelog-card" id="changelog-section" aria-labelledby="changelog-heading">
   <div class="changelog-header">
     <div>
@@ -247,6 +272,6 @@
 <div id="tip"></div>
 </div><!-- /.page -->
 
-<script src="assets/models.js?v=15"></script>
+<script src="assets/models.js?v=16"></script>
 <div id="site-footer"></div>
 </body></html>

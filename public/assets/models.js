@@ -120,7 +120,7 @@ function applyColumnVisibility() {
 }
 
 function setView(viewName, skipHash) {
-  if (!VIEW_HIDDEN_COLS[viewName]) viewName = 'overview';
+  if (!Object.hasOwn(VIEW_HIDDEN_COLS,viewName)) viewName = 'overview';
   activeView = viewName;
   saveHiddenCols(new Set(VIEW_HIDDEN_COLS[viewName]));
   applyColumnVisibility();
@@ -202,13 +202,11 @@ if (creatorBtn && creatorMenu) {
       applyFilter();
     });
   }
-  creatorCbs.forEach(function (cb) {
-    cb.addEventListener('change', function () {
-      var checkedCount = Array.from(creatorCbs).filter(function (c) { return c.checked; }).length;
-      if (creatorAllCb) creatorAllCb.checked = checkedCount === 0;
-      updateCreatorBtnLabel();
-      applyFilter();
-    });
+  creatorMenu.addEventListener('change', function (e) {
+    if (!e.target.matches('.creator-cb')) return;
+    creatorAllCb.checked = !creatorMenu.querySelector('.creator-cb:checked');
+    updateCreatorBtnLabel();
+    applyFilter();
   });
 }
 
@@ -269,11 +267,38 @@ var cmpSaveCsv = document.getElementById('cmp-save-csv');
 var cmpClear = document.getElementById('cmp-clear');
 var checkAll = document.getElementById('check-all');
 
-function updateCmpCount() {
-  var n = tbody.querySelectorAll('input.compare-cb:checked').length;
-  if (cmpCount) cmpCount.textContent = n;
-  if (cmpBar) cmpBar.classList.toggle('visible', n > 0);
+const el = id => document.getElementById(id);
+const chosen = new Set();
+let matches = [], page = 0, watching = false;
+const stats = ['', '', '', '', 'in_$/M','out_$/M','blend_3to1_$/M','cache_hit_$/M','intelligence','cost_per_task','tb41','fc20','hle_d','engineering','strategy_and_ops','finance','economics','legal','healthcare','speed_tps','ttft_s','ttfa_s','context'];
+function values(m) {
+  const p = m.pricing_per_m_tokens, c = m.composite, b = m.benchmarks, f = m.performance;
+  return [null,m.name,m.creator,m.released,p.input,p.output,p.blended_3_1,p.cache_hit,c.intelligence_index,
+    m.cost_per_intelligence_task_usd.total,b.terminalbench_4_1,b.frontiercode_2_0,b.hle_diamond,
+    c.engineering_index,c.strategy_and_ops_index,c.finance_index,c.economics_index,c.legal_index,
+    c.healthcare_index,f.output_speed_tps,f.ttft_seconds_total,f.ttft_seconds_answer,m.context_tokens,m.slug];
 }
+function updateCmpCount() {
+  cmpBar.classList.toggle('visible', chosen.size > 0);
+  cmpGo.disabled = chosen.size < 2;
+  const n = matches.filter(m => chosen.has(m.slug)).length;
+  cmpCount.textContent = chosen.size + (n < chosen.size ? ' (' + (chosen.size-n) + ' hidden)' : '');
+  checkAll.checked = n > 0 && n === matches.length;
+  checkAll.indeterminate = n > 0 && n < matches.length;
+}
+function drawPage() {
+  const total = Math.max(1, Math.ceil(matches.length / 50));
+  page = Math.min(total - 1, Math.max(0,page));
+  el('page').textContent = (page + 1) + ' / ' + total;
+  el('prev').disabled = !page;
+  el('next').disabled = page + 1 === total;
+  tbody.innerHTML = matches.slice(page*50,page*50+50).map(buildRow).join('');
+  tbody.querySelectorAll('input').forEach(cb => cb.checked = chosen.has(cb.closest('tr').dataset.slug));
+  applyColumnVisibility();
+  el('t').parentElement.scrollTop = 0;
+}
+el('prev').onclick = () => { page--; drawPage(); };
+el('next').onclick = () => { page++; drawPage(); };
 
 function getRanges() {
   var r = {};
@@ -299,62 +324,37 @@ function updateActiveFilterUI() {
   }
 }
 
-function getVisibleRows() {
-  return Array.from(tbody.querySelectorAll('tr')).filter(function (r) {
-    return r.style.display !== 'none';
+function applyFilter() {
+  const query = q.value.trim().toLowerCase(), creators = getSelectedCreators();
+  const bounds = Object.entries(getRanges()).map(([key,b]) => [stats.indexOf(key),b]);
+  const pool = allModels.filter(m => {
+    if (cmpActive) return chosen.has(m.slug);
+    return (!watching || saved.has(m.slug)) && (!filterOpenWeights || m.is_open_weights)
+      && (!filterV5Only || m.v[8] != null) && (!el('version').value || m.composite.intelligence_index_version === el('version').value)
+      && (!creators.size || creators.has(m.creator)) && (!fromI.value || m.released >= fromI.value)
+      && m.search.includes(query) && bounds.every(([i]) => m.v[i] != null);
   });
+  matches = cmpActive ? pool : pool.filter(m => bounds.every(([i,b]) =>
+    (b.min == null || m.v[i] >= b.min) && (b.max == null || m.v[i] <= b.max)));
+  matches.sort(compareModels);
+  page = 0;
+  drawPage();
+  updateCmpCount();
+  el('table-count-n').textContent = matches.length;
+  el('results').textContent = (matches.length ? '' : 'No matches. Reset filters or change your search. ') +
+    (cmpActive ? 'Comparing selected models' : bounds.map(([i,b]) => el('t').tHead.rows[0].cells[i].querySelector('button').textContent + (b.min == null ? '' : ' ≥ ' + b.min) + (b.max == null ? '' : ' ≤ ' + b.max)).join(' · ') +
+    (bounds.length ? ' · ' + pool.length + ' measured / ' + allModels.length + ' total' : '')) +
+    (chosen.size > 15 ? ' · Selection exceeds 15-link limit. Export instead.' : '');
+  updateActiveFilterUI();
+  renderGuide();
+  if (!paretoPanel.hidden) renderParetoChart();
+  updateHash();
 }
 
-function applyFilter() {
-  var Q = q ? q.value.toLowerCase().trim() : '';
-  var from = fromI ? fromI.value : '';
-  var selectedCreators = getSelectedCreators();
-  var ranges = getRanges();
-  var n = 0;
-
-  tbody.querySelectorAll('tr').forEach(function (r) {
-    if (cmpActive) {
-      var cb = r.querySelector('input.compare-cb');
-      r.style.display = (cb && cb.checked) ? '' : 'none';
-      if (r.style.display !== 'none') n++;
-      return;
-    }
-
-    var searchText = (r.dataset.search || '').toLowerCase();
-    var d = r.dataset.release || '';
-    var show = (!Q || searchText.includes(Q)) && (!from || (d && d >= from));
-
-    if (show && filterOpenWeights && r.dataset.openWeights !== '1') show = false;
-    if (show && filterV5Only && r.dataset.indexVer !== '5') show = false;
-
-    if (show && selectedCreators.size > 0) {
-      var creatorCell = r.querySelector('td[data-creator]');
-      if (!creatorCell || !selectedCreators.has(creatorCell.dataset.creator)) show = false;
-    }
-
-    if (show) {
-      Object.entries(ranges).forEach(function (pair) {
-        if (!show) return;
-        var stat = pair[0], bounds = pair[1];
-        var cell = r.querySelector('td[data-stat="' + stat + '"]');
-        if (!cell) { show = false; return; }
-        var raw = cell.dataset.val;
-        if (raw === '' || raw === '—' || raw === undefined) { show = false; return; }
-        var v = parseFloat(raw);
-        if (isNaN(v)) { show = false; return; }
-        if (bounds.min !== undefined && v < bounds.min) show = false;
-        if (bounds.max !== undefined && v > bounds.max) show = false;
-      });
-    }
-    r.style.display = show ? '' : 'none';
-    if (show) n++;
-  });
-
-  var tableCountN = document.getElementById('table-count-n');
-  if (tableCountN) tableCountN.textContent = n;
-  updateActiveFilterUI();
-  if (paretoPanel && !paretoPanel.hidden) renderParetoChart();
-  updateHash();
+function compareModels(a,b) {
+  const x = a.v[sortI], y = b.v[sortI];
+  if (x == null || y == null) return Number(x == null) - Number(y == null);
+  return (sortAsc ? 1 : -1) * (typeof x === 'string' ? x.localeCompare(y) : x - y);
 }
 
 [q, fromI].forEach(function (el) {
@@ -375,38 +375,18 @@ var presetConfigs = [
   {id: 'best-value', view: 'overview', filters: {cost_per_task: {max: 1.0}, intelligence: {min: 35}}, sortStat: 'intelligence', sortLabel: 'Intelligence', sortAsc: false},
   {id: 'coding', view: 'coding', filters: {tb41: {min: 50}}, sortStat: 'tb41', sortLabel: 'TB 4.1 %', sortAsc: false},
   {id: 'coding-value', view: 'coding', filters: {tb41: {min: 45}, cost_per_task: {max: 1.25}}, sortStat: 'cost_per_task', sortLabel: 'Cost/Task', sortAsc: true},
-  {id: 'reasoning', view: 'overview', filters: {hle_d: {min: 40}}, sortStat: 'hle_d', sortLabel: 'HLE-D %', sortAsc: false},
-  {id: 'cheapest', view: 'coding', filters: {'blend_3to1_$/M': {min: 0.01, max: 0.5}, intelligence: {min: 30}}, sortStat: 'intelligence', sortLabel: 'Intelligence', sortAsc: false},
+  {id: 'reasoning', view: 'domain', filters: {hle_d: {min: 40}}, sortStat: 'hle_d', sortLabel: 'HLE-D %', sortAsc: false},
+  {id: 'cheapest', view: 'coding', filters: {'blend_3to1_$/M': {min: 0.01, max: 0.5}, intelligence: {min: 30}}, sortStat: 'blend_3to1_$/M', sortLabel: 'Blended', sortAsc: true},
   {id: 'agentic', view: 'coding', filters: {tb41: {min: 55}, fc20: {min: 30}}, sortStat: 'tb41', sortLabel: 'TB 4.1 %', sortAsc: false}
 ];
 
 function sortByColumn(colIdx, asc) {
   var th = document.querySelector('#t thead th[data-i="' + colIdx + '"]');
   if (!th) return;
-  var t = th.dataset.t;
   sortI = colIdx;
   sortAsc = asc;
-  var rows = Array.from(tbody.rows);
-  rows.sort(function (a, b) {
-    var av = a.cells[colIdx].dataset.val || a.cells[colIdx].textContent || '';
-    var bv = b.cells[colIdx].dataset.val || b.cells[colIdx].textContent || '';
-    var res;
-    if (t === 'n') {
-      var an = parseFloat(av), bn = parseFloat(bv);
-      if (isNaN(an) && isNaN(bn)) return 0;
-      if (isNaN(an)) return 1;
-      if (isNaN(bn)) return -1;
-      res = an - bn;
-    } else if (t === 'd') {
-      var ad = Date.parse(av), bd = Date.parse(bv);
-      res = (!isNaN(ad) && !isNaN(bd)) ? (ad - bd) : (av < bv ? -1 : av > bv ? 1 : 0);
-    } else {
-      res = av.localeCompare(bv);
-    }
-    return asc ? res : -res;
-  });
-  rows.forEach(function (r) { tbody.appendChild(r); });
-
+  document.querySelectorAll('th').forEach(h => h.removeAttribute('aria-sort'));
+  th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
   document.querySelectorAll('th').forEach(function (h) {
     h.classList.remove('sorted');
     var arrow = h.querySelector('.sort-arrow');
@@ -430,8 +410,7 @@ function sortByColumn(colIdx, asc) {
 }
 
 function sortForPreset(cfg) {
-  var sampleCell = tbody.querySelector('td[data-stat="' + cfg.sortStat + '"]');
-  if (sampleCell) sortByColumn(sampleCell.cellIndex, cfg.sortAsc);
+  sortByColumn(stats.indexOf(cfg.sortStat), cfg.sortAsc);
 }
 
 document.querySelectorAll('.preset-btn').forEach(function (btn) {
@@ -475,11 +454,7 @@ document.querySelectorAll('.preset-btn').forEach(function (btn) {
 if (cmpGo) cmpGo.addEventListener('click', function () { cmpActive = true; applyFilter(); });
 
 function selectedOrVisibleRows() {
-  var checked = Array.from(tbody.querySelectorAll('tr')).filter(function (r) {
-    var cb = r.querySelector('input.compare-cb');
-    return (cb && cb.checked) || (cmpActive && r.style.display !== 'none');
-  });
-  return checked.length > 0 ? checked : getVisibleRows();
+  return chosen.size ? allModels.filter(m => chosen.has(m.slug)).sort(compareModels) : matches;
 }
 
 function visibleHeaderIndices() {
@@ -502,15 +477,16 @@ if (cmpCopyMd) {
     ];
     rows.forEach(function (r) {
       lines.push('| ' + cols.map(function (c) {
-        var txt = (r.children[c.idx] ? r.children[c.idx].textContent : '').trim();
+        var txt = String(r.v[c.idx] ?? '').replaceAll('|', '\\|').replace(/[\r\n]/g, ' ');
         return (txt === '—' || txt === '-') ? '' : txt;
       }).join(' | ') + ' |');
     });
+    if (!navigator.clipboard) { el('notice').textContent = 'Clipboard unavailable'; return; }
     navigator.clipboard.writeText(lines.join('\n')).then(function () {
       var orig = cmpCopyMd.textContent;
       cmpCopyMd.textContent = 'Copied!';
       setTimeout(function () { cmpCopyMd.textContent = orig; }, 1800);
-    }).catch(function () {});
+    }).catch(function () { el('notice').textContent = 'Clipboard unavailable'; });
   });
 }
 
@@ -526,10 +502,11 @@ if (cmpSaveCsv) {
       if (/[",\n\r]/.test(str)) str = '"' + str.replace(/"/g, '""') + '"';
       return str;
     }
+    cols.push({idx:24,label:'Index version'});
     var csvRows = [cols.map(function (c) { return escCsv(c.label); }).join(',')];
     rows.forEach(function (r) {
       csvRows.push(cols.map(function (c) {
-        return escCsv(r.children[c.idx] ? r.children[c.idx].textContent : '');
+        return escCsv(c.idx === 24 ? r.composite.intelligence_index_version : r.v[c.idx]);
       }).join(','));
     });
     var blob = new Blob([csvRows.join('\r\n')], {type: 'text/csv;charset=utf-8;'});
@@ -549,7 +526,7 @@ if (cmpSaveCsv) {
 if (cmpClear) {
   cmpClear.addEventListener('click', function () {
     cmpActive = false;
-    tbody.querySelectorAll('input.compare-cb').forEach(function (c) { c.checked = false; });
+    chosen.clear();
     if (checkAll) checkAll.checked = false;
     updateCmpCount();
     applyFilter();
@@ -559,6 +536,11 @@ if (cmpClear) {
 /* Sorting */
 document.querySelectorAll('th').forEach(function (th) {
   if (th.dataset.i === undefined || th.dataset.i === null) return;
+  const button = document.createElement('button');
+  button.textContent = th.textContent;
+  button.onfocus = () => positionTip(th, th.dataset.tip);
+  button.onblur = hideTip;
+  th.replaceChildren(button);
   th.addEventListener('click', function () {
     document.querySelectorAll('.preset-btn').forEach(function (b) {
       b.classList.remove('active');
@@ -575,7 +557,7 @@ document.querySelectorAll('th').forEach(function (th) {
 /* Shareable URL hash state */
 function encodeHashState() {
   var params = new URLSearchParams();
-  if (activeView && activeView !== 'overview') params.set('view', activeView);
+  if (activeView && (activeView !== 'overview' || document.querySelector('.preset-btn.active'))) params.set('view', activeView);
   var activePresetBtn = document.querySelector('.preset-btn.active');
   if (activePresetBtn) params.set('preset', activePresetBtn.dataset.preset);
   if (q && q.value.trim()) params.set('q', q.value.trim());
@@ -588,10 +570,14 @@ function encodeHashState() {
   }
   var selected = getSelectedCreators();
   if (selected.size > 0) params.set('creator', Array.from(selected).join(','));
-  var checkedSlugs = Array.from(tbody.querySelectorAll('input.compare-cb:checked')).map(function (cb) {
-    var tr = cb.closest('tr');
-    return tr ? tr.dataset.slug : '';
-  }).filter(Boolean);
+  var checkedSlugs = Array.from(chosen);
+  if (cmpActive && chosen.size <= 15) params.set('only','1');
+  if (drawerSlug) params.set('model',drawerSlug);
+  if (el('version').value) params.set('version',el('version').value);
+  if (el('guide').open || cmpActive) {
+    params.set('guide',el('guide').open ? '1' : '0');
+    scenarioFields().forEach(x => params.set(x.id,x.type === 'checkbox' ? Number(x.checked) : x.value));
+  }
   if (checkedSlugs.length > 0 && checkedSlugs.length <= 15) {
     params.set('compare', checkedSlugs.join(','));
   }
@@ -610,12 +596,13 @@ function applyHashState() {
   var hash = location.hash.slice(1);
   if (!hash) { resetAllFilterInputs(); applyFilter(); return; }
   var params = new URLSearchParams(hash);
-  if (params.get('view')) setView(params.get('view'), true);
+  if (Object.hasOwn(VIEW_HIDDEN_COLS,params.get('view'))) setView(params.get('view'), true);
   if (params.get('preset')) {
     var btn = Array.from(document.querySelectorAll('.preset-btn')).find(function (c) {
       return c.dataset.preset === params.get('preset');
     });
     if (btn) btn.click();
+    if (params.has('view')) setView(params.get('view'),true);
   }
   if (params.get('q') && q) q.value = params.get('q');
   if (params.get('from') && fromI) fromI.value = params.get('from');
@@ -646,14 +633,18 @@ function applyHashState() {
     var sIdx = Number(params.get('sort'));
     if (!isNaN(sIdx)) sortByColumn(sIdx, params.get('dir') === 'asc');
   }
-  if (params.get('compare')) {
-    var cmpSet = new Set(params.get('compare').split(','));
-    tbody.querySelectorAll('tr').forEach(function (tr) {
-      var cb = tr.querySelector('input.compare-cb');
-      if (cb && cmpSet.has(tr.dataset.slug)) cb.checked = true;
+  el('version').value = params.get('version') || '';
+  if (params.has('guide')) {
+    el('guide').open = params.get('guide') === '1';
+    scenarioFields().forEach(x => {
+      if (!params.has(x.id)) return;
+      if (x.type === 'checkbox') x.checked = params.get(x.id) === '1';
+      else x.value = params.get(x.id);
     });
-    updateCmpCount();
   }
+  (params.get('compare') || '').split(',').forEach(slug => { if (modelsBySlug[slug]) chosen.add(slug); });
+  cmpActive = params.has('only') && chosen.size > 0;
+  if (modelsBySlug[params.get('model')]) openDetailDrawer(params.get('model'));
   applyFilter();
 }
 
@@ -664,8 +655,8 @@ function esc(v) {
 }
 function safeHref(v, fallback) {
   return (window.ModelCompassNav && ModelCompassNav.safeUrl)
-    ? ModelCompassNav.safeUrl(v, fallback || '#')
-    : (fallback || '#');
+    ? ModelCompassNav.safeUrl(v, fallback ?? '#')
+    : (fallback ?? '#');
 }
 function fmtCtx(tokens) {
   if (typeof tokens !== 'number' || !isFinite(tokens) || tokens <= 0) return '—';
@@ -702,7 +693,7 @@ function buildRow(m, rank) {
     var disp = raw;
     var num = parseFloat(raw);
     if (!isNaN(num) && isFinite(num)) {
-      if (fmtMode === 'price') disp = num < 1 ? num.toFixed(2) : (num % 1 === 0 ? num.toFixed(0) : num.toFixed(2));
+      if (fmtMode === 'price') disp = num > 0 && num < 0.01 ? String(num) : num < 1 ? num.toFixed(2) : (num % 1 === 0 ? num.toFixed(0) : num.toFixed(2));
       else if (fmtMode === 'cpt') disp = '$' + (num < 0.01 ? num.toFixed(4) : (num < 0.1 ? num.toFixed(3) : num.toFixed(2)));
       else if (fmtMode === 'pct') disp = num.toFixed(1);
       else if (fmtMode === 'ctx') disp = fmtCtx(num);
@@ -763,13 +754,13 @@ function renderParetoChart() {
   var xKey = paretoXSel.value;
   var yKey = paretoYSel.value;
   var useLog = paretoLogCb ? paretoLogCb.checked : true;
-  var visibleSlugs = new Set(getVisibleRows().map(function (r) { return r.dataset.slug; }));
+  var visibleSlugs = new Set(matches.map(m => m.slug));
 
   var pts = [];
   allModels.forEach(function (m) {
     if (!visibleSlugs.has(m.slug)) return;
     var x = metricVal(m, xKey), y = metricVal(m, yKey);
-    if (typeof x !== 'number' || typeof y !== 'number' || !isFinite(x) || !isFinite(y) || x <= 0) return;
+    if (typeof x !== 'number' || typeof y !== 'number' || !isFinite(x) || !isFinite(y) || x < 0 || (useLog && x === 0)) return;
     pts.push({m: m, x: x, y: y, tx: useLog ? Math.log10(x) : x});
   });
 
@@ -888,6 +879,10 @@ function renderParetoChart() {
   });
 
   paretoCanvas.appendChild(svg);
+  const list = document.createElement('details');
+  list.innerHTML = '<summary>Efficient options · ' + pts.length + ' plotted / ' + matches.length + ' (log excludes zero)</summary>' +
+    frontier.map(pt => modelButton(pt.m)).join(' ');
+  paretoCanvas.appendChild(list);
 }
 
 /* Model Detail Drawer + Live Cost Estimator + History Sparkline */
@@ -899,6 +894,11 @@ var detailBody = document.getElementById('detail-body');
 var detailClose = document.getElementById('detail-close');
 
 function closeDetailDrawer() {
+  if (!drawerSlug) return;
+  drawerSlug = '';
+  document.querySelectorAll('header,.layout,#site-nav,#site-footer').forEach(x => x.inert = false);
+  trigger?.focus();
+  updateHash();
   if (detailDrawer) detailDrawer.hidden = true;
   if (detailBackdrop) detailBackdrop.hidden = true;
 }
@@ -920,9 +920,9 @@ async function loadHistoryTrends() {
   }
 }
 
-function buildSparkline(values, label) {
+function buildSparkline(values, label, versions) {
   var clean = [];
-  values.forEach(function (v, idx) { if (typeof v === 'number' && isFinite(v)) clean.push([idx, v]); });
+  values.forEach(function (v, idx) { if (typeof v === 'number' && isFinite(v)) clean.push([Date.parse(historyTrendsCache.dates[idx]), v, idx]); });
   if (clean.length < 2) return null;
   var NS = 'http://www.w3.org/2000/svg';
   var W = 380, H = 70, pad = 8;
@@ -934,7 +934,7 @@ function buildSparkline(values, label) {
   var d = clean.map(function (p, i) {
     var x = pad + ((p[0] - minX) / (maxX - minX)) * (W - pad * 2);
     var y = H - pad - ((p[1] - minY) / (maxY - minY)) * (H - pad * 2);
-    return (i === 0 ? 'M' : 'L') + x.toFixed(1) + ',' + y.toFixed(1);
+    return (i === 0 || versions?.[p[2]] !== versions?.[clean[i-1][2]] || p[2] !== clean[i-1][2]+1 || p[0]-clean[i-1][0]>14*86400000 ? 'M' : 'L') + x.toFixed(1) + ',' + y.toFixed(1);
   }).join(' ');
   var svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
@@ -958,8 +958,11 @@ function openDetailDrawer(slug) {
   var cpt = (m.cost_per_intelligence_task_usd || {}).total;
   var aaUrl = safeHref(m.aa_url, 'https://artificialanalysis.ai/models/' + encodeURIComponent(slug));
 
+  drawerSlug = slug;
+  trigger = document.activeElement;
+  document.querySelectorAll('header,.layout,#site-nav,#site-footer').forEach(x => x.inert = true);
   detailTitle.textContent = shortName(m.name || slug);
-  detailSub.textContent = [m.creator, m.released, m.is_open_weights ? 'Open Weights' : 'Proprietary', c.intelligence_index_version ? ('Index v' + c.intelligence_index_version) : ''].filter(Boolean).join(' · ');
+  detailSub.textContent = [m.creator, m.released, m.is_open_weights == null ? 'Weights unknown' : m.is_open_weights ? 'Open Weights' : 'Proprietary', c.intelligence_index_version ? ('Index v' + c.intelligence_index_version) : ''].filter(Boolean).join(' · ');
 
   var specItems = [
     kvHtml('Intelligence', c.intelligence_index_v4_1 != null ? Number(c.intelligence_index_v4_1).toFixed(2) : '—'),
@@ -973,7 +976,10 @@ function openDetailDrawer(slug) {
     kvHtml('Speed', perf.output_speed_tps != null ? Math.round(perf.output_speed_tps) + ' tok/s' : '—'),
     kvHtml('TTFT / TTFA', (perf.ttft_seconds_total != null ? perf.ttft_seconds_total + 's' : '—') + ' / ' + (perf.ttft_seconds_answer != null ? perf.ttft_seconds_answer + 's' : '—')),
     kvHtml('Context', fmtCtx(m.context_tokens)),
-    kvHtml('Reasoning', m.is_reasoning ? 'Yes' : 'No')
+    kvHtml('License', m.license || 'Unknown'),
+    kvHtml('Parameters (billions)', m.parameters_billions ?? 'Unknown'),
+    kvHtml('4-bit weights only', m.parameters_billions ? (m.parameters_billions/2).toFixed(1)+' GB minimum before runtime overhead' : 'Unknown'),
+    kvHtml('Reasoning', m.is_reasoning == null ? 'Unknown' : m.is_reasoning ? 'Yes' : 'No')
   ].join('');
 
   detailBody.innerHTML =
@@ -982,7 +988,7 @@ function openDetailDrawer(slug) {
       '<div class="detail-calc">' +
         '<label>Input tok/req <input type="number" id="dc-in" value="50000" min="0" step="1000"></label>' +
         '<label>Output tok/req <input type="number" id="dc-out" value="4000" min="0" step="500"></label>' +
-        '<label>Cache hit (0–1) <input type="number" id="dc-cache" value="0.8" min="0" max="1" step="0.05"></label>' +
+        '<label>Cache hit (0–1) <input type="number" id="dc-cache" value="0" min="0" max="1" step="0.05"></label>' +
         '<label>Requests / mo <input type="number" id="dc-reqs" value="1000" min="1" step="100"></label>' +
       '</div>' +
       '<div class="detail-calc-out" id="dc-out-val">—</div>' +
@@ -1003,7 +1009,7 @@ function openDetailDrawer(slug) {
     var reqs = Math.max(0, parseFloat(document.getElementById('dc-reqs').value) || 0);
     var pc = typeof p.cache_hit === 'number' ? p.cache_hit : p.input;
     var perReq = (inp * (1 - rate) * p.input + inp * rate * pc + out * p.output) / 1000000;
-    outEl.textContent = '$' + (perReq * reqs).toFixed(2) + ' / mo  ($' + perReq.toFixed(4) + ' / req)';
+    outEl.textContent = '$' + (perReq * reqs).toFixed(2) + ' / mo  ($' + perReq.toFixed(4) + ' / req)' + (rate && p.cache_hit == null ? ' · Regular input rate assumed' : '');
   }
   ['dc-in', 'dc-out', 'dc-cache', 'dc-reqs'].forEach(function (id) {
     var el = document.getElementById(id);
@@ -1013,44 +1019,65 @@ function openDetailDrawer(slug) {
 
   detailBackdrop.hidden = false;
   detailDrawer.hidden = false;
+  detailClose.focus();
+  updateHash();
+  const copy = document.createElement('button');
+  copy.textContent = 'Copy model link';
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(location.origin+location.pathname+'#model='+encodeURIComponent(slug));
+      copy.textContent = 'Copied';
+    } catch { copy.textContent = 'Copy address manually'; }
+  };
+  detailBody.prepend(copy);
+  const watch = document.createElement('button');
+  watch.textContent = saved.has(slug) ? 'Remove from watchlist' : 'Add to watchlist';
+  watch.onclick = () => {
+    if (saved.has(slug)) saved.delete(slug);
+    else saved.add(slug);
+    watch.textContent = saved.has(slug) ? 'Remove from watchlist' : 'Add to watchlist';
+    try { localStorage.setItem('mc-watch',JSON.stringify([...saved])); }
+    catch { watch.textContent += ' (session only)'; }
+    if (watching) applyFilter();
+  };
+  detailBody.prepend(watch);
 
   loadHistoryTrends().then(function (trends) {
     var wrap = document.getElementById('detail-trend-wrap');
     var slot = document.getElementById('detail-trend-slot');
-    if (!trends || !trends.series || !wrap || !slot) return;
+    if (drawerSlug !== slug || !trends || !trends.series || !wrap || !slot) return;
     var s = trends.series[slug];
     if (!s || !Array.isArray(s.i)) return;
-    var svg = buildSparkline(s.i, 'Intelligence index history for ' + slug);
+    var svg = buildSparkline(s.i, 'Intelligence index history for ' + slug, s.versions);
     if (!svg) return;
     slot.textContent = '';
     slot.appendChild(svg);
+    const history = document.createElement('details');
+    history.innerHTML = '<summary>Dates · intelligence · blended $/M (versions may differ)</summary>' +
+      trends.dates.map((date,i) => '<p>'+esc(date)+' · v'+esc(s.versions?.[i] || '?')+' · '+esc(s.i[i] ?? '—')+' · '+esc(s.b[i] ?? '—')+'</p>').join('');
+    slot.appendChild(history);
     wrap.hidden = false;
   });
 }
 
-function bindRowEvents() {
-  tbody.querySelectorAll('input.compare-cb').forEach(function (cb) {
-    cb.addEventListener('change', function () {
-      updateCmpCount();
-      updateHash();
-    });
-  });
-  tbody.querySelectorAll('button[data-detail-slug]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      openDetailDrawer(btn.dataset.detailSlug);
-    });
-  });
-}
+tbody.addEventListener('change', e => {
+  const slug = e.target.closest('tr').dataset.slug;
+  if (e.target.checked) chosen.add(slug);
+  else chosen.delete(slug);
+  if (!chosen.size) cmpActive = false;
+  if (cmpActive || el('matrix').textContent) applyFilter();
+  else { updateCmpCount(); updateHash(); }
+});
+document.addEventListener('click', e => {
+  const btn = e.target.closest('[data-detail-slug]');
+  if (btn) openDetailDrawer(btn.dataset.detailSlug);
+});
+checkAll.onchange = () => {
+  matches.forEach(m => checkAll.checked ? chosen.add(m.slug) : chosen.delete(m.slug));
+  if (!chosen.size) cmpActive = false;
+  applyFilter();
+};
 
-if (checkAll) {
-  checkAll.addEventListener('change', function () {
-    tbody.querySelectorAll('input.compare-cb').forEach(function (c) { c.checked = checkAll.checked; });
-    updateCmpCount();
-    updateHash();
-  });
-}
-
-/* Changelog & Alerts strip */
 function renderChangelog(payload) {
   var list = document.getElementById('changelog-list');
   var meta = document.getElementById('changelog-meta');
@@ -1099,15 +1126,22 @@ function renderAlertsStrip(alerts) {
     '<span class="alert-chip alert-chip-accent">Pareto (Intel): ' + esc(s.pareto_intel_cpt_count || 0) + '</span>' +
     '<span class="alert-chip alert-chip-accent">Pareto (TB 4.1): ' + esc(s.pareto_tb41_cpt_count || 0) + '</span>' +
     '<span class="alert-chip">New (10d): ' + esc(s.recent_release_count || 0) + '</span>' +
-    '<span class="alert-chip">Price drops: ' + esc(s.price_drop_count || 0) + '</span>';
+    '<span class="alert-chip">Price drops: ' + esc(alerts.delta_available ? s.price_drop_count : 'unknown') + '</span>';
+  if (alerts.previous_generated_at) strip.innerHTML += '<details><summary>Changes since '+esc(alerts.previous_generated_at.slice(0,10))+' · ≥20% drops</summary>'+
+    alerts.price_drops.map(d => '<p>'+esc(d.slug)+' '+esc(d.field)+' $'+esc(d.before)+' → $'+esc(d.after)+'</p>').join('')+'</details>';
   strip.hidden = false;
 }
 
 async function loadExtras() {
+  await Promise.all([loadReleases(), loadAlerts()]);
+}
+async function loadReleases() {
   try {
     var cl = await fetch('data/changelog.json', {credentials: 'same-origin', cache: 'no-cache'});
     if (cl.ok) renderChangelog(await cl.json());
   } catch (_) {}
+}
+async function loadAlerts() {
   try {
     var al = await fetch('data/alerts.json', {credentials: 'same-origin', cache: 'no-cache'});
     if (al.ok) renderAlertsStrip(await al.json());
@@ -1122,58 +1156,58 @@ function renderModelsTable(data, isRefresh) {
   modelsBySlug = Object.create(null);
   allModels.forEach(function (m) { if (m.slug) modelsBySlug[m.slug] = m; });
 
-  var sorted = allModels.slice().sort(function (a, b) {
-    return ((b.composite || {}).intelligence_index_v4_1 || -1) - ((a.composite || {}).intelligence_index_v4_1 || -1);
+  const creators = getSelectedCreators();
+  const counts = new Map();
+  allModels.forEach(m => {
+    m.v = values(m);
+    m.search = [m.name,m.creator,m.slug,m.is_open_weights ? 'open weights' : ''].join(' ').toLowerCase();
+    counts.set(m.creator,(counts.get(m.creator) || 0)+1);
   });
-  tbody.innerHTML = sorted.map(function (m, i) { return buildRow(m, i + 1); }).join('\n');
-
-  if (data.scraped_at && window.ModelCompassNav) {
-    ModelCompassNav.checkStaleness(data.scraped_at);
-  }
-  bindRowEvents();
-  applyColumnVisibility();
-
-  if (!isRefresh) {
-    sortI = 8; sortAsc = false;
-    var intelTh = document.querySelector('th[data-i="8"]');
-    if (intelTh) {
-      document.querySelectorAll('th').forEach(function (h) {
-        h.classList.remove('sorted');
-        var arrow = h.querySelector('.sort-arrow');
-        if (arrow) arrow.remove();
-      });
-      intelTh.classList.add('sorted');
-      var arrow = document.createElement('span');
-      arrow.className = 'sort-arrow';
-      arrow.textContent = ' ↓';
-      intelTh.appendChild(arrow);
-    }
-    var sortStateEl = document.getElementById('table-sort-state');
-    if (sortStateEl) {
-      sortStateEl.textContent = '';
-      sortStateEl.appendChild(document.createTextNode('Sorted: '));
-      var b = document.createElement('b');
-      b.textContent = 'Intelligence';
-      sortStateEl.appendChild(b);
-      sortStateEl.appendChild(document.createTextNode(' ↓'));
-    }
-  } else {
+  el('creators').innerHTML = Array.from(counts.keys()).sort().map((name,i) =>
+    '<label class="creator-opt"><input type="checkbox" id="creator-'+i+'" class="creator-cb" value="'+esc(name)+'" '+(creators.has(name)?'checked':'')+'>'+esc(name)+' ('+counts.get(name)+')</label>').join('');
+  creatorCbs = document.querySelectorAll('.creator-cb');
+  creatorAllCb.checked = !creatorMenu.querySelector(':checked.creator-cb');
+  updateCreatorBtnLabel();
+  const version = el('version');
+  const current = version.value;
+  version.length = 1;
+  new Set(allModels.map(m => m.composite.intelligence_index_version)).forEach(v => { if (v) version.add(new Option('Index '+v,v)); });
+  version.value = current;
+  el('stamp').textContent = 'Updated ' + data.scraped_at.slice(0,10);
+  ModelCompassNav.checkStaleness(data.scraped_at);
+  chosen.forEach(slug => {
+    if (!modelsBySlug[slug]) { chosen.delete(slug); el('notice').textContent = 'A selected model is no longer available'; }
+  });
+  if (!chosen.size) cmpActive = false;
+  if (!isRefresh) { sortI = 8; sortAsc = false; }
+  sortByColumn(sortI,sortAsc);
+  if (isRefresh) {
+    historyTrendsCache = null;
     applyFilter();
   }
+  else applyHashState();
 }
 
 async function loadModels(isRefresh) {
   try {
+    if (isRefresh && loadedScrapedAt) {
+      const probe = await fetch('data/latest-summary.json',{cache:'no-cache'}).catch(() => null);
+      if (probe?.ok && (await probe.json().catch(() => null))?.generated_at === loadedScrapedAt && el('retry').hidden) return;
+    }
     var res = await fetch('data/models.json', {credentials: 'same-origin', cache: 'no-cache'});
     if (!res.ok) throw new Error('HTTP ' + res.status);
     var data = await res.json();
     if (!data || !Array.isArray(data.models)) throw new Error('Invalid models payload');
-    if (data.models.length > 5000) throw new Error('Models payload exceeds safe display limit');
+    if (!data.scraped_at || data.models.some(m => !m?.slug || !m.composite || !m.benchmarks || !m.pricing_per_m_tokens || !m.performance || !m.cost_per_intelligence_task_usd)) throw new Error('Incomplete model data');
+    if (!data.models.length || data.models.length > 8000) throw new Error('Models payload exceeds safe display limit');
     if (isRefresh && loadedScrapedAt && data.scraped_at === loadedScrapedAt) return;
-    loadedScrapedAt = data.scraped_at || null;
-    renderModelsTable(data, Boolean(isRefresh));
-    await loadExtras();
+    renderModelsTable(data, Boolean(loadedScrapedAt));
+    loadedScrapedAt = data.scraped_at;
+    el('retry').hidden = true;
+    loadExtras();
   } catch (e) {
+    el('results').textContent = loadedScrapedAt ? 'Refresh failed. Showing previous data.' : 'Unable to load models.';
+    el('retry').hidden = false;
     console.error('Could not load data/models.json:', e);
   }
 }
@@ -1191,6 +1225,11 @@ function scheduleAutoRefresh() {
 }
 
 function resetAllFilterInputs() {
+  watching = false;
+  el('watch').setAttribute('aria-pressed','false');
+  el('version').value = '';
+  el('creator-find').value = '';
+  el('creator-find').oninput({target:el('creator-find')});
   if (q) q.value = '';
   if (fromI) fromI.value = '';
   cmpActive = false;
@@ -1208,8 +1247,144 @@ function resetAllFilterInputs() {
   });
 }
 
-loadModels().then(function () {
-  if (location.hash) applyHashState();
-  else { resetAllFilterInputs(); applyFilter(); }
-  scheduleAutoRefresh();
+const saved = new Set();
+try {
+  JSON.parse(localStorage.getItem('mc-watch') || '[]').forEach(slug => saved.add(slug));
+} catch {}
+let drawerSlug = '', trigger;
+const scenarioFields = () => el('scenario').querySelectorAll('input,select');
+const money = n => n == null ? '—' : '$' + n.toFixed(2);
+const modelButton = m => '<button class="name-btn" data-detail-slug="'+esc(m.slug)+'">'+esc(m.name)+'</button>';
+function monthly(m) {
+  const v = m.v;
+  if (v[4] == null || v[5] == null || el('access').value !== 'API') return null;
+  const hit = el('hits').valueAsNumber / 100;
+  const input = +el('inputs').value, output = +el('outputs').value;
+  if (v[22] && input + output > v[22]) return null;
+  return (input * ((1-hit)*v[4]+hit*(v[7] ?? v[4])) + output*v[5]) * 30 * +el('requests').value / 1e6;
+}
+function compareQuotes() {
+  el('providers').querySelectorAll('fieldset').forEach(group => {
+    const prices = [...group.querySelectorAll('input')];
+    const output = group.querySelector('output');
+    const invalid = prices.some(x => !x.validity.valid) ||
+      ['requests','inputs','outputs'].some(id => !el(id).value || !el(id).validity.valid);
+    const [fee,input,answer] = prices.map(x => +x.value);
+    const cost = fee + 30 * +el('requests').value * (input * +el('inputs').value + answer * +el('outputs').value) / 1e6;
+    output.textContent = invalid || !prices.some(x => x.value) ? '—' : money(cost) + '/month';
+  });
+}
+el('providers').innerHTML = ['A','B'].map(key => '<fieldset><legend>Quote '+key+'</legend>'+
+  ['Monthly fee','Input $/M','Output $/M'].map(label =>
+    '<label>'+label+' <input type="number" step="any" min="0" placeholder="0"></label>').join(' ') +
+  ' <output>—</output></fieldset>').join('');
+el('providers').oninput = compareQuotes;
+
+function renderGuide() {
+  compareQuotes();
+  const matrix = el('matrix'), picks = el('picks');
+  matrix.replaceChildren();
+  picks.replaceChildren();
+  if (!cmpActive && !el('guide').open) return;
+  const task = +el('task').value;
+  const api = el('access').value === 'API';
+  const w = +el('weight').value / 100;
+  const cap = el('budget').value === '' ? Infinity : +el('budget').value;
+  const media = el('media').value;
+  if (Array.from(scenarioFields()).some(x => !x.validity.valid ||
+    (x.type === 'number' && !['budget','baseline'].includes(x.id) && !x.value)) || !task) {
+    el('method').textContent = 'Check the highlighted values and fill in the workload.';
+    return;
+  }
+  el('method').textContent = (api ?
+    '30 days at listed API rates. Missing cache prices use regular input. Excludes cache writes and extra fees. Known context limits apply.' :
+    'Subscription availability, hardware and local costs are unknown. Budget applies only to API. Local requires confirmed open weights.') +
+    ' Rankings combine the selected metric and output speed as fractions of their best qualifying values. Set 100% to ignore speed.';
+  const eligible = matches.filter(m => m.v[task] != null && (w === 1 || m.v[19] != null)
+    && (!media || m.input_modalities?.[media]) && (el('access').value !== 'Local' || m.is_open_weights)
+    && (!api || (monthly(m) != null && monthly(m) <= cap)));
+  const max = i => Math.max(1,...eligible.map(m => m.v[i]));
+  const quality = max(task), speed = max(19);
+  const score = m => w*m.v[task]/quality + (1-w)*m.v[19]/speed;
+  const families = new Set();
+  const ranked = eligible.sort((a,b) => score(b)-score(a)).filter(m => {
+    const key = m.creator + '/' + m.name.split(' (')[0];
+    if (!el('variants').checked && families.has(key)) return false;
+    families.add(key);
+    return true;
+  });
+  const metric = el('task').selectedOptions[0].textContent;
+  el('method').textContent += ' '+eligible.length+' eligible from '+matches.length+' results.';
+  const options = [ranked[0]];
+  if (api) options.push(ranked.slice(1).sort((a,b) => monthly(a)-monthly(b))[0]);
+  options.push(ranked.filter(m => !options.includes(m)).sort((a,b) => b.v[task]-a.v[task])[0]);
+  picks.innerHTML = options.map((m,i) => !m ? '' : '<article><strong>'+
+    (i===0?'Best fit':api && i===1?'Lowest cost alternative':'Highest remaining metric')+'</strong><br>'+
+    modelButton(m)+'<br>'+esc(metric)+' '+esc(m.v[task])+' · '+esc(m.v[19] ?? '—')+' tok/s'+
+    (api?' · '+money(monthly(m))+'/mo':'')+'<br><button data-pick="'+esc(m.slug)+'">'+
+    (chosen.has(m.slug)?'Selected':'Select')+'</button></article>').join('') || 'No eligible models. Try relaxing the budget or filters.';
+  if (!cmpActive || matches.length > 4) return;
+  const fields = [
+    ['Model', modelButton], ['Monthly API',m => money(monthly(m))],
+    ['Annual API',m => monthly(m)==null?'—':money(monthly(m)*12)],
+    ['Monthly savings',m => monthly(m)==null || !el('baseline').value?'—':money(+el('baseline').value-monthly(m))],
+    ['Index version',m => m.composite.intelligence_index_version], ['Intelligence',m => m.v[8]], ['Tokens/s',m => m.v[19]], ['First answer (s)',m => m.v[21]],
+    ['Context',m => m.v[22]], ['Inputs',m => Object.keys(m.input_modalities || {}).filter(k => m.input_modalities[k]).join(', ')]
+  ];
+  matrix.innerHTML = '<table>'+fields.map(([name,fn],i) => '<tr><th scope="row">'+name+'</th>'+
+    matches.map(m => '<td>'+(i?esc(fn(m) ?? '—'):fn(m))+'</td>').join('')+'</tr>').join('')+'</table>';
+}
+el('picks').onclick = e => {
+  if (e.target.dataset.pick) { chosen.add(e.target.dataset.pick); applyFilter(); }
+};
+el('scenario').oninput = e => {
+  if (e.target.id === 'example') {
+    const values = [null,[20,20000,500],[50,8000,2000],[30,500,300]][e.target.selectedIndex];
+    if (values) ['requests','inputs','outputs'].forEach((id,i) => el(id).value = values[i]);
+  }
+  renderGuide();
+  updateHash();
+};
+el('guide').ontoggle = () => { if (allModels.length) { renderGuide(); updateHash(); } };
+el('creator-find').oninput = e => creatorCbs.forEach(cb => {
+  cb.parentElement.hidden = !cb.value.toLowerCase().includes(e.target.value.toLowerCase());
 });
+el('watch').onclick = () => {
+  watching = !watching;
+  el('watch').setAttribute('aria-pressed',String(watching));
+  cmpActive = false;
+  applyFilter();
+};
+el('version').onchange = applyFilter;
+async function copyLink() {
+  if (chosen.size > 15 || watching) {
+    el('notice').textContent = 'Watchlists are private. Share up to 15 selected models outside watchlist mode.';
+    return;
+  }
+  updateHash();
+  try {
+    await navigator.clipboard.writeText(location.href);
+    el('notice').textContent = 'Link copied';
+  } catch { el('notice').textContent = 'Copy the address from your browser.'; }
+}
+el('share').onclick = copyLink;
+el('retry').onclick = () => loadModels(false);
+loadModels().then(scheduleAutoRefresh);
+el('expand').onclick = () => {
+  const full = el('t').classList.toggle('expanded');
+  el('expand').setAttribute('aria-pressed',String(full));
+  el('expand').textContent = full ? 'Compact table' : 'Full table';
+};
+el('report').onclick = () => {
+  const lines = ['Model Compass · '+el('stamp').textContent,
+    'USD API estimates over 30 days, excluding additional fees. Missing cache rates use input price.',
+    el('requests').value+' requests/day · '+el('inputs').value+' input · '+el('outputs').value+' output · '+el('hits').value+'% cache'];
+  selectedOrVisibleRows().forEach(m => lines.push('',m.name+' ('+m.slug+')',
+    'Intelligence '+(m.v[8] ?? '—')+' · v'+m.composite.intelligence_index_version+
+    ' · '+(m.v[19] ?? '—')+' tokens/s · '+money(monthly(m))+'/mo',safeHref(m.aa_url)));
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain'}));
+  link.download = 'model-comparison.txt';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href),1000);
+};

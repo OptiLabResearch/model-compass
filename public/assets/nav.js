@@ -124,6 +124,7 @@
     'www.artificialanalysis.ai',
     'github.com',
     'www.github.com',
+    'huggingface.co', 'www.anthropic.com', 'www.moonshot.ai', 'blog.google', 'mistral.ai',
   ]);
 
   function safeUrl(value, fallback) {
@@ -135,6 +136,7 @@
     }
     try {
       const u = new URL(raw, location.origin);
+      if (u.username || u.password || u.pathname.startsWith("//")) return fb;
       if (u.protocol !== 'https:' && !(u.protocol === 'http:' && u.origin === location.origin)) return fb;
       if (u.origin === location.origin) return u.pathname + u.search + u.hash;
       if (!URL_HOST_ALLOWLIST.has(u.hostname)) return fb;

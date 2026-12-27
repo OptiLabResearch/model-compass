@@ -11,11 +11,12 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  issues: write
+  contents: read
 
 jobs:
   refresh:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -42,7 +43,7 @@ jobs:
         run: echo "date=$(date -u +%F)" >> "$GITHUB_OUTPUT"
 
       - name: Build public site models.json from rich dataset
-        run: python3 scripts/build_site_from_aa.py --as-of "${{ steps.refresh_date.outputs.date }}"
+        run: python3 scripts/build_site_from_aa.py --days 0 --as-of "${{ steps.refresh_date.outputs.date }}"
 
       - name: Refresh latest model release changelog
         run: python3 scripts/release_articles.py --refresh
@@ -88,10 +89,17 @@ jobs:
           git diff --staged --quiet || git commit -m "data: weekly refresh $(date -u +%Y-%m-%d)"
           git push
 
+  report_failure:
+    needs: refresh
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      issues: write
+    steps:
       # The 2026-07-11 refresh failed silently and went unnoticed for a week.
       # Make a broken refresh impossible to miss.
       - name: Open an issue if the refresh failed
-        if: failure()
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |

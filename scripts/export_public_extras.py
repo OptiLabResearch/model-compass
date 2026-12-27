@@ -11,6 +11,7 @@ Keeps `public/` fast, machine-readable, and strictly static:
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import csv
 import json
 import sys
@@ -49,8 +50,8 @@ MODELS_SCHEMA = {
                     "creator": {"type": ["string", "null"]},
                     "released": {"type": ["string", "null"]},
                     "aa_url": {"type": "string"},
-                    "is_open_weights": {"type": "boolean"},
-                    "is_reasoning": {"type": "boolean"},
+                    "is_open_weights": {"type": ["boolean", "null"]},
+                    "is_reasoning": {"type": ["boolean", "null"]},
                     "context_tokens": {"type": ["number", "null"]},
                     "pricing_per_m_tokens": {
                         "type": "object",
@@ -99,8 +100,8 @@ def build_summary(models_payload: dict, limit: int = 120) -> dict:
             "name": m.get("name"),
             "creator": m.get("creator"),
             "released": m.get("released"),
-            "open_weights": bool(m.get("is_open_weights")),
-            "reasoning": bool(m.get("is_reasoning")),
+            "open_weights": m.get("is_open_weights"),
+            "reasoning": m.get("is_reasoning"),
             "context_tokens": m.get("context_tokens"),
             "modalities": [k for k in ("text", "image", "audio", "video") if im.get(k)],
             "intel": c.get("intelligence_index_v4_1"),
@@ -145,15 +146,21 @@ def build_history_trends(history_dir: Path, *, max_dates: int = 30) -> dict:
                         continue
                     intel_s = row.get("intelligence") or ""
                     blend_s = row.get("blend_3to1_$/M") or ""
-                    intel = round(float(intel_s), 2) if intel_s and intel_s not in {"—", "-"} else None
-                    blend = round(float(blend_s), 3) if blend_s and blend_s not in {"—", "-"} else None
+                    try:
+                        intel = round(float(intel_s), 2) if intel_s and intel_s not in {"—", "-"} else None
+                        blend = round(float(blend_s), 3) if blend_s and blend_s not in {"—", "-"} else None
+                    except ValueError:
+                        print(f"Skipping invalid numeric row in {path.name} at line {reader.line_num}", file=sys.stderr)
+                        continue
                     if intel is None and blend is None:
                         continue
                     entry = series.setdefault(slug, {"i": [None] * len(dates), "b": [None] * len(dates)})
+                    if row.get("index_version"):
+                        entry.setdefault("versions", [None] * len(dates))[idx] = row["index_version"]
                     entry["i"][idx] = intel
                     entry["b"][idx] = blend
-        except (OSError, ValueError):
-            continue
+        except OSError as exc:
+            raise RuntimeError(f"Unable to read history {path.name}") from exc
     # Only keep models with >= 2 non-null points to stay compact
     compact = {
         slug: val for slug, val in series.items()
@@ -177,6 +184,9 @@ def main(argv=None) -> int:
         print(f"ERROR: invalid models.json at {args.models_json}", file=sys.stderr)
         return 1
 
+    rich_payload = read_json(args.rich_json)
+    if not isinstance(rich_payload, dict) or rich_payload.get("generated_at") != models_payload["scraped_at"]:
+        raise ValueError("Missing or inconsistent rich snapshot")
     summary = build_summary(models_payload, limit=max(1, args.summary_limit))
     atomic_write_json(args.out_dir / "latest-summary.json", summary)
     atomic_write_json(args.out_dir / "schema" / "models.schema.json", MODELS_SCHEMA)
@@ -184,11 +194,13 @@ def main(argv=None) -> int:
     trends = build_history_trends(args.history_dir)
     atomic_write_json(args.out_dir / "history-trends.json", trends)
 
-    rich_payload = read_json(args.rich_json)
-    if isinstance(rich_payload, dict):
-        alerts = build_alerts(rich_payload, delta_data=_latest_delta(args.history_dir / "rich"))
+    delta = _latest_delta(args.history_dir / "rich")
+    if delta and delta.get("generated_at") != rich_payload["generated_at"]:
+        delta = None
+    alerts = build_alerts(rich_payload, delta_data=delta, now=datetime.fromisoformat(models_payload["scraped_at"]))
+    if args.out_dir.resolve() == PUBLIC_DATA.resolve():
         atomic_write_json(REPO_ROOT / "data" / "alerts.json", alerts)
-        atomic_write_json(args.out_dir / "alerts.json", alerts)
+    atomic_write_json(args.out_dir / "alerts.json", alerts)
 
     print(
         f"Exported extras: summary={summary['count']} models, "

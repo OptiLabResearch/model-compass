@@ -28,6 +28,34 @@ class PublicBuildTests(unittest.TestCase):
         cls.builder = load_builder()
         cls.rich = json.loads(RICH_PATH.read_text(encoding="utf-8"))
 
+    def test_alert_contract(self):
+        from aa.history import diff_snapshots
+        from aa.alerts import build_alerts
+
+        def snapshot(price):
+            return {"models": [{"slug": "fixture", "pricing": {"input": price}}]}
+
+        for value, expected in ((0.81, 0), (0.8, 1), (0.5, 1), (0, 1), (None, 0)):
+            delta = diff_snapshots(snapshot(1), snapshot(value))
+            alerts = build_alerts({"models": []}, delta_data=delta)
+            self.assertEqual(alerts["summary"]["price_drop_count"], expected)
+
+    def test_full_catalog(self):
+        workflow = (REPO / ".github/workflows/refresh.yml").read_text()
+        self.assertIn("build_site_from_aa.py --days 0", workflow)
+        models = self.rich["models"]
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "models.json"
+            output.write_bytes((REPO / "public/data/models.json").read_bytes())
+            from unittest.mock import patch
+            with patch("sys.argv", [str(BUILDER_PATH), "--days", "0", "--output", str(output)]):
+                self.assertEqual(self.builder.main(), 0)
+            rows = {m["slug"]: m for m in json.loads(output.read_text())["models"]}
+            self.assertEqual(len(rows), len(models))
+            for model in models:
+                for key in ("is_reasoning", "is_open_weights"):
+                    self.assertEqual(model.get(key), rows[model["slug"]][key])
+
     def test_selection_is_stable_for_an_explicit_as_of_date(self):
         records = self.rich["models"]
         first = self.builder.select_models(records, 183, date(2026, 8, 23))

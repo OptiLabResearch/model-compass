@@ -24,7 +24,7 @@ def _material_change(field: str, before, after) -> bool:
 
 def _record(model: dict) -> dict:
     fields = {field: _value(model, field) for field in TRACKED_FIELDS}
-    fields.update({"price_input": _value(model, "pricing.input"), "price_output": _value(model, "pricing.output"), "speed_tps": _value(model, "performance.median_output_speed_tps")})
+    fields.update({"price_input": _value(model, "pricing.input"), "price_blended_3_1": _value(model, "pricing.blended_3_1"), "price_output": _value(model, "pricing.output"), "speed_tps": _value(model, "performance.median_output_speed_tps")})
     return {"slug": model.get("slug"), "name": model.get("name"), "fields": fields}
 
 
@@ -37,7 +37,7 @@ def diff_snapshots(previous: dict | None, current: dict, *, generated_at: str | 
     added, removed, changed = sorted(set(new) - set(old)), sorted(set(old) - set(new)), []
     for slug in sorted(set(old) & set(new)):
         before, after = _record(old[slug]), _record(new[slug]); changes = {}
-        for field in (*TRACKED_FIELDS, "price_input", "price_output", "speed_tps"):
+        for field in (*TRACKED_FIELDS, "price_input", "price_output", "price_blended_3_1", "speed_tps"):
             b, a = before["fields"].get(field), after["fields"].get(field)
             if _material_change(field, b, a): changes[field] = {"before": b, "after": a}
         if changes: changed.append({"slug": slug, "name": after["name"], "changes": changes})

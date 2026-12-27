@@ -111,7 +111,10 @@ def _hf_lookup(model_name: str, creator: str | None) -> tuple[str, str] | None:
     req = urllib.request.Request(url, headers={"User-Agent": "ModelCompass/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=8) as resp:
-            items = json.loads(resp.read().decode("utf-8"))
+            payload = resp.read(1048577)
+            if len(payload) > 1048576:
+                return None
+            items = json.loads(payload.decode("utf-8"))
     except (urllib.error.URLError, TimeoutError, ValueError, OSError):
         return None
     if not isinstance(items, list) or not items:

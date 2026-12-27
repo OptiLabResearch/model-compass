@@ -111,8 +111,8 @@ def build_alerts(
         for ch in delta_data.get("changed") or []:
             slug = ch.get("slug")
             changes = ch.get("changes") or {}
-            for field in ("pricing.input", "pricing.output", "pricing.blended_3_1"):
-                info = changes.get(field)
+            for field, key in (("pricing.input", "price_input"), ("pricing.output", "price_output"), ("pricing.blended_3_1", "price_blended_3_1")):
+                info = changes.get(key, changes.get(field))
                 if not isinstance(info, dict):
                     continue
                 old, new = info.get("before"), info.get("after")
@@ -137,6 +137,8 @@ def build_alerts(
         "version": 1,
         "generated_at": ref.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source_generated_at": models_data.get("generated_at"),
+        "previous_generated_at": (delta_data or {}).get("previous_generated_at"),
+        "delta_available": delta_data is not None,
         "summary": {
             "pareto_intel_cpt_count": len(pareto_intel_cpt),
             "pareto_tb41_cpt_count": len(pareto_tb41_cpt),

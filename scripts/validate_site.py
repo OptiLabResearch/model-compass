@@ -251,6 +251,35 @@ def validate_history_csv():
     return errors
 
 
+def validate_extras():
+    def read(name):
+        return json.loads((PUBLIC_DIR / "data" / name).read_text(encoding="utf-8"))
+
+    catalog = read("models.json")
+    slugs = {m["slug"] for m in catalog["models"]}
+    summary = read("latest-summary.json")
+    alerts = read("alerts.json")
+    history = read("history-trends.json")
+    releases = read("changelog.json")
+    errors = []
+    if any(t != catalog["scraped_at"] for t in (
+        summary["generated_at"], alerts["source_generated_at"], releases["generated_at"]
+    )):
+        errors.append("Public extras have inconsistent snapshot timestamps")
+    if summary["total_catalog_models"] != len(slugs) or summary["count"] != len(summary["models"]):
+        errors.append("Public summary count mismatch")
+    if any(m["slug"] not in slugs for m in summary["models"] + releases["releases"]):
+        errors.append("Public summary or releases reference missing models")
+    dates = history["dates"]
+    if dates != sorted(set(dates)) or len(dates) > 30 or any(
+        len(series[key]) != len(dates) for series in history["series"].values() for key in ("i", "b")
+    ):
+        errors.append("Invalid trend dimensions")
+    if read("schema/models.schema.json")["properties"]["models"]["type"] != "array":
+        errors.append("Invalid catalog schema")
+    return errors
+
+
 def main():
     checks = (
         validate_public_tree,
@@ -259,6 +288,7 @@ def main():
         validate_headers,
         validate_fonts,
         validate_data,
+        validate_extras,
         validate_benchmarks_json,
         validate_history_csv,
     )

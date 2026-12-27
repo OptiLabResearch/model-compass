@@ -31,7 +31,7 @@ HEADER = [
     "intelligence", "coding", "agentic", "omniscience", "gpqa_%", "hle_%",
     "critpt_%", "non_halluc_%", "ifbench_%", "lcr_%", "tau2_%", "tau_banking_%",
     "gdpval_%", "terminalbench_hard_%", "terminalbench_v2_1_%", "scicode_%",
-    "mmmu_pro_%", "speed_tps", "ttft_s", "ttfa_s", "slug",
+    "mmmu_pro_%", "speed_tps", "ttft_s", "ttfa_s", "slug", "index_version",
 ]
 
 
@@ -49,9 +49,9 @@ def to_row(m):
     bench = m.get("benchmarks") or {}
     perf = m.get("performance") or {}
     return [
-        m.get("name"),
-        m.get("creator"),
-        m.get("released"),
+        fmt(m.get("name")),
+        fmt(m.get("creator")),
+        fmt(m.get("released")),
         fmt(pricing.get("input")),
         fmt(pricing.get("output")),
         fmt(pricing.get("blended_3_1")),
@@ -77,7 +77,8 @@ def to_row(m):
         # is time to first chunk of any kind, matching the All Models table.
         fmt(perf.get("ttft_seconds_total")),
         fmt(perf.get("ttft_seconds_answer")),
-        m.get("slug"),
+        fmt(m.get("slug")),
+        fmt(composite.get("intelligence_index_version")),
     ]
 
 

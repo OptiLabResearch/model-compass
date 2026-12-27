@@ -1,0 +1,61 @@
+// Optional local browser integration using an existing Playwright installation.
+const { chromium } = require('playwright-core');
+const assert = require('node:assert/strict');
+(async () => {
+  const browser = await chromium.launch();
+  try {
+    const p = await browser.newPage();
+    p.setDefaultTimeout(4000);
+    const errors = [];
+    p.on('pageerror', e => errors.push(e.message));
+    p.on('console', m => { if (m.type() === 'error') console.error(m.text()); });
+    await p.goto(process.env.COMPASS_URL || 'http://127.0.0.1:8000/');
+    await p.waitForSelector('#t tbody tr');
+    console.log(await p.evaluate(() => [document.querySelectorAll('*').length, matches.length]));
+    await p.click('[data-preset=cheapest]');
+    assert(await p.evaluate(() => matches.every((m,i) => !i || m.v[6]>=matches[i-1].v[6])));
+    await p.click('#reset');
+    await p.fill('#q','OpenAI');
+    await p.click('#check-all');
+    assert(await p.evaluate(() => chosen.size === matches.length && chosen.size < allModels.length));
+    await p.click('#cmp-clear');
+    await p.click('#reset');
+    await p.click('#guide summary');
+    await p.waitForSelector('#picks article');
+    await p.click('#picks button[data-pick]');
+    await p.locator('#picks button[data-pick]').nth(1).click();
+    await p.click('#cmp-go');
+    await p.reload();
+    await p.waitForSelector('#matrix td');
+    assert.equal(await p.locator('#t tbody tr').count(),2);
+    assert(await p.evaluate(() => {
+      renderModelsTable({models:allModels,scraped_at:loadedScrapedAt},true);
+      return matches.length===2 && chosen.size===2;
+    }));
+    const download = p.waitForEvent('download');
+    await p.click('#cmp-save-csv');
+    const csv = require('node:fs').readFileSync(await (await download).path(),'utf8');
+    assert.equal(csv.split('\r\n').length,3);
+    assert(csv.includes('Index version'));
+    assert(!/\dv5/.test(csv));
+    await p.click('#t .name-btn');
+    assert(await p.evaluate(() => detailDrawer.contains(document.activeElement)));
+    await p.keyboard.press('Escape');
+    await p.click('#cmp-clear');
+    await p.click('#pareto-toggle');
+    await p.waitForSelector('#pareto-canvas circle');
+    await p.setViewportSize({width:390,height:844});
+    await p.goto(process.env.COMPASS_URL || 'http://127.0.0.1:8000/');
+    await p.reload();
+    await p.waitForSelector('#t tbody tr');
+    assert(await p.evaluate(() => document.body.scrollWidth <= 390 && tbody.rows[0].cells[8].offsetWidth > 0));
+    console.log(await p.evaluate(() => [document.body.scrollWidth,tbody.rows[0].getBoundingClientRect().top,tbody.rows[0].innerText]));
+    await p.route('**/models.json', route => route.fulfill({status:503}));
+    await p.reload();
+    await p.waitForSelector('#retry');
+    await p.unroute('**/models.json');
+    await p.click('#retry');
+    await p.waitForSelector('#t tbody tr');
+    assert.deepEqual(errors,[]);
+  } finally { await browser.close(); }
+})();
