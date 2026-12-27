@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T03:42:33Z",
+  "generated_at": "2026-12-27T22:43:48Z",
   "intelligence_index_version": "5.1",
   "total_catalog_models": 828,
   "count": 120,
@@ -173,7 +173,7 @@
       "cache_hit": 1,
       "cost_per_task": null,
       "speed_tps": 79,
-      "ttft_s": 62.94,
+      "ttft_s": 65.63,
       "aa_url": "https://artificialanalysis.ai/models/claude-fable-5"
     },
     {
@@ -320,7 +320,7 @@
       "cache_hit": 0.5,
       "cost_per_task": null,
       "speed_tps": 128,
-      "ttft_s": 49.39,
+      "ttft_s": 49.31,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol"
     },
     {
@@ -395,7 +395,7 @@
       "cache_hit": 0.5,
       "cost_per_task": null,
       "speed_tps": 134,
-      "ttft_s": 20.04,
+      "ttft_s": 20.86,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-xhigh"
     },
     {
@@ -494,7 +494,7 @@
       "cache_hit": 0.5,
       "cost_per_task": null,
       "speed_tps": 126,
-      "ttft_s": 8.57,
+      "ttft_s": 9.03,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-high"
     },
     {
@@ -520,8 +520,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 80,
-      "ttft_s": 30.89,
+      "speed_tps": 81,
+      "ttft_s": 29.54,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-8"
     },
     {
@@ -593,7 +593,7 @@
       "cache_hit": 0.2,
       "cost_per_task": 12.22,
       "speed_tps": 114,
-      "ttft_s": 363.82,
+      "ttft_s": 366.26,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5"
     },
     {
@@ -619,8 +619,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 71,
-      "ttft_s": 104.4,
+      "speed_tps": 74,
+      "ttft_s": 102.87,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra"
     },
     {
@@ -646,8 +646,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 72,
-      "ttft_s": 38.87,
+      "speed_tps": 74,
+      "ttft_s": 38.65,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5"
     },
     {
@@ -695,7 +695,7 @@
       "cache_hit": 0.2,
       "cost_per_task": 7.4,
       "speed_tps": 109,
-      "ttft_s": 90.15,
+      "ttft_s": 92.02,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh"
     },
     {
@@ -722,7 +722,7 @@
       "cache_hit": 0.3,
       "cost_per_task": null,
       "speed_tps": 92,
-      "ttft_s": 7.17,
+      "ttft_s": 7.1,
       "aa_url": "https://artificialanalysis.ai/models/grok-4-5"
     },
     {
@@ -820,8 +820,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 122,
-      "ttft_s": 4.84,
+      "speed_tps": 124,
+      "ttft_s": 4.83,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-medium"
     },
     {
@@ -848,7 +848,7 @@
       "cache_hit": 0.5,
       "cost_per_task": null,
       "speed_tps": 82,
-      "ttft_s": 19.27,
+      "ttft_s": 18.66,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-7"
     },
     {
@@ -899,7 +899,7 @@
       "cache_hit": 0.2,
       "cost_per_task": null,
       "speed_tps": 104,
-      "ttft_s": 133.77,
+      "ttft_s": 131.24,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5"
     },
     {
@@ -925,8 +925,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 76,
-      "ttft_s": 17.22,
+      "speed_tps": 79,
+      "ttft_s": 17.78,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-high"
     },
     {
@@ -949,8 +949,8 @@
       "blended": 4.0,
       "cache_hit": 0.1,
       "cost_per_task": 12.24,
-      "speed_tps": 147,
-      "ttft_s": 306.98,
+      "speed_tps": 148,
+      "ttft_s": 303.57,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
@@ -1001,7 +1001,7 @@
       "cache_hit": 0.2,
       "cost_per_task": null,
       "speed_tps": 78,
-      "ttft_s": 34.29,
+      "ttft_s": 34.57,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-xhigh"
     },
     {
@@ -1027,8 +1027,8 @@
       "blended": 5.62,
       "cache_hit": 0.25,
       "cost_per_task": null,
-      "speed_tps": 79,
-      "ttft_s": 92.61,
+      "speed_tps": 82,
+      "ttft_s": 89.87,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4"
     },
     {
@@ -1054,8 +1054,8 @@
       "blended": 0.45,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 117,
-      "ttft_s": 67.81,
+      "speed_tps": 118,
+      "ttft_s": 67.52,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna"
     },
     {
@@ -1203,8 +1203,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 74,
-      "ttft_s": 5.49,
+      "speed_tps": 76,
+      "ttft_s": 5.73,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-medium"
     },
     {
@@ -1256,8 +1256,8 @@
       "blended": 3.38,
       "cache_hit": 0.15,
       "cost_per_task": null,
-      "speed_tps": 139,
-      "ttft_s": 13.26,
+      "speed_tps": 137,
+      "ttft_s": 13.75,
       "aa_url": "https://artificialanalysis.ai/models/gemini-3-5-flash"
     },
     {
@@ -1307,8 +1307,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 123,
-      "ttft_s": 2.28,
+      "speed_tps": 126,
+      "ttft_s": 2.23,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-low"
     },
     {
@@ -1358,8 +1358,8 @@
       "blended": 0.45,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 105,
-      "ttft_s": 29.63,
+      "speed_tps": 104,
+      "ttft_s": 30.25,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-xhigh"
     },
     {
@@ -1385,8 +1385,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 73,
-      "ttft_s": 7.87,
+      "speed_tps": 74,
+      "ttft_s": 7.65,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-high"
     },
     {
@@ -1410,7 +1410,7 @@
       "cache_hit": 0.2,
       "cost_per_task": 4.17,
       "speed_tps": 119,
-      "ttft_s": 29.55,
+      "ttft_s": 29.98,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-high"
     },
     {
@@ -1484,8 +1484,8 @@
       "blended": 6.0,
       "cache_hit": 0.3,
       "cost_per_task": null,
-      "speed_tps": 59,
-      "ttft_s": 123.24,
+      "speed_tps": 58,
+      "ttft_s": 126.42,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-4-6-adaptive"
     },
     {
@@ -1589,7 +1589,7 @@
       "cache_hit": 0.02,
       "cost_per_task": null,
       "speed_tps": 101,
-      "ttft_s": 10,
+      "ttft_s": 10.45,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-high"
     },
     {
@@ -1612,8 +1612,8 @@
       "blended": 4.0,
       "cache_hit": 0.1,
       "cost_per_task": 4.94,
-      "speed_tps": 149,
-      "ttft_s": 27.72,
+      "speed_tps": 150,
+      "ttft_s": 29.42,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh"
     },
     {
@@ -1638,8 +1638,8 @@
       "blended": 3.75,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 153,
-      "ttft_s": 2.66,
+      "speed_tps": 156,
+      "ttft_s": 2.7,
       "aa_url": "https://artificialanalysis.ai/models/qwen3-7-max"
     },
     {
@@ -1690,7 +1690,7 @@
       "cache_hit": 0.2,
       "cost_per_task": null,
       "speed_tps": 72,
-      "ttft_s": 3.35,
+      "ttft_s": 3.27,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-medium"
     },
     {
@@ -1718,8 +1718,8 @@
       "blended": 3.38,
       "cache_hit": 0.15,
       "cost_per_task": null,
-      "speed_tps": 182,
-      "ttft_s": 8.55,
+      "speed_tps": 178,
+      "ttft_s": 8.85,
       "aa_url": "https://artificialanalysis.ai/models/gemini-3-5-flash-medium"
     },
     {
@@ -1743,7 +1743,7 @@
       "cache_hit": 0.2,
       "cost_per_task": 2.91,
       "speed_tps": 109,
-      "ttft_s": 12.81,
+      "ttft_s": 13.4,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
     },
     {
@@ -1770,8 +1770,8 @@
       "blended": 0.52,
       "cache_hit": 0.06,
       "cost_per_task": null,
-      "speed_tps": 108,
-      "ttft_s": 1.95,
+      "speed_tps": 131,
+      "ttft_s": 1.65,
       "aa_url": "https://artificialanalysis.ai/models/minimax-m3"
     },
     {
@@ -1823,8 +1823,8 @@
       "blended": 1.93,
       "cache_hit": 0.14,
       "cost_per_task": null,
-      "speed_tps": 101,
-      "ttft_s": 1.97,
+      "speed_tps": 88,
+      "ttft_s": 2.16,
       "aa_url": "https://artificialanalysis.ai/models/deepseek-v4-pro-0424"
     },
     {
@@ -1851,8 +1851,8 @@
       "blended": 1.71,
       "cache_hit": 0.16,
       "cost_per_task": null,
-      "speed_tps": 70,
-      "ttft_s": 6.08,
+      "speed_tps": 69,
+      "ttft_s": 6.11,
       "aa_url": "https://artificialanalysis.ai/models/kimi-k2-6"
     },
     {
@@ -1878,8 +1878,8 @@
       "blended": 10.0,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 54,
-      "ttft_s": 43.56,
+      "speed_tps": 53,
+      "ttft_s": 52.75,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-6-adaptive"
     },
     {
@@ -1929,8 +1929,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 70,
-      "ttft_s": 2.32,
+      "speed_tps": 72,
+      "ttft_s": 2.25,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-5-low"
     },
     {
@@ -2085,8 +2085,8 @@
       "blended": 4.81,
       "cache_hit": 0.17,
       "cost_per_task": null,
-      "speed_tps": 71,
-      "ttft_s": 69.47,
+      "speed_tps": 73,
+      "ttft_s": 72.26,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2"
     },
     {
@@ -2141,7 +2141,7 @@
       "cache_hit": 0.2,
       "cost_per_task": null,
       "speed_tps": 101,
-      "ttft_s": 0.88,
+      "ttft_s": 0.87,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-non-reasoning"
     },
     {
@@ -2167,8 +2167,8 @@
       "blended": 11.25,
       "cache_hit": 0.5,
       "cost_per_task": null,
-      "speed_tps": 124,
-      "ttft_s": 1.36,
+      "speed_tps": 126,
+      "ttft_s": 1.34,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-sol-non-reasoning"
     },
     {
@@ -2296,7 +2296,7 @@
       "cache_hit": 0.5,
       "cost_per_task": null,
       "speed_tps": 64,
-      "ttft_s": 25.42,
+      "ttft_s": 25.25,
       "aa_url": "https://artificialanalysis.ai/models/claude-opus-4-5-thinking"
     },
     {
@@ -2322,8 +2322,8 @@
       "blended": 4.5,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 72,
-      "ttft_s": 2.98,
+      "speed_tps": 74,
+      "ttft_s": 2.89,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-terra-low"
     },
     {
@@ -2398,8 +2398,8 @@
       "blended": 0.14,
       "cache_hit": 0.0235,
       "cost_per_task": null,
-      "speed_tps": 147,
-      "ttft_s": 1.65,
+      "speed_tps": 138,
+      "ttft_s": 1.66,
       "aa_url": "https://artificialanalysis.ai/models/deepseek-v4-flash-0420"
     },
     {
@@ -2424,8 +2424,8 @@
       "blended": 1.83,
       "cache_hit": 0.26,
       "cost_per_task": null,
-      "speed_tps": 88,
-      "ttft_s": 1.75,
+      "speed_tps": 92,
+      "ttft_s": 1.76,
       "aa_url": "https://artificialanalysis.ai/models/glm-5-1"
     },
     {
@@ -2478,8 +2478,8 @@
       "blended": 4.81,
       "cache_hit": 0.17,
       "cost_per_task": null,
-      "speed_tps": 96,
-      "ttft_s": 49.01,
+      "speed_tps": 97,
+      "ttft_s": 51.01,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2-codex"
     },
     {
@@ -2531,8 +2531,8 @@
       "blended": 1.69,
       "cache_hit": 0.075,
       "cost_per_task": null,
-      "speed_tps": 175,
-      "ttft_s": 98.6,
+      "speed_tps": 182,
+      "ttft_s": 102.88,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-mini"
     },
     {
@@ -2634,8 +2634,8 @@
       "blended": 1.12,
       "cache_hit": 0.05,
       "cost_per_task": null,
-      "speed_tps": 49,
-      "ttft_s": 2.28,
+      "speed_tps": 48,
+      "ttft_s": 2.25,
       "aa_url": "https://artificialanalysis.ai/models/qwen3-6-plus"
     },
     {
@@ -2689,8 +2689,8 @@
       "blended": 1.55,
       "cache_hit": 0.2,
       "cost_per_task": null,
-      "speed_tps": 89,
-      "ttft_s": 1.67,
+      "speed_tps": 92,
+      "ttft_s": 1.58,
       "aa_url": "https://artificialanalysis.ai/models/glm-5"
     },
     {
@@ -2740,8 +2740,8 @@
       "blended": 5.62,
       "cache_hit": 0.25,
       "cost_per_task": null,
-      "speed_tps": 69,
-      "ttft_s": 2.87,
+      "speed_tps": 72,
+      "ttft_s": 2.71,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-low"
     },
     {
@@ -2869,8 +2869,8 @@
       "blended": 0.46,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 165,
-      "ttft_s": 74.66,
+      "speed_tps": 166,
+      "ttft_s": 72.48,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-4-nano"
     },
     {
@@ -2923,8 +2923,8 @@
       "blended": 1.1,
       "cache_hit": 0.33,
       "cost_per_task": null,
-      "speed_tps": 65,
-      "ttft_s": 2.48,
+      "speed_tps": 64,
+      "ttft_s": 2.51,
       "aa_url": "https://artificialanalysis.ai/models/kimi-k2-5"
     },
     {
@@ -2976,8 +2976,8 @@
       "blended": 0.45,
       "cache_hit": 0.02,
       "cost_per_task": null,
-      "speed_tps": 115,
-      "ttft_s": 2.89,
+      "speed_tps": 112,
+      "ttft_s": 2.92,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-6-luna-medium"
     },
     {
@@ -3000,8 +3000,8 @@
       "blended": 4.0,
       "cache_hit": 0.1,
       "cost_per_task": 1.98,
-      "speed_tps": 138,
-      "ttft_s": 13.27,
+      "speed_tps": 139,
+      "ttft_s": 12.98,
       "aa_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-high"
     },
     {
@@ -3027,8 +3027,8 @@
       "blended": 4.81,
       "cache_hit": 0.17,
       "cost_per_task": null,
-      "speed_tps": 65,
-      "ttft_s": 6.72,
+      "speed_tps": 68,
+      "ttft_s": 7.17,
       "aa_url": "https://artificialanalysis.ai/models/gpt-5-2-medium"
     },
     {

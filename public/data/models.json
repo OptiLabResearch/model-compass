@@ -1,7 +1,7 @@
 {
   "version": "5.1",
   "intelligence_index_version": "5.1",
-  "scraped_at": "2026-12-27T03:42:33Z",
+  "scraped_at": "2026-12-27T22:43:48Z",
   "as_of": "2026-12-27",
   "source_url": "https://artificialanalysis.ai/leaderboards/providers",
   "scrape_method": "AA pipeline via scripts/aa/orchestrate",
@@ -110,8 +110,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 79,
-        "ttft_seconds_total": 62.94,
-        "ttft_seconds_answer": 62.94,
+        "ttft_seconds_total": 65.63,
+        "ttft_seconds_answer": 65.63,
         "end_to_end_500tok": {
           "total": 167.86,
           "input": null,
@@ -135,7 +135,7 @@
         "safety_composite": 50.9,
         "throughput_tps": 79,
         "speed_tier": 1,
-        "latency_ttft_seconds": 62.94,
+        "latency_ttft_seconds": 65.63,
         "latency_tier": 0
       }
     },
@@ -242,8 +242,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 128,
-        "ttft_seconds_total": 49.39,
-        "ttft_seconds_answer": 49.39,
+        "ttft_seconds_total": 49.31,
+        "ttft_seconds_answer": 49.31,
         "end_to_end_500tok": {
           "total": 201.46,
           "input": null,
@@ -267,7 +267,7 @@
         "safety_composite": 30.2,
         "throughput_tps": 128,
         "speed_tier": 2,
-        "latency_ttft_seconds": 49.39,
+        "latency_ttft_seconds": 49.31,
         "latency_tier": 0
       }
     },
@@ -373,9 +373,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 80,
-        "ttft_seconds_total": 30.89,
-        "ttft_seconds_answer": 30.89,
+        "output_speed_tps": 81,
+        "ttft_seconds_total": 29.54,
+        "ttft_seconds_answer": 29.54,
         "end_to_end_500tok": {
           "total": 24.57,
           "input": null,
@@ -397,9 +397,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.6,
         "safety_composite": 60.7,
-        "throughput_tps": 80,
+        "throughput_tps": 81,
         "speed_tier": 1,
-        "latency_ttft_seconds": 30.89,
+        "latency_ttft_seconds": 29.54,
         "latency_tier": 0
       }
     },
@@ -505,9 +505,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 71,
-        "ttft_seconds_total": 104.4,
-        "ttft_seconds_answer": 104.4,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 102.87,
+        "ttft_seconds_answer": 102.87,
         "end_to_end_500tok": {
           "total": 142.75,
           "input": null,
@@ -529,9 +529,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 12.2,
         "safety_composite": 31.0,
-        "throughput_tps": 71,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 104.4,
+        "latency_ttft_seconds": 102.87,
         "latency_tier": 0
       }
     },
@@ -638,8 +638,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 92,
-        "ttft_seconds_total": 7.17,
-        "ttft_seconds_answer": 7.17,
+        "ttft_seconds_total": 7.1,
+        "ttft_seconds_answer": 7.1,
         "end_to_end_500tok": {
           "total": 19.39,
           "input": null,
@@ -663,7 +663,7 @@
         "safety_composite": 49.1,
         "throughput_tps": 92,
         "speed_tier": 1,
-        "latency_ttft_seconds": 7.17,
+        "latency_ttft_seconds": 7.1,
         "latency_tier": 1
       }
     },
@@ -770,8 +770,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 104,
-        "ttft_seconds_total": 133.77,
-        "ttft_seconds_answer": 133.77,
+        "ttft_seconds_total": 131.24,
+        "ttft_seconds_answer": 131.24,
         "end_to_end_500tok": {
           "total": 205.24,
           "input": null,
@@ -795,7 +795,7 @@
         "safety_composite": 59.1,
         "throughput_tps": 104,
         "speed_tier": 2,
-        "latency_ttft_seconds": 133.77,
+        "latency_ttft_seconds": 131.24,
         "latency_tier": 0
       }
     },
@@ -901,9 +901,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 117,
-        "ttft_seconds_total": 67.81,
-        "ttft_seconds_answer": 67.81,
+        "output_speed_tps": 118,
+        "ttft_seconds_total": 67.52,
+        "ttft_seconds_answer": 67.52,
         "end_to_end_500tok": {
           "total": 102.41,
           "input": null,
@@ -925,9 +925,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 113.9,
         "safety_composite": 26.5,
-        "throughput_tps": 117,
+        "throughput_tps": 118,
         "speed_tier": 2,
-        "latency_ttft_seconds": 67.81,
+        "latency_ttft_seconds": 67.52,
         "latency_tier": 0
       }
     },
@@ -1035,7 +1035,7 @@
       "performance": {
         "output_speed_tps": 91,
         "ttft_seconds_total": 1.87,
-        "ttft_seconds_answer": 19.76,
+        "ttft_seconds_answer": 19.3,
         "end_to_end_500tok": {
           "total": 14.41,
           "input": null,
@@ -1059,7 +1059,7 @@
         "safety_composite": 63.6,
         "throughput_tps": 91,
         "speed_tier": 1,
-        "latency_ttft_seconds": 19.76,
+        "latency_ttft_seconds": 19.3,
         "latency_tier": 1
       }
     },
@@ -1297,9 +1297,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 153,
-        "ttft_seconds_total": 2.66,
-        "ttft_seconds_answer": 15.74,
+        "output_speed_tps": 156,
+        "ttft_seconds_total": 2.7,
+        "ttft_seconds_answer": 15.92,
         "end_to_end_500tok": {
           "total": 17.43,
           "input": null,
@@ -1321,9 +1321,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 12.3,
         "safety_composite": 64.6,
-        "throughput_tps": 153,
+        "throughput_tps": 156,
         "speed_tier": 2,
-        "latency_ttft_seconds": 15.74,
+        "latency_ttft_seconds": 15.92,
         "latency_tier": 1
       }
     },
@@ -1429,9 +1429,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 108,
-        "ttft_seconds_total": 1.95,
-        "ttft_seconds_answer": 74.89,
+        "output_speed_tps": 131,
+        "ttft_seconds_total": 1.65,
+        "ttft_seconds_answer": 67.93,
         "end_to_end_500tok": {
           "total": 27.27,
           "input": null,
@@ -1453,9 +1453,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 85.5,
         "safety_composite": 68.2,
-        "throughput_tps": 108,
+        "throughput_tps": 131,
         "speed_tier": 2,
-        "latency_ttft_seconds": 74.89,
+        "latency_ttft_seconds": 67.93,
         "latency_tier": 0
       }
     },
@@ -2063,9 +2063,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 186,
-        "ttft_seconds_total": 10.46,
-        "ttft_seconds_answer": 10.46,
+        "output_speed_tps": 188,
+        "ttft_seconds_total": 10.38,
+        "ttft_seconds_answer": 10.38,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -2080,9 +2080,9 @@
       },
       "short_name": "Gemini 3.6 Flash (High)",
       "derived": {
-        "throughput_tps": 186,
+        "throughput_tps": 188,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.46,
+        "latency_ttft_seconds": 10.38,
         "latency_tier": 1
       }
     },
@@ -2178,9 +2178,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 334,
-        "ttft_seconds_total": 6.25,
-        "ttft_seconds_answer": 6.25,
+        "output_speed_tps": 333,
+        "ttft_seconds_total": 6.38,
+        "ttft_seconds_answer": 6.38,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -2195,9 +2195,9 @@
       },
       "short_name": "Muse Spark 1.1 (Xhigh)",
       "derived": {
-        "throughput_tps": 334,
+        "throughput_tps": 333,
         "speed_tier": 2,
-        "latency_ttft_seconds": 6.25,
+        "latency_ttft_seconds": 6.38,
         "latency_tier": 1
       }
     },
@@ -2294,8 +2294,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 51,
-        "ttft_seconds_total": 5.25,
-        "ttft_seconds_answer": 68.2,
+        "ttft_seconds_total": 5.01,
+        "ttft_seconds_answer": 69.22,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -2312,7 +2312,7 @@
       "derived": {
         "throughput_tps": 51,
         "speed_tier": 1,
-        "latency_ttft_seconds": 68.2,
+        "latency_ttft_seconds": 69.22,
         "latency_tier": 0
       }
     },
@@ -2408,9 +2408,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 178,
-        "ttft_seconds_total": 1.41,
-        "ttft_seconds_answer": 20.4,
+        "output_speed_tps": 172,
+        "ttft_seconds_total": 1.43,
+        "ttft_seconds_answer": 19.73,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -2425,10 +2425,10 @@
       },
       "short_name": "DeepSeek V4 Flash 0731 (Max)",
       "derived": {
-        "throughput_tps": 178,
+        "throughput_tps": 172,
         "speed_tier": 2,
-        "latency_ttft_seconds": 20.4,
-        "latency_tier": 0
+        "latency_ttft_seconds": 19.73,
+        "latency_tier": 1
       }
     },
     {
@@ -4081,8 +4081,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 134,
-        "ttft_seconds_total": 20.04,
-        "ttft_seconds_answer": 20.04,
+        "ttft_seconds_total": 20.86,
+        "ttft_seconds_answer": 20.86,
         "end_to_end_500tok": {
           "total": 49.71,
           "input": null,
@@ -4106,7 +4106,7 @@
         "safety_composite": 29.7,
         "throughput_tps": 134,
         "speed_tier": 2,
-        "latency_ttft_seconds": 20.04,
+        "latency_ttft_seconds": 20.86,
         "latency_tier": 0
       }
     },
@@ -4570,8 +4570,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 126,
-        "ttft_seconds_total": 8.57,
-        "ttft_seconds_answer": 8.57,
+        "ttft_seconds_total": 9.03,
+        "ttft_seconds_answer": 9.03,
         "end_to_end_500tok": {
           "total": 13.85,
           "input": null,
@@ -4595,7 +4595,7 @@
         "safety_composite": 29.5,
         "throughput_tps": 126,
         "speed_tier": 2,
-        "latency_ttft_seconds": 8.57,
+        "latency_ttft_seconds": 9.03,
         "latency_tier": 1
       }
     },
@@ -4930,8 +4930,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 114,
-        "ttft_seconds_total": 363.82,
-        "ttft_seconds_answer": 363.82,
+        "ttft_seconds_total": 366.26,
+        "ttft_seconds_answer": 366.26,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -4950,7 +4950,7 @@
         "value_intelligence_per_dollar_task": 4.5,
         "throughput_tps": 114,
         "speed_tier": 2,
-        "latency_ttft_seconds": 363.82,
+        "latency_ttft_seconds": 366.26,
         "latency_tier": 0
       }
     },
@@ -5056,9 +5056,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 72,
-        "ttft_seconds_total": 38.87,
-        "ttft_seconds_answer": 38.87,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 38.65,
+        "ttft_seconds_answer": 38.65,
         "end_to_end_500tok": {
           "total": 107.19,
           "input": null,
@@ -5080,9 +5080,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.9,
         "safety_composite": 30.3,
-        "throughput_tps": 72,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 38.87,
+        "latency_ttft_seconds": 38.65,
         "latency_tier": 0
       }
     },
@@ -5298,8 +5298,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 109,
-        "ttft_seconds_total": 90.15,
-        "ttft_seconds_answer": 90.15,
+        "ttft_seconds_total": 92.02,
+        "ttft_seconds_answer": 92.02,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -5318,7 +5318,7 @@
         "value_intelligence_per_dollar_task": 7.3,
         "throughput_tps": 109,
         "speed_tier": 2,
-        "latency_ttft_seconds": 90.15,
+        "latency_ttft_seconds": 92.02,
         "latency_tier": 0
       }
     },
@@ -5781,9 +5781,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 122,
-        "ttft_seconds_total": 4.84,
-        "ttft_seconds_answer": 4.84,
+        "output_speed_tps": 124,
+        "ttft_seconds_total": 4.83,
+        "ttft_seconds_answer": 4.83,
         "end_to_end_500tok": {
           "total": 11.96,
           "input": null,
@@ -5805,9 +5805,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.8,
         "safety_composite": 29.2,
-        "throughput_tps": 122,
+        "throughput_tps": 124,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.84,
+        "latency_ttft_seconds": 4.83,
         "latency_tier": 2
       }
     },
@@ -5914,8 +5914,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 82,
-        "ttft_seconds_total": 19.27,
-        "ttft_seconds_answer": 19.27,
+        "ttft_seconds_total": 18.66,
+        "ttft_seconds_answer": 18.66,
         "end_to_end_500tok": {
           "total": 28.5,
           "input": null,
@@ -5939,7 +5939,7 @@
         "safety_composite": 59.8,
         "throughput_tps": 82,
         "speed_tier": 1,
-        "latency_ttft_seconds": 19.27,
+        "latency_ttft_seconds": 18.66,
         "latency_tier": 1
       }
     },
@@ -6164,9 +6164,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 76,
-        "ttft_seconds_total": 17.22,
-        "ttft_seconds_answer": 17.22,
+        "output_speed_tps": 79,
+        "ttft_seconds_total": 17.78,
+        "ttft_seconds_answer": 17.78,
         "end_to_end_500tok": {
           "total": 30.98,
           "input": null,
@@ -6188,9 +6188,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.7,
         "safety_composite": 29.7,
-        "throughput_tps": 76,
+        "throughput_tps": 79,
         "speed_tier": 1,
-        "latency_ttft_seconds": 17.22,
+        "latency_ttft_seconds": 17.78,
         "latency_tier": 1
       }
     },
@@ -6286,9 +6286,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 147,
-        "ttft_seconds_total": 306.98,
-        "ttft_seconds_answer": 306.98,
+        "output_speed_tps": 148,
+        "ttft_seconds_total": 303.57,
+        "ttft_seconds_answer": 303.57,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -6305,9 +6305,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 13.0,
         "value_intelligence_per_dollar_task": 4.2,
-        "throughput_tps": 147,
+        "throughput_tps": 148,
         "speed_tier": 2,
-        "latency_ttft_seconds": 306.98,
+        "latency_ttft_seconds": 303.57,
         "latency_tier": 0
       }
     },
@@ -6533,8 +6533,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 78,
-        "ttft_seconds_total": 34.29,
-        "ttft_seconds_answer": 34.29,
+        "ttft_seconds_total": 34.57,
+        "ttft_seconds_answer": 34.57,
         "end_to_end_500tok": {
           "total": 31.06,
           "input": null,
@@ -6558,7 +6558,7 @@
         "safety_composite": 28.4,
         "throughput_tps": 78,
         "speed_tier": 1,
-        "latency_ttft_seconds": 34.29,
+        "latency_ttft_seconds": 34.57,
         "latency_tier": 0
       }
     },
@@ -6664,9 +6664,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 79,
-        "ttft_seconds_total": 92.61,
-        "ttft_seconds_answer": 92.61,
+        "output_speed_tps": 82,
+        "ttft_seconds_total": 89.87,
+        "ttft_seconds_answer": 89.87,
         "end_to_end_500tok": {
           "total": 118.17,
           "input": null,
@@ -6688,9 +6688,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 9.1,
         "safety_composite": 27.2,
-        "throughput_tps": 79,
+        "throughput_tps": 82,
         "speed_tier": 1,
-        "latency_ttft_seconds": 92.61,
+        "latency_ttft_seconds": 89.87,
         "latency_tier": 0
       }
     },
@@ -7272,9 +7272,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 74,
-        "ttft_seconds_total": 5.49,
-        "ttft_seconds_answer": 5.49,
+        "output_speed_tps": 76,
+        "ttft_seconds_total": 5.73,
+        "ttft_seconds_answer": 5.73,
         "end_to_end_500tok": {
           "total": 17.12,
           "input": null,
@@ -7296,9 +7296,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.5,
         "safety_composite": 28.6,
-        "throughput_tps": 74,
+        "throughput_tps": 76,
         "speed_tier": 1,
-        "latency_ttft_seconds": 5.49,
+        "latency_ttft_seconds": 5.73,
         "latency_tier": 1
       }
     },
@@ -7523,9 +7523,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 139,
-        "ttft_seconds_total": 13.26,
-        "ttft_seconds_answer": 13.26,
+        "output_speed_tps": 137,
+        "ttft_seconds_total": 13.75,
+        "ttft_seconds_answer": 13.75,
         "end_to_end_500tok": {
           "total": 28.9,
           "input": null,
@@ -7547,9 +7547,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 14.9,
         "safety_composite": 43.5,
-        "throughput_tps": 139,
+        "throughput_tps": 137,
         "speed_tier": 2,
-        "latency_ttft_seconds": 13.26,
+        "latency_ttft_seconds": 13.75,
         "latency_tier": 1
       }
     },
@@ -7774,9 +7774,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 123,
-        "ttft_seconds_total": 2.28,
-        "ttft_seconds_answer": 2.28,
+        "output_speed_tps": 126,
+        "ttft_seconds_total": 2.23,
+        "ttft_seconds_answer": 2.23,
         "end_to_end_500tok": {
           "total": 9.66,
           "input": null,
@@ -7798,9 +7798,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.4,
         "safety_composite": 27.6,
-        "throughput_tps": 123,
+        "throughput_tps": 126,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.28,
+        "latency_ttft_seconds": 2.23,
         "latency_tier": 2
       }
     },
@@ -8025,9 +8025,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 105,
-        "ttft_seconds_total": 29.63,
-        "ttft_seconds_answer": 29.63,
+        "output_speed_tps": 104,
+        "ttft_seconds_total": 30.25,
+        "ttft_seconds_answer": 30.25,
         "end_to_end_500tok": {
           "total": 27.81,
           "input": null,
@@ -8049,9 +8049,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 109.0,
         "safety_composite": 25.6,
-        "throughput_tps": 105,
+        "throughput_tps": 104,
         "speed_tier": 2,
-        "latency_ttft_seconds": 29.63,
+        "latency_ttft_seconds": 30.25,
         "latency_tier": 0
       }
     },
@@ -8157,9 +8157,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 73,
-        "ttft_seconds_total": 7.87,
-        "ttft_seconds_answer": 7.87,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 7.65,
+        "ttft_seconds_answer": 7.65,
         "end_to_end_500tok": {
           "total": 6.18,
           "input": null,
@@ -8181,9 +8181,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 10.9,
         "safety_composite": 27.4,
-        "throughput_tps": 73,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 7.87,
+        "latency_ttft_seconds": 7.65,
         "latency_tier": 1
       }
     },
@@ -8280,8 +8280,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 119,
-        "ttft_seconds_total": 29.55,
-        "ttft_seconds_answer": 29.55,
+        "ttft_seconds_total": 29.98,
+        "ttft_seconds_answer": 29.98,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -8300,7 +8300,7 @@
         "value_intelligence_per_dollar_task": 11.5,
         "throughput_tps": 119,
         "speed_tier": 2,
-        "latency_ttft_seconds": 29.55,
+        "latency_ttft_seconds": 29.98,
         "latency_tier": 0
       }
     },
@@ -8644,9 +8644,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 59,
-        "ttft_seconds_total": 123.24,
-        "ttft_seconds_answer": 123.24,
+        "output_speed_tps": 58,
+        "ttft_seconds_total": 126.42,
+        "ttft_seconds_answer": 126.42,
         "end_to_end_500tok": {
           "total": 112.37,
           "input": null,
@@ -8668,9 +8668,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.9,
         "safety_composite": 51.3,
-        "throughput_tps": 59,
+        "throughput_tps": 58,
         "speed_tier": 1,
-        "latency_ttft_seconds": 123.24,
+        "latency_ttft_seconds": 126.42,
         "latency_tier": 0
       }
     },
@@ -9009,8 +9009,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 101,
-        "ttft_seconds_total": 10,
-        "ttft_seconds_answer": 10,
+        "ttft_seconds_total": 10.45,
+        "ttft_seconds_answer": 10.45,
         "end_to_end_500tok": {
           "total": 6.79,
           "input": null,
@@ -9034,7 +9034,7 @@
         "safety_composite": 24.4,
         "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10,
+        "latency_ttft_seconds": 10.45,
         "latency_tier": 1
       }
     },
@@ -9130,9 +9130,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 149,
-        "ttft_seconds_total": 27.72,
-        "ttft_seconds_answer": 27.72,
+        "output_speed_tps": 150,
+        "ttft_seconds_total": 29.42,
+        "ttft_seconds_answer": 29.42,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -9149,9 +9149,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 11.5,
         "value_intelligence_per_dollar_task": 9.3,
-        "throughput_tps": 149,
+        "throughput_tps": 150,
         "speed_tier": 2,
-        "latency_ttft_seconds": 27.72,
+        "latency_ttft_seconds": 29.42,
         "latency_tier": 0
       }
     },
@@ -9377,8 +9377,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 72,
-        "ttft_seconds_total": 3.35,
-        "ttft_seconds_answer": 3.35,
+        "ttft_seconds_total": 3.27,
+        "ttft_seconds_answer": 3.27,
         "end_to_end_500tok": {
           "total": 5.47,
           "input": null,
@@ -9402,7 +9402,7 @@
         "safety_composite": 25.4,
         "throughput_tps": 72,
         "speed_tier": 1,
-        "latency_ttft_seconds": 3.35,
+        "latency_ttft_seconds": 3.27,
         "latency_tier": 2
       }
     },
@@ -9508,9 +9508,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 182,
-        "ttft_seconds_total": 8.55,
-        "ttft_seconds_answer": 8.55,
+        "output_speed_tps": 178,
+        "ttft_seconds_total": 8.85,
+        "ttft_seconds_answer": 8.85,
         "end_to_end_500tok": {
           "total": 19.7,
           "input": null,
@@ -9532,9 +9532,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 13.4,
         "safety_composite": 42.2,
-        "throughput_tps": 182,
+        "throughput_tps": 178,
         "speed_tier": 2,
-        "latency_ttft_seconds": 8.55,
+        "latency_ttft_seconds": 8.85,
         "latency_tier": 1
       }
     },
@@ -9631,8 +9631,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 109,
-        "ttft_seconds_total": 12.81,
-        "ttft_seconds_answer": 12.81,
+        "ttft_seconds_total": 13.4,
+        "ttft_seconds_answer": 13.4,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -9651,7 +9651,7 @@
         "value_intelligence_per_dollar_task": 15.5,
         "throughput_tps": 109,
         "speed_tier": 2,
-        "latency_ttft_seconds": 12.81,
+        "latency_ttft_seconds": 13.4,
         "latency_tier": 1
       }
     },
@@ -9889,9 +9889,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 101,
-        "ttft_seconds_total": 1.97,
-        "ttft_seconds_answer": 20.61,
+        "output_speed_tps": 88,
+        "ttft_seconds_total": 2.16,
+        "ttft_seconds_answer": 21.45,
         "end_to_end_500tok": {
           "total": 84.06,
           "input": null,
@@ -9913,9 +9913,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 22.9,
         "safety_composite": 21.3,
-        "throughput_tps": 101,
-        "speed_tier": 2,
-        "latency_ttft_seconds": 20.61,
+        "throughput_tps": 88,
+        "speed_tier": 1,
+        "latency_ttft_seconds": 21.45,
         "latency_tier": 0
       }
     },
@@ -10021,9 +10021,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 70,
-        "ttft_seconds_total": 6.08,
-        "ttft_seconds_answer": 36.04,
+        "output_speed_tps": 69,
+        "ttft_seconds_total": 6.11,
+        "ttft_seconds_answer": 39.35,
         "end_to_end_500tok": {
           "total": 118.14,
           "input": null,
@@ -10045,9 +10045,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 25.9,
         "safety_composite": 54.3,
-        "throughput_tps": 70,
+        "throughput_tps": 69,
         "speed_tier": 1,
-        "latency_ttft_seconds": 36.04,
+        "latency_ttft_seconds": 39.35,
         "latency_tier": 0
       }
     },
@@ -10153,9 +10153,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 54,
-        "ttft_seconds_total": 43.56,
-        "ttft_seconds_answer": 43.56,
+        "output_speed_tps": 53,
+        "ttft_seconds_total": 52.75,
+        "ttft_seconds_answer": 52.75,
         "end_to_end_500tok": {
           "total": 26.7,
           "input": null,
@@ -10177,9 +10177,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 4.4,
         "safety_composite": 40.9,
-        "throughput_tps": 54,
+        "throughput_tps": 53,
         "speed_tier": 1,
-        "latency_ttft_seconds": 43.56,
+        "latency_ttft_seconds": 52.75,
         "latency_tier": 0
       }
     },
@@ -10400,9 +10400,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 70,
-        "ttft_seconds_total": 2.32,
-        "ttft_seconds_answer": 2.32,
+        "output_speed_tps": 72,
+        "ttft_seconds_total": 2.25,
+        "ttft_seconds_answer": 2.25,
         "end_to_end_500tok": {
           "total": 9.66,
           "input": null,
@@ -10424,9 +10424,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 3.9,
         "safety_composite": 25.8,
-        "throughput_tps": 70,
+        "throughput_tps": 72,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.32,
+        "latency_ttft_seconds": 2.25,
         "latency_tier": 2
       }
     },
@@ -11024,9 +11024,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 71,
-        "ttft_seconds_total": 69.47,
-        "ttft_seconds_answer": 69.47,
+        "output_speed_tps": 73,
+        "ttft_seconds_total": 72.26,
+        "ttft_seconds_answer": 72.26,
         "end_to_end_500tok": {
           "total": 128.3,
           "input": null,
@@ -11048,9 +11048,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 8.8,
         "safety_composite": 28.9,
-        "throughput_tps": 71,
+        "throughput_tps": 73,
         "speed_tier": 1,
-        "latency_ttft_seconds": 69.47,
+        "latency_ttft_seconds": 72.26,
         "latency_tier": 0
       }
     },
@@ -11289,8 +11289,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 101,
-        "ttft_seconds_total": 0.88,
-        "ttft_seconds_answer": 0.88,
+        "ttft_seconds_total": 0.87,
+        "ttft_seconds_answer": 0.87,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -11309,7 +11309,7 @@
         "safety_composite": 46.7,
         "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.88,
+        "latency_ttft_seconds": 0.87,
         "latency_tier": 2
       }
     },
@@ -11415,9 +11415,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 124,
-        "ttft_seconds_total": 1.36,
-        "ttft_seconds_answer": 1.36,
+        "output_speed_tps": 126,
+        "ttft_seconds_total": 1.34,
+        "ttft_seconds_answer": 1.34,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -11434,9 +11434,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 3.7,
         "safety_composite": 21.9,
-        "throughput_tps": 124,
+        "throughput_tps": 126,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.36,
+        "latency_ttft_seconds": 1.34,
         "latency_tier": 2
       }
     },
@@ -12039,8 +12039,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 64,
-        "ttft_seconds_total": 25.42,
-        "ttft_seconds_answer": 25.42,
+        "ttft_seconds_total": 25.25,
+        "ttft_seconds_answer": 25.25,
         "end_to_end_500tok": {
           "total": 25.88,
           "input": null,
@@ -12064,7 +12064,7 @@
         "safety_composite": 40.3,
         "throughput_tps": 64,
         "speed_tier": 1,
-        "latency_ttft_seconds": 25.42,
+        "latency_ttft_seconds": 25.25,
         "latency_tier": 0
       }
     },
@@ -12170,9 +12170,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 72,
-        "ttft_seconds_total": 2.98,
-        "ttft_seconds_answer": 2.98,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 2.89,
+        "ttft_seconds_answer": 2.89,
         "end_to_end_500tok": {
           "total": 5.08,
           "input": null,
@@ -12194,9 +12194,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 9.0,
         "safety_composite": 23.4,
-        "throughput_tps": 72,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.98,
+        "latency_ttft_seconds": 2.89,
         "latency_tier": 2
       }
     },
@@ -12544,9 +12544,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 147,
-        "ttft_seconds_total": 1.65,
-        "ttft_seconds_answer": 4.21,
+        "output_speed_tps": 138,
+        "ttft_seconds_total": 1.66,
+        "ttft_seconds_answer": 5.9,
         "end_to_end_500tok": {
           "total": 61.24,
           "input": null,
@@ -12568,10 +12568,10 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 287.7,
         "safety_composite": 18.5,
-        "throughput_tps": 147,
+        "throughput_tps": 138,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.21,
-        "latency_tier": 2
+        "latency_ttft_seconds": 5.9,
+        "latency_tier": 1
       }
     },
     {
@@ -12676,9 +12676,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 88,
-        "ttft_seconds_total": 1.75,
-        "ttft_seconds_answer": 21.93,
+        "output_speed_tps": 92,
+        "ttft_seconds_total": 1.76,
+        "ttft_seconds_answer": 21.71,
         "end_to_end_500tok": {
           "total": 65.75,
           "input": null,
@@ -12700,9 +12700,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 21.9,
         "safety_composite": 58.7,
-        "throughput_tps": 88,
+        "throughput_tps": 92,
         "speed_tier": 1,
-        "latency_ttft_seconds": 21.93,
+        "latency_ttft_seconds": 21.71,
         "latency_tier": 0
       }
     },
@@ -12808,9 +12808,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 96,
-        "ttft_seconds_total": 49.01,
-        "ttft_seconds_answer": 49.01,
+        "output_speed_tps": 97,
+        "ttft_seconds_total": 51.01,
+        "ttft_seconds_answer": 51.01,
         "end_to_end_500tok": {
           "total": 61.78,
           "input": null,
@@ -12832,9 +12832,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 8.3,
         "safety_composite": 32.3,
-        "throughput_tps": 96,
+        "throughput_tps": 97,
         "speed_tier": 1,
-        "latency_ttft_seconds": 49.01,
+        "latency_ttft_seconds": 51.01,
         "latency_tier": 0
       }
     },
@@ -13072,9 +13072,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 175,
-        "ttft_seconds_total": 98.6,
-        "ttft_seconds_answer": 98.6,
+        "output_speed_tps": 182,
+        "ttft_seconds_total": 102.88,
+        "ttft_seconds_answer": 102.88,
         "end_to_end_500tok": {
           "total": 8.82,
           "input": null,
@@ -13096,9 +13096,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 23.7,
         "safety_composite": 22.0,
-        "throughput_tps": 175,
+        "throughput_tps": 182,
         "speed_tier": 2,
-        "latency_ttft_seconds": 98.6,
+        "latency_ttft_seconds": 102.88,
         "latency_tier": 0
       }
     },
@@ -13574,9 +13574,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 49,
-        "ttft_seconds_total": 2.28,
-        "ttft_seconds_answer": 40.11,
+        "output_speed_tps": 48,
+        "ttft_seconds_total": 2.25,
+        "ttft_seconds_answer": 40,
         "end_to_end_500tok": {
           "total": 117.77,
           "input": null,
@@ -13598,9 +13598,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 35.3,
         "safety_composite": 56.6,
-        "throughput_tps": 49,
+        "throughput_tps": 48,
         "speed_tier": 0,
-        "latency_ttft_seconds": 40.11,
+        "latency_ttft_seconds": 40,
         "latency_tier": 0
       }
     },
@@ -13829,9 +13829,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 89,
-        "ttft_seconds_total": 1.67,
-        "ttft_seconds_answer": 18.89,
+        "output_speed_tps": 92,
+        "ttft_seconds_total": 1.58,
+        "ttft_seconds_answer": 16.29,
         "end_to_end_500tok": {
           "total": 69.6,
           "input": null,
@@ -13853,9 +13853,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 25.5,
         "safety_composite": 55.4,
-        "throughput_tps": 89,
+        "throughput_tps": 92,
         "speed_tier": 1,
-        "latency_ttft_seconds": 18.89,
+        "latency_ttft_seconds": 16.29,
         "latency_tier": 1
       }
     },
@@ -14080,9 +14080,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 69,
-        "ttft_seconds_total": 2.87,
-        "ttft_seconds_answer": 2.87,
+        "output_speed_tps": 72,
+        "ttft_seconds_total": 2.71,
+        "ttft_seconds_answer": 2.71,
         "end_to_end_500tok": {
           "total": 6.25,
           "input": null,
@@ -14104,9 +14104,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.0,
         "safety_composite": 27.1,
-        "throughput_tps": 69,
+        "throughput_tps": 72,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.87,
+        "latency_ttft_seconds": 2.71,
         "latency_tier": 2
       }
     },
@@ -14572,9 +14572,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 165,
-        "ttft_seconds_total": 74.66,
-        "ttft_seconds_answer": 74.66,
+        "output_speed_tps": 166,
+        "ttft_seconds_total": 72.48,
+        "ttft_seconds_answer": 72.48,
         "end_to_end_500tok": {
           "total": 6.18,
           "input": null,
@@ -14596,9 +14596,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 83.1,
         "safety_composite": 30.9,
-        "throughput_tps": 165,
+        "throughput_tps": 166,
         "speed_tier": 2,
-        "latency_ttft_seconds": 74.66,
+        "latency_ttft_seconds": 72.48,
         "latency_tier": 0
       }
     },
@@ -14836,9 +14836,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 65,
-        "ttft_seconds_total": 2.48,
-        "ttft_seconds_answer": 77.81,
+        "output_speed_tps": 64,
+        "ttft_seconds_total": 2.51,
+        "ttft_seconds_answer": 83.62,
         "end_to_end_500tok": {
           "total": 70.79,
           "input": null,
@@ -14860,9 +14860,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 34.6,
         "safety_composite": 36.2,
-        "throughput_tps": 65,
+        "throughput_tps": 64,
         "speed_tier": 1,
-        "latency_ttft_seconds": 77.81,
+        "latency_ttft_seconds": 83.62,
         "latency_tier": 0
       }
     },
@@ -15090,9 +15090,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 115,
-        "ttft_seconds_total": 2.89,
-        "ttft_seconds_answer": 2.89,
+        "output_speed_tps": 112,
+        "ttft_seconds_total": 2.92,
+        "ttft_seconds_answer": 2.92,
         "end_to_end_500tok": {
           "total": 4.35,
           "input": null,
@@ -15114,9 +15114,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 84.6,
         "safety_composite": 21.8,
-        "throughput_tps": 115,
+        "throughput_tps": 112,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.89,
+        "latency_ttft_seconds": 2.92,
         "latency_tier": 2
       }
     },
@@ -15212,9 +15212,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 138,
-        "ttft_seconds_total": 13.27,
-        "ttft_seconds_answer": 13.27,
+        "output_speed_tps": 139,
+        "ttft_seconds_total": 12.98,
+        "ttft_seconds_answer": 12.98,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -15231,9 +15231,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 9.5,
         "value_intelligence_per_dollar_task": 19.2,
-        "throughput_tps": 138,
+        "throughput_tps": 139,
         "speed_tier": 2,
-        "latency_ttft_seconds": 13.27,
+        "latency_ttft_seconds": 12.98,
         "latency_tier": 1
       }
     },
@@ -15339,9 +15339,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 65,
-        "ttft_seconds_total": 6.72,
-        "ttft_seconds_answer": 6.72,
+        "output_speed_tps": 68,
+        "ttft_seconds_total": 7.17,
+        "ttft_seconds_answer": 7.17,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -15358,9 +15358,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.9,
         "safety_composite": 38.6,
-        "throughput_tps": 65,
+        "throughput_tps": 68,
         "speed_tier": 1,
-        "latency_ttft_seconds": 6.72,
+        "latency_ttft_seconds": 7.17,
         "latency_tier": 1
       }
     },
@@ -15705,8 +15705,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 55,
-        "ttft_seconds_total": 1.82,
-        "ttft_seconds_answer": 1.82,
+        "ttft_seconds_total": 1.76,
+        "ttft_seconds_answer": 1.76,
         "end_to_end_500tok": {
           "total": 15.5,
           "input": null,
@@ -15730,7 +15730,7 @@
         "safety_composite": 29.5,
         "throughput_tps": 55,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.82,
+        "latency_ttft_seconds": 1.76,
         "latency_tier": 2
       }
     },
@@ -15970,8 +15970,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 213,
-        "ttft_seconds_total": 6.48,
-        "ttft_seconds_answer": 6.48,
+        "ttft_seconds_total": 6.33,
+        "ttft_seconds_answer": 6.33,
         "end_to_end_500tok": {
           "total": 9.99,
           "input": null,
@@ -15995,7 +15995,7 @@
         "safety_composite": 19.9,
         "throughput_tps": 213,
         "speed_tier": 2,
-        "latency_ttft_seconds": 6.48,
+        "latency_ttft_seconds": 6.33,
         "latency_tier": 1
       }
     },
@@ -16101,9 +16101,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 85,
-        "ttft_seconds_total": 11.92,
-        "ttft_seconds_answer": 11.92,
+        "output_speed_tps": 84,
+        "ttft_seconds_total": 12.61,
+        "ttft_seconds_answer": 12.61,
         "end_to_end_500tok": {
           "total": 27.59,
           "input": null,
@@ -16125,9 +16125,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 24.1,
         "safety_composite": 60.0,
-        "throughput_tps": 85,
+        "throughput_tps": 84,
         "speed_tier": 1,
-        "latency_ttft_seconds": 11.92,
+        "latency_ttft_seconds": 12.61,
         "latency_tier": 1
       }
     },
@@ -16832,9 +16832,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 53,
-        "ttft_seconds_total": 8.28,
-        "ttft_seconds_answer": 39.83,
+        "output_speed_tps": 55,
+        "ttft_seconds_total": 7.95,
+        "ttft_seconds_answer": 40.32,
         "end_to_end_500tok": {
           "total": 106.34,
           "input": null,
@@ -16856,9 +16856,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 27.4,
         "safety_composite": 46.0,
-        "throughput_tps": 53,
+        "throughput_tps": 55,
         "speed_tier": 1,
-        "latency_ttft_seconds": 39.83,
+        "latency_ttft_seconds": 40.32,
         "latency_tier": 0
       }
     },
@@ -16964,9 +16964,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 121,
-        "ttft_seconds_total": 10.81,
-        "ttft_seconds_answer": 10.81,
+        "output_speed_tps": 131,
+        "ttft_seconds_total": 9.34,
+        "ttft_seconds_answer": 9.34,
         "end_to_end_500tok": {
           "total": 17.43,
           "input": null,
@@ -16988,9 +16988,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 23.7,
         "safety_composite": 64.6,
-        "throughput_tps": 121,
+        "throughput_tps": 131,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.81,
+        "latency_ttft_seconds": 9.34,
         "latency_tier": 1
       }
     },
@@ -17096,9 +17096,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 75,
-        "ttft_seconds_total": 29.18,
-        "ttft_seconds_answer": 29.18,
+        "output_speed_tps": 76,
+        "ttft_seconds_total": 35.41,
+        "ttft_seconds_answer": 35.41,
         "end_to_end_500tok": {
           "total": 63.12,
           "input": null,
@@ -17120,9 +17120,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 10.7,
         "safety_composite": 44.1,
-        "throughput_tps": 75,
+        "throughput_tps": 76,
         "speed_tier": 1,
-        "latency_ttft_seconds": 29.18,
+        "latency_ttft_seconds": 35.41,
         "latency_tier": 0
       }
     },
@@ -17708,7 +17708,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 82,
+        "output_speed_tps": 83,
         "ttft_seconds_total": 17.21,
         "ttft_seconds_answer": 17.21,
         "end_to_end_500tok": {
@@ -17732,7 +17732,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 6.1,
         "safety_composite": 46.4,
-        "throughput_tps": 82,
+        "throughput_tps": 83,
         "speed_tier": 1,
         "latency_ttft_seconds": 17.21,
         "latency_tier": 1
@@ -18082,9 +18082,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 124,
-        "ttft_seconds_total": 10.83,
-        "ttft_seconds_answer": 10.83,
+        "output_speed_tps": 127,
+        "ttft_seconds_total": 10.23,
+        "ttft_seconds_answer": 10.23,
         "end_to_end_500tok": {
           "total": 11.44,
           "input": null,
@@ -18106,9 +18106,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 10.5,
         "safety_composite": 30.0,
-        "throughput_tps": 124,
+        "throughput_tps": 127,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.83,
+        "latency_ttft_seconds": 10.23,
         "latency_tier": 1
       }
     },
@@ -18214,9 +18214,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 86,
-        "ttft_seconds_total": 8.65,
-        "ttft_seconds_answer": 8.65,
+        "output_speed_tps": 83,
+        "ttft_seconds_total": 9.24,
+        "ttft_seconds_answer": 9.24,
         "end_to_end_500tok": {
           "total": 18.24,
           "input": null,
@@ -18238,9 +18238,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 23.1,
         "safety_composite": 64.8,
-        "throughput_tps": 86,
+        "throughput_tps": 83,
         "speed_tier": 1,
-        "latency_ttft_seconds": 8.65,
+        "latency_ttft_seconds": 9.24,
         "latency_tier": 1
       }
     },
@@ -18716,9 +18716,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 78,
-        "ttft_seconds_total": 6.19,
-        "ttft_seconds_answer": 6.19,
+        "output_speed_tps": 77,
+        "ttft_seconds_total": 6.49,
+        "ttft_seconds_answer": 6.49,
         "end_to_end_500tok": {
           "total": 12.03,
           "input": null,
@@ -18740,9 +18740,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 22.7,
         "safety_composite": 64.6,
-        "throughput_tps": 78,
+        "throughput_tps": 77,
         "speed_tier": 1,
-        "latency_ttft_seconds": 6.19,
+        "latency_ttft_seconds": 6.49,
         "latency_tier": 1
       }
     },
@@ -18980,9 +18980,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 79,
-        "ttft_seconds_total": 1.51,
-        "ttft_seconds_answer": 1.51,
+        "output_speed_tps": 81,
+        "ttft_seconds_total": 1.48,
+        "ttft_seconds_answer": 1.48,
         "end_to_end_500tok": {
           "total": 9.06,
           "input": null,
@@ -19004,9 +19004,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 3.1,
         "safety_composite": 19.6,
-        "throughput_tps": 79,
+        "throughput_tps": 81,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.51,
+        "latency_ttft_seconds": 1.48,
         "latency_tier": 2
       }
     },
@@ -19112,9 +19112,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 77,
-        "ttft_seconds_total": 1.51,
-        "ttft_seconds_answer": 1.51,
+        "output_speed_tps": 82,
+        "ttft_seconds_total": 1.49,
+        "ttft_seconds_answer": 1.49,
         "end_to_end_500tok": {
           "total": 11.62,
           "input": null,
@@ -19136,9 +19136,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 17.9,
         "safety_composite": 36.3,
-        "throughput_tps": 77,
+        "throughput_tps": 82,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.51,
+        "latency_ttft_seconds": 1.49,
         "latency_tier": 2
       }
     },
@@ -19485,9 +19485,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 174,
-        "ttft_seconds_total": 2.53,
-        "ttft_seconds_answer": 2.53,
+        "output_speed_tps": 169,
+        "ttft_seconds_total": 2.37,
+        "ttft_seconds_answer": 2.37,
         "end_to_end_500tok": {
           "total": 3.95,
           "input": null,
@@ -19509,9 +19509,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 10.3,
         "safety_composite": 30.2,
-        "throughput_tps": 174,
+        "throughput_tps": 169,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.53,
+        "latency_ttft_seconds": 2.37,
         "latency_tier": 2
       }
     },
@@ -19618,8 +19618,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 108,
-        "ttft_seconds_total": 10.94,
-        "ttft_seconds_answer": 10.94,
+        "ttft_seconds_total": 12,
+        "ttft_seconds_answer": 12,
         "end_to_end_500tok": {
           "total": 10.47,
           "input": null,
@@ -19643,7 +19643,7 @@
         "safety_composite": 29.5,
         "throughput_tps": 108,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.94,
+        "latency_ttft_seconds": 12,
         "latency_tier": 1
       }
     },
@@ -19749,9 +19749,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 62,
-        "ttft_seconds_total": 1.12,
-        "ttft_seconds_answer": 1.12,
+        "output_speed_tps": 63,
+        "ttft_seconds_total": 1.09,
+        "ttft_seconds_answer": 1.09,
         "end_to_end_500tok": {
           "total": 12.49,
           "input": null,
@@ -19773,9 +19773,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 3.5,
         "safety_composite": 28.9,
-        "throughput_tps": 62,
+        "throughput_tps": 63,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.12,
+        "latency_ttft_seconds": 1.09,
         "latency_tier": 2
       }
     },
@@ -19881,9 +19881,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 93,
-        "ttft_seconds_total": 37.44,
-        "ttft_seconds_answer": 37.44,
+        "output_speed_tps": 96,
+        "ttft_seconds_total": 36.77,
+        "ttft_seconds_answer": 36.77,
         "end_to_end_500tok": {
           "total": 85.84,
           "input": null,
@@ -19905,9 +19905,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 10.1,
         "safety_composite": 24.7,
-        "throughput_tps": 93,
+        "throughput_tps": 96,
         "speed_tier": 1,
-        "latency_ttft_seconds": 37.44,
+        "latency_ttft_seconds": 36.77,
         "latency_tier": 0
       }
     },
@@ -20145,9 +20145,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 74,
-        "ttft_seconds_total": 6.24,
-        "ttft_seconds_answer": 6.24,
+        "output_speed_tps": 71,
+        "ttft_seconds_total": 6.26,
+        "ttft_seconds_answer": 6.26,
         "end_to_end_500tok": {
           "total": 16.46,
           "input": null,
@@ -20169,9 +20169,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 20.2,
         "safety_composite": 48.0,
-        "throughput_tps": 74,
+        "throughput_tps": 71,
         "speed_tier": 1,
-        "latency_ttft_seconds": 6.24,
+        "latency_ttft_seconds": 6.26,
         "latency_tier": 1
       }
     },
@@ -20518,9 +20518,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 49,
-        "ttft_seconds_total": 2.15,
-        "ttft_seconds_answer": 2.15,
+        "output_speed_tps": 50,
+        "ttft_seconds_total": 2.14,
+        "ttft_seconds_answer": 2.14,
         "end_to_end_500tok": {
           "total": 12.46,
           "input": null,
@@ -20542,9 +20542,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.7,
         "safety_composite": 37.7,
-        "throughput_tps": 49,
-        "speed_tier": 0,
-        "latency_ttft_seconds": 2.15,
+        "throughput_tps": 50,
+        "speed_tier": 1,
+        "latency_ttft_seconds": 2.14,
         "latency_tier": 2
       }
     },
@@ -20769,7 +20769,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 75,
+        "output_speed_tps": 76,
         "ttft_seconds_total": 1.25,
         "ttft_seconds_answer": 1.25,
         "end_to_end_500tok": {
@@ -20793,7 +20793,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.5,
         "safety_composite": 17.2,
-        "throughput_tps": 75,
+        "throughput_tps": 76,
         "speed_tier": 1,
         "latency_ttft_seconds": 1.25,
         "latency_tier": 2
@@ -21020,9 +21020,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 21,
-        "ttft_seconds_total": 12.38,
-        "ttft_seconds_answer": 74.3,
+        "output_speed_tps": 22,
+        "ttft_seconds_total": 12.42,
+        "ttft_seconds_answer": 74.81,
         "end_to_end_500tok": {
           "total": 36.78,
           "input": null,
@@ -21044,9 +21044,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 41.2,
         "safety_composite": 25.5,
-        "throughput_tps": 21,
+        "throughput_tps": 22,
         "speed_tier": 0,
-        "latency_ttft_seconds": 74.3,
+        "latency_ttft_seconds": 74.81,
         "latency_tier": 0
       }
     },
@@ -21534,9 +21534,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 83,
-        "ttft_seconds_total": 2.71,
-        "ttft_seconds_answer": 21.87,
+        "output_speed_tps": 84,
+        "ttft_seconds_total": 2.66,
+        "ttft_seconds_answer": 21.9,
         "end_to_end_500tok": {
           "total": 27.76,
           "input": null,
@@ -21558,9 +21558,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 36.6,
         "safety_composite": 19.5,
-        "throughput_tps": 83,
+        "throughput_tps": 84,
         "speed_tier": 1,
-        "latency_ttft_seconds": 21.87,
+        "latency_ttft_seconds": 21.9,
         "latency_tier": 0
       }
     },
@@ -21917,9 +21917,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 57,
-        "ttft_seconds_total": 3.08,
-        "ttft_seconds_answer": 16.05,
+        "output_speed_tps": 54,
+        "ttft_seconds_total": 3.06,
+        "ttft_seconds_answer": 16.03,
         "end_to_end_500tok": {
           "total": 34.98,
           "input": null,
@@ -21941,9 +21941,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 64.7,
         "safety_composite": 20.1,
-        "throughput_tps": 57,
+        "throughput_tps": 54,
         "speed_tier": 1,
-        "latency_ttft_seconds": 16.05,
+        "latency_ttft_seconds": 16.03,
         "latency_tier": 1
       }
     },
@@ -22423,9 +22423,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 70,
-        "ttft_seconds_total": 15.91,
-        "ttft_seconds_answer": 15.91,
+        "output_speed_tps": 71,
+        "ttft_seconds_total": 15.45,
+        "ttft_seconds_answer": 15.45,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -22442,9 +22442,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.5,
         "safety_composite": 34.9,
-        "throughput_tps": 70,
+        "throughput_tps": 71,
         "speed_tier": 1,
-        "latency_ttft_seconds": 15.91,
+        "latency_ttft_seconds": 15.45,
         "latency_tier": 1
       }
     },
@@ -22550,9 +22550,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 97,
-        "ttft_seconds_total": 1.62,
-        "ttft_seconds_answer": 1.62,
+        "output_speed_tps": 96,
+        "ttft_seconds_total": 1.63,
+        "ttft_seconds_answer": 1.63,
         "end_to_end_500tok": {
           "total": 3.35,
           "input": null,
@@ -22574,9 +22574,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 73.9,
         "safety_composite": 20.5,
-        "throughput_tps": 97,
+        "throughput_tps": 96,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.62,
+        "latency_ttft_seconds": 1.63,
         "latency_tier": 2
       }
     },
@@ -22928,9 +22928,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 141,
-        "ttft_seconds_total": 2.4,
-        "ttft_seconds_answer": 10.15,
+        "output_speed_tps": 145,
+        "ttft_seconds_total": 2.33,
+        "ttft_seconds_answer": 9.07,
         "end_to_end_500tok": {
           "total": 16.9,
           "input": null,
@@ -22952,9 +22952,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 30.6,
         "safety_composite": 29.9,
-        "throughput_tps": 141,
+        "throughput_tps": 145,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.15,
+        "latency_ttft_seconds": 9.07,
         "latency_tier": 1
       }
     },
@@ -23191,9 +23191,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 76,
-        "ttft_seconds_total": 1.51,
-        "ttft_seconds_answer": 1.51,
+        "output_speed_tps": 80,
+        "ttft_seconds_total": 1.46,
+        "ttft_seconds_answer": 1.46,
         "end_to_end_500tok": {
           "total": 11.83,
           "input": null,
@@ -23215,9 +23215,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 20.9,
         "safety_composite": 46.6,
-        "throughput_tps": 76,
+        "throughput_tps": 80,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.51,
+        "latency_ttft_seconds": 1.46,
         "latency_tier": 2
       }
     },
@@ -23575,8 +23575,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 26,
-        "ttft_seconds_total": 3.37,
-        "ttft_seconds_answer": 25.96,
+        "ttft_seconds_total": 3.59,
+        "ttft_seconds_answer": 28.57,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -23595,7 +23595,7 @@
         "safety_composite": 23.6,
         "throughput_tps": 26,
         "speed_tier": 0,
-        "latency_ttft_seconds": 25.96,
+        "latency_ttft_seconds": 28.57,
         "latency_tier": 0
       }
     },
@@ -23692,8 +23692,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 107,
-        "ttft_seconds_total": 5.02,
-        "ttft_seconds_answer": 5.02,
+        "ttft_seconds_total": 5.13,
+        "ttft_seconds_answer": 5.13,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -23712,7 +23712,7 @@
         "value_intelligence_per_dollar_task": 27.6,
         "throughput_tps": 107,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.02,
+        "latency_ttft_seconds": 5.13,
         "latency_tier": 1
       }
     },
@@ -24072,9 +24072,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 87,
-        "ttft_seconds_total": 3.18,
-        "ttft_seconds_answer": 20,
+        "output_speed_tps": 92,
+        "ttft_seconds_total": 3.36,
+        "ttft_seconds_answer": 20.37,
         "end_to_end_500tok": {
           "total": 40.23,
           "input": null,
@@ -24096,10 +24096,10 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 37.2,
         "safety_composite": 42.7,
-        "throughput_tps": 87,
+        "throughput_tps": 92,
         "speed_tier": 1,
-        "latency_ttft_seconds": 20,
-        "latency_tier": 1
+        "latency_ttft_seconds": 20.37,
+        "latency_tier": 0
       }
     },
     {
@@ -24336,9 +24336,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 148,
-        "ttft_seconds_total": 1.44,
-        "ttft_seconds_answer": 1.44,
+        "output_speed_tps": 154,
+        "ttft_seconds_total": 1.46,
+        "ttft_seconds_answer": 1.46,
         "end_to_end_500tok": {
           "total": 9.73,
           "input": null,
@@ -24360,9 +24360,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 14.4,
         "safety_composite": 19.7,
-        "throughput_tps": 148,
+        "throughput_tps": 154,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.44,
+        "latency_ttft_seconds": 1.46,
         "latency_tier": 2
       }
     },
@@ -24832,9 +24832,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 262,
+        "output_speed_tps": 266,
         "ttft_seconds_total": 0.84,
-        "ttft_seconds_answer": 30.39,
+        "ttft_seconds_answer": 29.87,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -24851,9 +24851,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 59.6,
         "value_intelligence_per_dollar_task": 44.9,
-        "throughput_tps": 262,
+        "throughput_tps": 266,
         "speed_tier": 2,
-        "latency_ttft_seconds": 30.39,
+        "latency_ttft_seconds": 29.87,
         "latency_tier": 0
       }
     },
@@ -25465,8 +25465,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 155,
-        "ttft_seconds_total": 12.15,
-        "ttft_seconds_answer": 12.15,
+        "ttft_seconds_total": 12.68,
+        "ttft_seconds_answer": 12.68,
         "end_to_end_500tok": {
           "total": 6.45,
           "input": null,
@@ -25490,7 +25490,7 @@
         "safety_composite": 41.7,
         "throughput_tps": 155,
         "speed_tier": 2,
-        "latency_ttft_seconds": 12.15,
+        "latency_ttft_seconds": 12.68,
         "latency_tier": 1
       }
     },
@@ -25851,9 +25851,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 51,
-        "ttft_seconds_total": 7.16,
-        "ttft_seconds_answer": 7.16,
+        "output_speed_tps": 52,
+        "ttft_seconds_total": 7.32,
+        "ttft_seconds_answer": 7.32,
         "end_to_end_500tok": {
           "total": 11.93,
           "input": null,
@@ -25875,9 +25875,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 22.6,
         "safety_composite": 21.8,
-        "throughput_tps": 51,
+        "throughput_tps": 52,
         "speed_tier": 1,
-        "latency_ttft_seconds": 7.16,
+        "latency_ttft_seconds": 7.32,
         "latency_tier": 1
       }
     },
@@ -26238,9 +26238,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 154,
-        "ttft_seconds_total": 2.41,
-        "ttft_seconds_answer": 16.01,
+        "output_speed_tps": 159,
+        "ttft_seconds_total": 2.39,
+        "ttft_seconds_answer": 15.68,
         "end_to_end_500tok": {
           "total": 7.74,
           "input": null,
@@ -26262,9 +26262,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 68.8,
         "safety_composite": 21.7,
-        "throughput_tps": 154,
+        "throughput_tps": 159,
         "speed_tier": 2,
-        "latency_ttft_seconds": 16.01,
+        "latency_ttft_seconds": 15.68,
         "latency_tier": 1
       }
     },
@@ -26370,9 +26370,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 148,
-        "ttft_seconds_total": 4.67,
-        "ttft_seconds_answer": 4.67,
+        "output_speed_tps": 147,
+        "ttft_seconds_total": 4.28,
+        "ttft_seconds_answer": 4.28,
         "end_to_end_500tok": {
           "total": 7.47,
           "input": null,
@@ -26394,9 +26394,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 65.6,
         "safety_composite": 42.1,
-        "throughput_tps": 148,
+        "throughput_tps": 147,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.67,
+        "latency_ttft_seconds": 4.28,
         "latency_tier": 2
       }
     },
@@ -26636,8 +26636,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 186,
-        "ttft_seconds_total": 4.04,
-        "ttft_seconds_answer": 4.04,
+        "ttft_seconds_total": 4.58,
+        "ttft_seconds_answer": 4.58,
         "end_to_end_500tok": {
           "total": 9.59,
           "input": null,
@@ -26661,7 +26661,7 @@
         "safety_composite": 18.5,
         "throughput_tps": 186,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.04,
+        "latency_ttft_seconds": 4.58,
         "latency_tier": 2
       }
     },
@@ -26768,8 +26768,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 104,
-        "ttft_seconds_total": 24.98,
-        "ttft_seconds_answer": 24.98,
+        "ttft_seconds_total": 24.52,
+        "ttft_seconds_answer": 24.52,
         "end_to_end_500tok": {
           "total": 15.02,
           "input": null,
@@ -26793,7 +26793,7 @@
         "safety_composite": 56.2,
         "throughput_tps": 104,
         "speed_tier": 2,
-        "latency_ttft_seconds": 24.98,
+        "latency_ttft_seconds": 24.52,
         "latency_tier": 0
       }
     },
@@ -27018,9 +27018,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 183,
-        "ttft_seconds_total": 2.32,
-        "ttft_seconds_answer": 2.32,
+        "output_speed_tps": 185,
+        "ttft_seconds_total": 2.24,
+        "ttft_seconds_answer": 2.24,
         "end_to_end_500tok": {
           "total": 13.54,
           "input": null,
@@ -27042,9 +27042,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 24.5,
         "safety_composite": 43.0,
-        "throughput_tps": 183,
+        "throughput_tps": 185,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.32,
+        "latency_ttft_seconds": 2.24,
         "latency_tier": 2
       }
     },
@@ -27282,9 +27282,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 20,
-        "ttft_seconds_total": 12.16,
-        "ttft_seconds_answer": 12.16,
+        "output_speed_tps": 19,
+        "ttft_seconds_total": 12.25,
+        "ttft_seconds_answer": 12.25,
         "end_to_end_500tok": {
           "total": 11.18,
           "input": null,
@@ -27306,9 +27306,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 35.7,
         "safety_composite": 27.3,
-        "throughput_tps": 20,
+        "throughput_tps": 19,
         "speed_tier": 0,
-        "latency_ttft_seconds": 12.16,
+        "latency_ttft_seconds": 12.25,
         "latency_tier": 1
       }
     },
@@ -27415,8 +27415,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 86,
-        "ttft_seconds_total": 1.53,
-        "ttft_seconds_answer": 1.53,
+        "ttft_seconds_total": 1.43,
+        "ttft_seconds_answer": 1.43,
         "end_to_end_500tok": {
           "total": 13.11,
           "input": null,
@@ -27440,7 +27440,7 @@
         "safety_composite": 41.1,
         "throughput_tps": 86,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.53,
+        "latency_ttft_seconds": 1.43,
         "latency_tier": 2
       }
     },
@@ -27546,9 +27546,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 116,
-        "ttft_seconds_total": 3.7,
-        "ttft_seconds_answer": 14.36,
+        "output_speed_tps": 115,
+        "ttft_seconds_total": 3.71,
+        "ttft_seconds_answer": 14.74,
         "end_to_end_500tok": {
           "total": 17.58,
           "input": null,
@@ -27570,9 +27570,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 42.4,
         "safety_composite": 21.3,
-        "throughput_tps": 116,
+        "throughput_tps": 115,
         "speed_tier": 2,
-        "latency_ttft_seconds": 14.36,
+        "latency_ttft_seconds": 14.74,
         "latency_tier": 1
       }
     },
@@ -28047,9 +28047,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 54,
-        "ttft_seconds_total": 2.05,
-        "ttft_seconds_answer": 16.89,
+        "output_speed_tps": 53,
+        "ttft_seconds_total": 2.11,
+        "ttft_seconds_answer": 17.86,
         "end_to_end_500tok": {
           "total": 61.27,
           "input": null,
@@ -28071,9 +28071,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 29.9,
         "safety_composite": 14.5,
-        "throughput_tps": 54,
+        "throughput_tps": 53,
         "speed_tier": 1,
-        "latency_ttft_seconds": 16.89,
+        "latency_ttft_seconds": 17.86,
         "latency_tier": 1
       }
     },
@@ -28433,9 +28433,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 102,
+        "output_speed_tps": 101,
         "ttft_seconds_total": 1.29,
-        "ttft_seconds_answer": 7.79,
+        "ttft_seconds_answer": 8.14,
         "end_to_end_500tok": {
           "total": 35.02,
           "input": null,
@@ -28457,9 +28457,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 54.4,
         "safety_composite": 18.5,
-        "throughput_tps": 102,
+        "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 7.79,
+        "latency_ttft_seconds": 8.14,
         "latency_tier": 1
       }
     },
@@ -28805,9 +28805,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 140,
-        "ttft_seconds_total": 4.03,
-        "ttft_seconds_answer": 4.03,
+        "output_speed_tps": 141,
+        "ttft_seconds_total": 3.97,
+        "ttft_seconds_answer": 3.97,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -28824,9 +28824,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.0,
         "value_intelligence_per_dollar_task": 29.8,
-        "throughput_tps": 140,
+        "throughput_tps": 141,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.03,
+        "latency_ttft_seconds": 3.97,
         "latency_tier": 2
       }
     },
@@ -29303,8 +29303,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 78,
-        "ttft_seconds_total": 1.2,
-        "ttft_seconds_answer": 1.2,
+        "ttft_seconds_total": 1.18,
+        "ttft_seconds_answer": 1.18,
         "end_to_end_500tok": {
           "total": 5.92,
           "input": null,
@@ -29328,7 +29328,7 @@
         "safety_composite": 21.3,
         "throughput_tps": 78,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.2,
+        "latency_ttft_seconds": 1.18,
         "latency_tier": 2
       }
     },
@@ -29808,9 +29808,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 187,
-        "ttft_seconds_total": 1.16,
-        "ttft_seconds_answer": 1.16,
+        "output_speed_tps": 186,
+        "ttft_seconds_total": 1.17,
+        "ttft_seconds_answer": 1.17,
         "end_to_end_500tok": {
           "total": 3.82,
           "input": null,
@@ -29832,9 +29832,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 24.4,
         "safety_composite": 16.9,
-        "throughput_tps": 187,
+        "throughput_tps": 186,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.16,
+        "latency_ttft_seconds": 1.17,
         "latency_tier": 2
       }
     },
@@ -30062,9 +30062,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 76,
-        "ttft_seconds_total": 2.8,
-        "ttft_seconds_answer": 2.8,
+        "output_speed_tps": 77,
+        "ttft_seconds_total": 2.83,
+        "ttft_seconds_answer": 2.83,
         "end_to_end_500tok": {
           "total": 5.21,
           "input": null,
@@ -30086,9 +30086,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 28.9,
         "safety_composite": 15.4,
-        "throughput_tps": 76,
+        "throughput_tps": 77,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.8,
+        "latency_ttft_seconds": 2.83,
         "latency_tier": 2
       }
     },
@@ -30194,7 +30194,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 108,
+        "output_speed_tps": 109,
         "ttft_seconds_total": 1.17,
         "ttft_seconds_answer": 1.17,
         "end_to_end_500tok": {
@@ -30218,7 +30218,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 59.0,
         "safety_composite": 26.8,
-        "throughput_tps": 108,
+        "throughput_tps": 109,
         "speed_tier": 2,
         "latency_ttft_seconds": 1.17,
         "latency_tier": 2
@@ -30819,7 +30819,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 64,
+        "output_speed_tps": 67,
         "ttft_seconds_total": 1.24,
         "ttft_seconds_answer": 1.24,
         "end_to_end_500tok": {
@@ -30843,7 +30843,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.4,
         "safety_composite": 33.8,
-        "throughput_tps": 64,
+        "throughput_tps": 67,
         "speed_tier": 1,
         "latency_ttft_seconds": 1.24,
         "latency_tier": 2
@@ -30951,9 +30951,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 108,
-        "ttft_seconds_total": 3.8,
-        "ttft_seconds_answer": 21.79,
+        "output_speed_tps": 104,
+        "ttft_seconds_total": 3.81,
+        "ttft_seconds_answer": 22.04,
         "end_to_end_500tok": {
           "total": 13.95,
           "input": null,
@@ -30975,9 +30975,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 173.3,
         "safety_composite": 15.2,
-        "throughput_tps": 108,
+        "throughput_tps": 104,
         "speed_tier": 2,
-        "latency_ttft_seconds": 21.79,
+        "latency_ttft_seconds": 22.04,
         "latency_tier": 0
       }
     },
@@ -31325,8 +31325,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 124,
-        "ttft_seconds_total": 15.25,
-        "ttft_seconds_answer": 15.25,
+        "ttft_seconds_total": 15.62,
+        "ttft_seconds_answer": 15.62,
         "end_to_end_500tok": {
           "total": 22.95,
           "input": null,
@@ -31350,7 +31350,7 @@
         "safety_composite": 18.1,
         "throughput_tps": 124,
         "speed_tier": 2,
-        "latency_ttft_seconds": 15.25,
+        "latency_ttft_seconds": 15.62,
         "latency_tier": 1
       }
     },
@@ -31838,9 +31838,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 102,
-        "ttft_seconds_total": 3.81,
-        "ttft_seconds_answer": 22.69,
+        "output_speed_tps": 103,
+        "ttft_seconds_total": 3.86,
+        "ttft_seconds_answer": 23.82,
         "end_to_end_500tok": {
           "total": 13.65,
           "input": null,
@@ -31862,9 +31862,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 170.0,
         "safety_composite": 19.2,
-        "throughput_tps": 102,
+        "throughput_tps": 103,
         "speed_tier": 2,
-        "latency_ttft_seconds": 22.69,
+        "latency_ttft_seconds": 23.82,
         "latency_tier": 0
       }
     },
@@ -32216,9 +32216,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 130,
-        "ttft_seconds_total": 1.23,
-        "ttft_seconds_answer": 14.18,
+        "output_speed_tps": 132,
+        "ttft_seconds_total": 1.21,
+        "ttft_seconds_answer": 14.52,
         "end_to_end_500tok": {
           "total": 18.04,
           "input": null,
@@ -32240,9 +32240,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 56.5,
         "safety_composite": 18.0,
-        "throughput_tps": 130,
+        "throughput_tps": 132,
         "speed_tier": 2,
-        "latency_ttft_seconds": 14.18,
+        "latency_ttft_seconds": 14.52,
         "latency_tier": 1
       }
     },
@@ -32348,9 +32348,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 344,
-        "ttft_seconds_total": 5.23,
-        "ttft_seconds_answer": 5.23,
+        "output_speed_tps": 335,
+        "ttft_seconds_total": 5.19,
+        "ttft_seconds_answer": 5.19,
         "end_to_end_500tok": {
           "total": 3.94,
           "input": null,
@@ -32372,9 +32372,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 66.7,
         "safety_composite": 14.9,
-        "throughput_tps": 344,
+        "throughput_tps": 335,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.23,
+        "latency_ttft_seconds": 5.19,
         "latency_tier": 1
       }
     },
@@ -32480,9 +32480,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 136,
-        "ttft_seconds_total": 32.69,
-        "ttft_seconds_answer": 32.69,
+        "output_speed_tps": 137,
+        "ttft_seconds_total": 33.53,
+        "ttft_seconds_answer": 33.53,
         "end_to_end_500tok": {
           "total": 94.15,
           "input": null,
@@ -32504,9 +32504,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 36.7,
         "safety_composite": 37.7,
-        "throughput_tps": 136,
+        "throughput_tps": 137,
         "speed_tier": 2,
-        "latency_ttft_seconds": 32.69,
+        "latency_ttft_seconds": 33.53,
         "latency_tier": 0
       }
     },
@@ -32731,9 +32731,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 307,
-        "ttft_seconds_total": 4.03,
-        "ttft_seconds_answer": 4.03,
+        "output_speed_tps": 308,
+        "ttft_seconds_total": 4.07,
+        "ttft_seconds_answer": 4.07,
         "end_to_end_500tok": {
           "total": 7.75,
           "input": null,
@@ -32755,9 +32755,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 44.7,
         "safety_composite": 20.8,
-        "throughput_tps": 307,
+        "throughput_tps": 308,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.03,
+        "latency_ttft_seconds": 4.07,
         "latency_tier": 2
       }
     },
@@ -33246,7 +33246,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 70,
+        "output_speed_tps": 74,
         "ttft_seconds_total": 0.9,
         "ttft_seconds_answer": 0.9,
         "end_to_end_500tok": {
@@ -33270,7 +33270,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 15.9,
         "safety_composite": 25.5,
-        "throughput_tps": 70,
+        "throughput_tps": 74,
         "speed_tier": 1,
         "latency_ttft_seconds": 0.9,
         "latency_tier": 2
@@ -33623,9 +33623,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 39,
-        "ttft_seconds_total": 2.8,
-        "ttft_seconds_answer": 2.8,
+        "output_speed_tps": 38,
+        "ttft_seconds_total": 2.84,
+        "ttft_seconds_answer": 2.84,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -33642,9 +33642,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 77.1,
         "safety_composite": 14.1,
-        "throughput_tps": 39,
+        "throughput_tps": 38,
         "speed_tier": 0,
-        "latency_ttft_seconds": 2.8,
+        "latency_ttft_seconds": 2.84,
         "latency_tier": 2
       }
     },
@@ -34121,8 +34121,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 73,
-        "ttft_seconds_total": 3.98,
-        "ttft_seconds_answer": 3.98,
+        "ttft_seconds_total": 3.97,
+        "ttft_seconds_answer": 3.97,
         "end_to_end_500tok": {
           "total": 5.2,
           "input": null,
@@ -34146,7 +34146,7 @@
         "safety_composite": 13.9,
         "throughput_tps": 73,
         "speed_tier": 1,
-        "latency_ttft_seconds": 3.98,
+        "latency_ttft_seconds": 3.97,
         "latency_tier": 2
       }
     },
@@ -34758,9 +34758,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 91,
-        "ttft_seconds_total": 1.47,
-        "ttft_seconds_answer": 1.47,
+        "output_speed_tps": 90,
+        "ttft_seconds_total": 1.56,
+        "ttft_seconds_answer": 1.56,
         "end_to_end_500tok": {
           "total": 6.47,
           "input": null,
@@ -34782,9 +34782,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 11.9,
         "safety_composite": 54.5,
-        "throughput_tps": 91,
+        "throughput_tps": 90,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.47,
+        "latency_ttft_seconds": 1.56,
         "latency_tier": 2
       }
     },
@@ -34890,9 +34890,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 68,
-        "ttft_seconds_total": 7.03,
-        "ttft_seconds_answer": 40.32,
+        "output_speed_tps": 65,
+        "ttft_seconds_total": 7.02,
+        "ttft_seconds_answer": 44.17,
         "end_to_end_500tok": {
           "total": 15.38,
           "input": null,
@@ -34914,9 +34914,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 22.0,
         "safety_composite": 27.4,
-        "throughput_tps": 68,
+        "throughput_tps": 65,
         "speed_tier": 1,
-        "latency_ttft_seconds": 40.32,
+        "latency_ttft_seconds": 44.17,
         "latency_tier": 0
       }
     },
@@ -35272,9 +35272,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 112,
-        "ttft_seconds_total": 3.69,
-        "ttft_seconds_answer": 3.69,
+        "output_speed_tps": 109,
+        "ttft_seconds_total": 3.7,
+        "ttft_seconds_answer": 3.7,
         "end_to_end_500tok": {
           "total": 4.66,
           "input": null,
@@ -35296,9 +35296,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 33.9,
         "safety_composite": 14.2,
-        "throughput_tps": 112,
+        "throughput_tps": 109,
         "speed_tier": 2,
-        "latency_ttft_seconds": 3.69,
+        "latency_ttft_seconds": 3.7,
         "latency_tier": 2
       }
     },
@@ -35514,9 +35514,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 140,
-        "ttft_seconds_total": 1.56,
-        "ttft_seconds_answer": 1.56,
+        "output_speed_tps": 141,
+        "ttft_seconds_total": 1.36,
+        "ttft_seconds_answer": 1.36,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -35533,9 +35533,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.8,
         "value_intelligence_per_dollar_task": 36.5,
-        "throughput_tps": 140,
+        "throughput_tps": 141,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.56,
+        "latency_ttft_seconds": 1.36,
         "latency_tier": 2
       }
     },
@@ -35641,9 +35641,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 79,
-        "ttft_seconds_total": 1.49,
-        "ttft_seconds_answer": 1.49,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 1.45,
+        "ttft_seconds_answer": 1.45,
         "end_to_end_500tok": {
           "total": 17.77,
           "input": null,
@@ -35665,9 +35665,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 23.4,
         "safety_composite": 29.6,
-        "throughput_tps": 79,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.49,
+        "latency_ttft_seconds": 1.45,
         "latency_tier": 2
       }
     },
@@ -35895,8 +35895,8 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 189,
-        "ttft_seconds_total": 2.09,
+        "output_speed_tps": 181,
+        "ttft_seconds_total": 2.08,
         "ttft_seconds_answer": 7.54,
         "end_to_end_500tok": {
           "total": 28.59,
@@ -35919,7 +35919,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 152.6,
         "safety_composite": 15.8,
-        "throughput_tps": 189,
+        "throughput_tps": 181,
         "speed_tier": 2,
         "latency_ttft_seconds": 7.54,
         "latency_tier": 1
@@ -37256,7 +37256,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 134,
+        "output_speed_tps": 129,
         "ttft_seconds_total": 0.8,
         "ttft_seconds_answer": 0.8,
         "end_to_end_500tok": {
@@ -37280,7 +37280,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 14.0,
         "safety_composite": 10.5,
-        "throughput_tps": 134,
+        "throughput_tps": 129,
         "speed_tier": 2,
         "latency_ttft_seconds": 0.8,
         "latency_tier": 2
@@ -38396,9 +38396,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 76,
-        "ttft_seconds_total": 2.4,
-        "ttft_seconds_answer": 2.4,
+        "output_speed_tps": 71,
+        "ttft_seconds_total": 2.44,
+        "ttft_seconds_answer": 2.44,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -38415,9 +38415,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 25.1,
         "safety_composite": 18.0,
-        "throughput_tps": 76,
+        "throughput_tps": 71,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.4,
+        "latency_ttft_seconds": 2.44,
         "latency_tier": 2
       }
     },
@@ -38766,8 +38766,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 108,
-        "ttft_seconds_total": 2.6,
-        "ttft_seconds_answer": 10.81,
+        "ttft_seconds_total": 2.58,
+        "ttft_seconds_answer": 11.08,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -38786,7 +38786,7 @@
         "safety_composite": 20.3,
         "throughput_tps": 108,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.81,
+        "latency_ttft_seconds": 11.08,
         "latency_tier": 1
       }
     },
@@ -39266,8 +39266,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 83,
-        "ttft_seconds_total": 2.49,
-        "ttft_seconds_answer": 2.49,
+        "ttft_seconds_total": 2.25,
+        "ttft_seconds_answer": 2.25,
         "end_to_end_500tok": {
           "total": 6.01,
           "input": null,
@@ -39291,7 +39291,7 @@
         "safety_composite": 14.2,
         "throughput_tps": 83,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.49,
+        "latency_ttft_seconds": 2.25,
         "latency_tier": 2
       }
     },
@@ -39788,9 +39788,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 63,
-        "ttft_seconds_total": 2.74,
-        "ttft_seconds_answer": 29.4,
+        "output_speed_tps": 66,
+        "ttft_seconds_total": 2.73,
+        "ttft_seconds_answer": 28.64,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -39807,9 +39807,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 6.7,
         "safety_composite": 17.6,
-        "throughput_tps": 63,
+        "throughput_tps": 66,
         "speed_tier": 1,
-        "latency_ttft_seconds": 29.4,
+        "latency_ttft_seconds": 28.64,
         "latency_tier": 0
       }
     },
@@ -39915,9 +39915,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 236,
-        "ttft_seconds_total": 5.26,
-        "ttft_seconds_answer": 5.26,
+        "output_speed_tps": 253,
+        "ttft_seconds_total": 5.53,
+        "ttft_seconds_answer": 5.53,
         "end_to_end_500tok": {
           "total": 20.53,
           "input": null,
@@ -39939,9 +39939,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 23.6,
         "safety_composite": 25.4,
-        "throughput_tps": 236,
+        "throughput_tps": 253,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.26,
+        "latency_ttft_seconds": 5.53,
         "latency_tier": 1
       }
     },
@@ -40047,9 +40047,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 276,
-        "ttft_seconds_total": 31.22,
-        "ttft_seconds_answer": 31.22,
+        "output_speed_tps": 273,
+        "ttft_seconds_total": 31.23,
+        "ttft_seconds_answer": 31.23,
         "end_to_end_500tok": {
           "total": 115.34,
           "input": null,
@@ -40071,9 +40071,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 141.9,
         "safety_composite": 34.3,
-        "throughput_tps": 276,
+        "throughput_tps": 273,
         "speed_tier": 2,
-        "latency_ttft_seconds": 31.22,
+        "latency_ttft_seconds": 31.23,
         "latency_tier": 0
       }
     },
@@ -40699,9 +40699,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 70,
-        "ttft_seconds_total": 7.64,
-        "ttft_seconds_answer": 43.23,
+        "output_speed_tps": 68,
+        "ttft_seconds_total": 7.63,
+        "ttft_seconds_answer": 44.81,
         "end_to_end_500tok": {
           "total": 16.34,
           "input": null,
@@ -40723,9 +40723,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 19.4,
         "safety_composite": 23.4,
-        "throughput_tps": 70,
+        "throughput_tps": 68,
         "speed_tier": 1,
-        "latency_ttft_seconds": 43.23,
+        "latency_ttft_seconds": 44.81,
         "latency_tier": 0
       }
     },
@@ -40831,9 +40831,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 101,
-        "ttft_seconds_total": 1.88,
-        "ttft_seconds_answer": 1.88,
+        "output_speed_tps": 109,
+        "ttft_seconds_total": 1.97,
+        "ttft_seconds_answer": 1.97,
         "end_to_end_500tok": {
           "total": 5.85,
           "input": null,
@@ -40855,9 +40855,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.5,
         "safety_composite": 19.7,
-        "throughput_tps": 101,
+        "throughput_tps": 109,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.88,
+        "latency_ttft_seconds": 1.97,
         "latency_tier": 2
       }
     },
@@ -42357,9 +42357,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 131,
+        "output_speed_tps": 133,
         "ttft_seconds_total": 2.61,
-        "ttft_seconds_answer": 10.15,
+        "ttft_seconds_answer": 10.03,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -42376,9 +42376,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 7.4,
         "safety_composite": 13.4,
-        "throughput_tps": 131,
+        "throughput_tps": 133,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.15,
+        "latency_ttft_seconds": 10.03,
         "latency_tier": 1
       }
     },
@@ -42608,8 +42608,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 40,
-        "ttft_seconds_total": 5.26,
-        "ttft_seconds_answer": 55.24,
+        "ttft_seconds_total": 5.25,
+        "ttft_seconds_answer": 55.05,
         "end_to_end_500tok": {
           "total": 73.97,
           "input": null,
@@ -42633,7 +42633,7 @@
         "safety_composite": 17.5,
         "throughput_tps": 40,
         "speed_tier": 0,
-        "latency_ttft_seconds": 55.24,
+        "latency_ttft_seconds": 55.05,
         "latency_tier": 0
       }
     },
@@ -42871,9 +42871,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 49,
-        "ttft_seconds_total": 2.73,
-        "ttft_seconds_answer": 2.73,
+        "output_speed_tps": 50,
+        "ttft_seconds_total": 2.42,
+        "ttft_seconds_answer": 2.42,
         "end_to_end_500tok": {
           "total": 10.94,
           "input": null,
@@ -42895,9 +42895,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 46.6,
         "safety_composite": 24.7,
-        "throughput_tps": 49,
-        "speed_tier": 0,
-        "latency_ttft_seconds": 2.73,
+        "throughput_tps": 50,
+        "speed_tier": 1,
+        "latency_ttft_seconds": 2.42,
         "latency_tier": 2
       }
     },
@@ -43003,9 +43003,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 75,
-        "ttft_seconds_total": 4.06,
-        "ttft_seconds_answer": 4.06,
+        "output_speed_tps": 78,
+        "ttft_seconds_total": 3.96,
+        "ttft_seconds_answer": 3.96,
         "end_to_end_500tok": {
           "total": 12.0,
           "input": null,
@@ -43027,9 +43027,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 28.1,
         "safety_composite": 41.4,
-        "throughput_tps": 75,
+        "throughput_tps": 78,
         "speed_tier": 1,
-        "latency_ttft_seconds": 4.06,
+        "latency_ttft_seconds": 3.96,
         "latency_tier": 2
       }
     },
@@ -44038,9 +44038,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 138,
-        "ttft_seconds_total": 1.03,
-        "ttft_seconds_answer": 1.03,
+        "output_speed_tps": 142,
+        "ttft_seconds_total": 1.04,
+        "ttft_seconds_answer": 1.04,
         "end_to_end_500tok": {
           "total": 3.64,
           "input": null,
@@ -44062,9 +44062,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 38.3,
         "safety_composite": 30.4,
-        "throughput_tps": 138,
+        "throughput_tps": 142,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.03,
+        "latency_ttft_seconds": 1.04,
         "latency_tier": 2
       }
     },
@@ -44665,9 +44665,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 111,
-        "ttft_seconds_total": 2.15,
-        "ttft_seconds_answer": 2.15,
+        "output_speed_tps": 109,
+        "ttft_seconds_total": 2.23,
+        "ttft_seconds_answer": 2.23,
         "end_to_end_500tok": {
           "total": 7.51,
           "input": null,
@@ -44689,9 +44689,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.0,
         "safety_composite": 15.3,
-        "throughput_tps": 111,
+        "throughput_tps": 109,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.15,
+        "latency_ttft_seconds": 2.23,
         "latency_tier": 2
       }
     },
@@ -45663,7 +45663,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 121,
+        "output_speed_tps": 123,
         "ttft_seconds_total": 1.09,
         "ttft_seconds_answer": 1.09,
         "end_to_end_500tok": {
@@ -45687,7 +45687,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 9.8,
         "safety_composite": 9.6,
-        "throughput_tps": 121,
+        "throughput_tps": 123,
         "speed_tier": 2,
         "latency_ttft_seconds": 1.09,
         "latency_tier": 2
@@ -45918,9 +45918,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 48,
-        "ttft_seconds_total": 1.05,
-        "ttft_seconds_answer": 19.09,
+        "output_speed_tps": 49,
+        "ttft_seconds_total": 1.04,
+        "ttft_seconds_answer": 20.21,
         "end_to_end_500tok": {
           "total": 34.85,
           "input": null,
@@ -45942,10 +45942,10 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 44.6,
         "safety_composite": 11.4,
-        "throughput_tps": 48,
+        "throughput_tps": 49,
         "speed_tier": 0,
-        "latency_ttft_seconds": 19.09,
-        "latency_tier": 1
+        "latency_ttft_seconds": 20.21,
+        "latency_tier": 0
       }
     },
     {
@@ -46668,9 +46668,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 81,
-        "ttft_seconds_total": 3,
-        "ttft_seconds_answer": 3,
+        "output_speed_tps": 76,
+        "ttft_seconds_total": 3.05,
+        "ttft_seconds_answer": 3.05,
         "end_to_end_500tok": {
           "total": 13.14,
           "input": null,
@@ -46692,9 +46692,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 21.2,
         "safety_composite": 16.0,
-        "throughput_tps": 81,
+        "throughput_tps": 76,
         "speed_tier": 1,
-        "latency_ttft_seconds": 3,
+        "latency_ttft_seconds": 3.05,
         "latency_tier": 2
       }
     },
@@ -47054,7 +47054,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 162,
+        "output_speed_tps": 148,
         "ttft_seconds_total": 2.06,
         "ttft_seconds_answer": 2.06,
         "end_to_end_500tok": {
@@ -47078,7 +47078,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 103.5,
         "safety_composite": 15.8,
-        "throughput_tps": 162,
+        "throughput_tps": 148,
         "speed_tier": 2,
         "latency_ttft_seconds": 2.06,
         "latency_tier": 2
@@ -48188,9 +48188,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 54,
-        "ttft_seconds_total": 2.18,
-        "ttft_seconds_answer": 2.18,
+        "output_speed_tps": 56,
+        "ttft_seconds_total": 2.19,
+        "ttft_seconds_answer": 2.19,
         "end_to_end_500tok": {
           "total": 7.75,
           "input": null,
@@ -48212,9 +48212,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 21.1,
         "safety_composite": 16.7,
-        "throughput_tps": 54,
+        "throughput_tps": 56,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.18,
+        "latency_ttft_seconds": 2.19,
         "latency_tier": 2
       }
     },
@@ -49100,9 +49100,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 29,
-        "ttft_seconds_total": 2.91,
-        "ttft_seconds_answer": 2.91,
+        "output_speed_tps": 32,
+        "ttft_seconds_total": 2.78,
+        "ttft_seconds_answer": 2.78,
         "end_to_end_500tok": {
           "total": 12.6,
           "input": null,
@@ -49124,9 +49124,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 28.1,
         "safety_composite": 12.3,
-        "throughput_tps": 29,
+        "throughput_tps": 32,
         "speed_tier": 0,
-        "latency_ttft_seconds": 2.91,
+        "latency_ttft_seconds": 2.78,
         "latency_tier": 2
       }
     },
@@ -49745,9 +49745,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 46,
-        "ttft_seconds_total": 0.66,
-        "ttft_seconds_answer": 0.66,
+        "output_speed_tps": 45,
+        "ttft_seconds_total": 0.83,
+        "ttft_seconds_answer": 0.83,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -49764,9 +49764,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 39.3,
         "safety_composite": 12.3,
-        "throughput_tps": 46,
+        "throughput_tps": 45,
         "speed_tier": 0,
-        "latency_ttft_seconds": 0.66,
+        "latency_ttft_seconds": 0.83,
         "latency_tier": 2
       }
     },
@@ -49872,9 +49872,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 251,
-        "ttft_seconds_total": 0.61,
-        "ttft_seconds_answer": 0.61,
+        "output_speed_tps": 270,
+        "ttft_seconds_total": 0.64,
+        "ttft_seconds_answer": 0.64,
         "end_to_end_500tok": {
           "total": 2.87,
           "input": null,
@@ -49896,9 +49896,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 16.6,
         "safety_composite": 9.9,
-        "throughput_tps": 251,
+        "throughput_tps": 270,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.61,
+        "latency_ttft_seconds": 0.64,
         "latency_tier": 2
       }
     },
@@ -50746,9 +50746,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 176,
-        "ttft_seconds_total": 2.07,
-        "ttft_seconds_answer": 7.83,
+        "output_speed_tps": 177,
+        "ttft_seconds_total": 1.89,
+        "ttft_seconds_answer": 7.72,
         "end_to_end_500tok": {
           "total": 7.67,
           "input": null,
@@ -50770,9 +50770,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 40.0,
         "safety_composite": 18.0,
-        "throughput_tps": 176,
+        "throughput_tps": 177,
         "speed_tier": 2,
-        "latency_ttft_seconds": 7.83,
+        "latency_ttft_seconds": 7.72,
         "latency_tier": 1
       }
     },
@@ -55225,9 +55225,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 34,
-        "ttft_seconds_total": 1.15,
-        "ttft_seconds_answer": 36.61,
+        "output_speed_tps": 38,
+        "ttft_seconds_total": 1.04,
+        "ttft_seconds_answer": 33.63,
         "end_to_end_500tok": {
           "total": 29.56,
           "input": null,
@@ -55249,9 +55249,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 36.1,
         "safety_composite": 15.4,
-        "throughput_tps": 34,
+        "throughput_tps": 38,
         "speed_tier": 0,
-        "latency_ttft_seconds": 36.61,
+        "latency_ttft_seconds": 33.63,
         "latency_tier": 0
       }
     },
@@ -55357,9 +55357,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 362,
-        "ttft_seconds_total": 9.66,
-        "ttft_seconds_answer": 9.66,
+        "output_speed_tps": 370,
+        "ttft_seconds_total": 10.03,
+        "ttft_seconds_answer": 10.03,
         "end_to_end_500tok": {
           "total": 28.9,
           "input": null,
@@ -55381,9 +55381,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 63.4,
         "safety_composite": 19.6,
-        "throughput_tps": 362,
+        "throughput_tps": 370,
         "speed_tier": 2,
-        "latency_ttft_seconds": 9.66,
+        "latency_ttft_seconds": 10.03,
         "latency_tier": 1
       }
     },
@@ -55616,7 +55616,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 99,
+        "output_speed_tps": 102,
         "ttft_seconds_total": 1.83,
         "ttft_seconds_answer": 1.83,
         "end_to_end_500tok": {
@@ -55640,8 +55640,8 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 2.6,
         "safety_composite": 41.7,
-        "throughput_tps": 99,
-        "speed_tier": 1,
+        "throughput_tps": 102,
+        "speed_tier": 2,
         "latency_ttft_seconds": 1.83,
         "latency_tier": 2
       }
@@ -57009,9 +57009,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 37,
-        "ttft_seconds_total": 2.39,
-        "ttft_seconds_answer": 2.39,
+        "output_speed_tps": 38,
+        "ttft_seconds_total": 2.36,
+        "ttft_seconds_answer": 2.36,
         "end_to_end_500tok": {
           "total": 4.08,
           "input": null,
@@ -57033,9 +57033,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 96.0,
         "safety_composite": 18.6,
-        "throughput_tps": 37,
+        "throughput_tps": 38,
         "speed_tier": 0,
-        "latency_ttft_seconds": 2.39,
+        "latency_ttft_seconds": 2.36,
         "latency_tier": 2
       }
     },
@@ -57265,8 +57265,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 29,
-        "ttft_seconds_total": 3.08,
-        "ttft_seconds_answer": 27.34,
+        "ttft_seconds_total": 3.37,
+        "ttft_seconds_answer": 27.14,
         "end_to_end_500tok": {
           "total": 43.38,
           "input": null,
@@ -57290,7 +57290,7 @@
         "safety_composite": 19.2,
         "throughput_tps": 29,
         "speed_tier": 0,
-        "latency_ttft_seconds": 27.34,
+        "latency_ttft_seconds": 27.14,
         "latency_tier": 0
       }
     },
@@ -58761,8 +58761,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 42,
-        "ttft_seconds_total": 3.24,
-        "ttft_seconds_answer": 3.24,
+        "ttft_seconds_total": 3.22,
+        "ttft_seconds_answer": 3.22,
         "end_to_end_500tok": {
           "total": 8.22,
           "input": null,
@@ -58786,7 +58786,7 @@
         "safety_composite": 9.9,
         "throughput_tps": 42,
         "speed_tier": 0,
-        "latency_ttft_seconds": 3.24,
+        "latency_ttft_seconds": 3.22,
         "latency_tier": 2
       }
     },
@@ -59024,7 +59024,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 181,
+        "output_speed_tps": 187,
         "ttft_seconds_total": 0.88,
         "ttft_seconds_answer": 0.88,
         "end_to_end_500tok": {
@@ -59048,7 +59048,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 53.2,
         "safety_composite": 15.8,
-        "throughput_tps": 181,
+        "throughput_tps": 187,
         "speed_tier": 2,
         "latency_ttft_seconds": 0.88,
         "latency_tier": 2
@@ -59151,9 +59151,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 95,
-        "ttft_seconds_total": 2.05,
-        "ttft_seconds_answer": 2.05,
+        "output_speed_tps": 102,
+        "ttft_seconds_total": 2.1,
+        "ttft_seconds_answer": 2.1,
         "end_to_end_500tok": {
           "total": 8.09,
           "input": null,
@@ -59175,9 +59175,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 2.2,
         "safety_composite": 28.4,
-        "throughput_tps": 95,
-        "speed_tier": 1,
-        "latency_ttft_seconds": 2.05,
+        "throughput_tps": 102,
+        "speed_tier": 2,
+        "latency_ttft_seconds": 2.1,
         "latency_tier": 2
       }
     },
@@ -59279,8 +59279,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 34,
-        "ttft_seconds_total": 1.48,
-        "ttft_seconds_answer": 1.48,
+        "ttft_seconds_total": 1.4,
+        "ttft_seconds_answer": 1.4,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -59299,7 +59299,7 @@
         "safety_composite": 12.8,
         "throughput_tps": 34,
         "speed_tier": 0,
-        "latency_ttft_seconds": 1.48,
+        "latency_ttft_seconds": 1.4,
         "latency_tier": 2
       }
     },
@@ -59779,9 +59779,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 135,
-        "ttft_seconds_total": 0.42,
-        "ttft_seconds_answer": 6.37,
+        "output_speed_tps": 130,
+        "ttft_seconds_total": 0.4,
+        "ttft_seconds_answer": 7.36,
         "end_to_end_500tok": {
           "total": 25.54,
           "input": null,
@@ -59803,9 +59803,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 38.8,
         "safety_composite": 15.7,
-        "throughput_tps": 135,
+        "throughput_tps": 130,
         "speed_tier": 2,
-        "latency_ttft_seconds": 6.37,
+        "latency_ttft_seconds": 7.36,
         "latency_tier": 1
       }
     },
@@ -60773,9 +60773,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 92,
-        "ttft_seconds_total": 2.24,
-        "ttft_seconds_answer": 2.24,
+        "output_speed_tps": 108,
+        "ttft_seconds_total": 2.22,
+        "ttft_seconds_answer": 2.22,
         "end_to_end_500tok": {
           "total": 5.47,
           "input": null,
@@ -60797,9 +60797,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 60.4,
         "safety_composite": 6.6,
-        "throughput_tps": 92,
-        "speed_tier": 1,
-        "latency_ttft_seconds": 2.24,
+        "throughput_tps": 108,
+        "speed_tier": 2,
+        "latency_ttft_seconds": 2.22,
         "latency_tier": 2
       }
     },
@@ -62667,9 +62667,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 133,
-        "ttft_seconds_total": 0.81,
-        "ttft_seconds_answer": 0.9,
+        "output_speed_tps": 141,
+        "ttft_seconds_total": 0.8,
+        "ttft_seconds_answer": 0.89,
         "end_to_end_500tok": {
           "total": 7.84,
           "input": null,
@@ -62690,9 +62690,9 @@
       "short_name": "Qwen3 32B",
       "derived": {
         "value_intelligence_per_dollar_blend": 33.2,
-        "throughput_tps": 133,
+        "throughput_tps": 141,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.9,
+        "latency_ttft_seconds": 0.89,
         "latency_tier": 2
       }
     },
@@ -62793,9 +62793,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 86,
-        "ttft_seconds_total": 1.84,
-        "ttft_seconds_answer": 1.84,
+        "output_speed_tps": 96,
+        "ttft_seconds_total": 1.86,
+        "ttft_seconds_answer": 1.86,
         "end_to_end_500tok": {
           "total": 6.52,
           "input": null,
@@ -62816,9 +62816,9 @@
       "short_name": "GPT-4o (May)",
       "derived": {
         "value_intelligence_per_dollar_blend": 1.1,
-        "throughput_tps": 86,
+        "throughput_tps": 96,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.84,
+        "latency_ttft_seconds": 1.86,
         "latency_tier": 2
       }
     },
@@ -65373,9 +65373,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 100,
-        "ttft_seconds_total": 0.97,
-        "ttft_seconds_answer": 0.97,
+        "output_speed_tps": 105,
+        "ttft_seconds_total": 0.99,
+        "ttft_seconds_answer": 0.99,
         "end_to_end_500tok": {
           "total": 19.28,
           "input": null,
@@ -65396,9 +65396,9 @@
       "short_name": "GPT-4 Turbo",
       "derived": {
         "value_intelligence_per_dollar_blend": 0.5,
-        "throughput_tps": 100,
+        "throughput_tps": 105,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.97,
+        "latency_ttft_seconds": 0.99,
         "latency_tier": 2
       }
     },
@@ -65626,9 +65626,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 62,
-        "ttft_seconds_total": 5.02,
-        "ttft_seconds_answer": 5.02,
+        "output_speed_tps": 60,
+        "ttft_seconds_total": 5.18,
+        "ttft_seconds_answer": 5.18,
         "end_to_end_500tok": {
           "total": 11.75,
           "input": null,
@@ -65650,9 +65650,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 1.8,
         "safety_composite": 17.5,
-        "throughput_tps": 62,
+        "throughput_tps": 60,
         "speed_tier": 1,
-        "latency_ttft_seconds": 5.02,
+        "latency_ttft_seconds": 5.18,
         "latency_tier": 1
       }
     },
@@ -65758,7 +65758,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 115,
+        "output_speed_tps": 116,
         "ttft_seconds_total": 2.63,
         "ttft_seconds_answer": 2.63,
         "end_to_end_500tok": null
@@ -65777,7 +65777,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 5.5,
         "safety_composite": 16.3,
-        "throughput_tps": 115,
+        "throughput_tps": 116,
         "speed_tier": 2,
         "latency_ttft_seconds": 2.63,
         "latency_tier": 2
@@ -66135,8 +66135,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 116,
-        "ttft_seconds_total": 1.38,
-        "ttft_seconds_answer": 1.38,
+        "ttft_seconds_total": 1.39,
+        "ttft_seconds_answer": 1.39,
         "end_to_end_500tok": {
           "total": 4.4,
           "input": null,
@@ -66160,7 +66160,7 @@
         "safety_composite": 37.8,
         "throughput_tps": 116,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.38,
+        "latency_ttft_seconds": 1.39,
         "latency_tier": 2
       }
     },
@@ -67240,9 +67240,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 45,
-        "ttft_seconds_total": 1.54,
-        "ttft_seconds_answer": 16.03,
+        "output_speed_tps": 47,
+        "ttft_seconds_total": 1.2,
+        "ttft_seconds_answer": 15.67,
         "end_to_end_500tok": {
           "total": 11.05,
           "input": null,
@@ -67264,9 +67264,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 46.8,
         "safety_composite": 7.6,
-        "throughput_tps": 45,
+        "throughput_tps": 47,
         "speed_tier": 0,
-        "latency_ttft_seconds": 16.03,
+        "latency_ttft_seconds": 15.67,
         "latency_tier": 1
       }
     },
@@ -67621,9 +67621,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 64,
-        "ttft_seconds_total": 0.67,
-        "ttft_seconds_answer": 0.67,
+        "output_speed_tps": 63,
+        "ttft_seconds_total": 0.68,
+        "ttft_seconds_answer": 0.68,
         "end_to_end_500tok": {
           "total": 4.13,
           "input": null,
@@ -67644,9 +67644,9 @@
       "short_name": "Mistral Small 3",
       "derived": {
         "value_intelligence_per_dollar_blend": 115.5,
-        "throughput_tps": 64,
+        "throughput_tps": 63,
         "speed_tier": 1,
-        "latency_ttft_seconds": 0.67,
+        "latency_ttft_seconds": 0.68,
         "latency_tier": 2
       }
     },
@@ -67879,7 +67879,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 138,
+        "output_speed_tps": 140,
         "ttft_seconds_total": 1.6,
         "ttft_seconds_answer": 1.6,
         "end_to_end_500tok": {
@@ -67903,7 +67903,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 69.2,
         "safety_composite": 29.2,
-        "throughput_tps": 138,
+        "throughput_tps": 140,
         "speed_tier": 2,
         "latency_ttft_seconds": 1.6,
         "latency_tier": 2
@@ -68011,9 +68011,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 49,
-        "ttft_seconds_total": 2.04,
-        "ttft_seconds_answer": 2.04,
+        "output_speed_tps": 51,
+        "ttft_seconds_total": 2.11,
+        "ttft_seconds_answer": 2.11,
         "end_to_end_500tok": {
           "total": 8.25,
           "input": null,
@@ -68034,9 +68034,9 @@
       "short_name": "GPT-4o mini",
       "derived": {
         "value_intelligence_per_dollar_blend": 26.6,
-        "throughput_tps": 49,
-        "speed_tier": 0,
-        "latency_ttft_seconds": 2.04,
+        "throughput_tps": 51,
+        "speed_tier": 1,
+        "latency_ttft_seconds": 2.11,
         "latency_tier": 2
       }
     },
@@ -68406,7 +68406,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 125,
+        "output_speed_tps": 118,
         "ttft_seconds_total": 0.33,
         "ttft_seconds_answer": 0.34,
         "end_to_end_500tok": {
@@ -68430,7 +68430,7 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 32.4,
         "safety_composite": 10.5,
-        "throughput_tps": 125,
+        "throughput_tps": 118,
         "speed_tier": 2,
         "latency_ttft_seconds": 0.34,
         "latency_tier": 2
@@ -71204,9 +71204,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 113,
+        "output_speed_tps": 111,
         "ttft_seconds_total": 1.33,
-        "ttft_seconds_answer": 10.39,
+        "ttft_seconds_answer": 10.58,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -71224,9 +71224,9 @@
         "value_intelligence_per_dollar_blend": 10.3,
         "value_intelligence_per_dollar_task": 35.3,
         "safety_composite": 13.3,
-        "throughput_tps": 113,
+        "throughput_tps": 111,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.39,
+        "latency_ttft_seconds": 10.58,
         "latency_tier": 1
       }
     },
@@ -71701,9 +71701,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 75,
-        "ttft_seconds_total": 1.88,
-        "ttft_seconds_answer": 1.88,
+        "output_speed_tps": 74,
+        "ttft_seconds_total": 1.91,
+        "ttft_seconds_answer": 1.91,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -71719,9 +71719,9 @@
       "short_name": "Gemma 3 12B",
       "derived": {
         "safety_composite": 4.0,
-        "throughput_tps": 75,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.88,
+        "latency_ttft_seconds": 1.91,
         "latency_tier": 2
       }
     },
@@ -77441,9 +77441,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 42,
-        "ttft_seconds_total": 0.63,
-        "ttft_seconds_answer": 0.63,
+        "output_speed_tps": 43,
+        "ttft_seconds_total": 0.64,
+        "ttft_seconds_answer": 0.64,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -77460,9 +77460,9 @@
       "derived": {
         "value_intelligence_per_dollar_blend": 2.9,
         "safety_composite": 9.2,
-        "throughput_tps": 42,
+        "throughput_tps": 43,
         "speed_tier": 0,
-        "latency_ttft_seconds": 0.63,
+        "latency_ttft_seconds": 0.64,
         "latency_tier": 2
       }
     },
@@ -80684,8 +80684,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 58,
-        "ttft_seconds_total": 0.78,
-        "ttft_seconds_answer": 0.78,
+        "ttft_seconds_total": 0.81,
+        "ttft_seconds_answer": 0.81,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -80703,7 +80703,7 @@
         "value_intelligence_per_dollar_blend": 4.8,
         "throughput_tps": 58,
         "speed_tier": 1,
-        "latency_ttft_seconds": 0.78,
+        "latency_ttft_seconds": 0.81,
         "latency_tier": 2
       }
     },
@@ -81292,8 +81292,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 101,
-        "ttft_seconds_total": 0.41,
-        "ttft_seconds_answer": 0.41,
+        "ttft_seconds_total": 0.4,
+        "ttft_seconds_answer": 0.4,
         "end_to_end_500tok": {
           "total": 7.7,
           "input": null,
@@ -81317,7 +81317,7 @@
         "safety_composite": 13.5,
         "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.41,
+        "latency_ttft_seconds": 0.4,
         "latency_tier": 2
       }
     },
@@ -83013,9 +83013,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 125,
-        "ttft_seconds_total": 1.43,
-        "ttft_seconds_answer": 1.43,
+        "output_speed_tps": 113,
+        "ttft_seconds_total": 1.37,
+        "ttft_seconds_answer": 1.37,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -83031,9 +83031,9 @@
       "short_name": "Gemma 3 4B",
       "derived": {
         "safety_composite": 1.0,
-        "throughput_tps": 125,
+        "throughput_tps": 113,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.43,
+        "latency_ttft_seconds": 1.37,
         "latency_tier": 2
       }
     },
@@ -92763,9 +92763,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 94,
-        "ttft_seconds_total": 1.7,
-        "ttft_seconds_answer": 1.7,
+        "output_speed_tps": 95,
+        "ttft_seconds_total": 1.74,
+        "ttft_seconds_answer": 1.74,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -92780,9 +92780,9 @@
       },
       "short_name": "GPT-6 Sol (Low)",
       "derived": {
-        "throughput_tps": 94,
+        "throughput_tps": 95,
         "speed_tier": 1,
-        "latency_ttft_seconds": 1.7,
+        "latency_ttft_seconds": 1.74,
         "latency_tier": 2
       }
     },
@@ -92878,9 +92878,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 328,
-        "ttft_seconds_total": 3.4,
-        "ttft_seconds_answer": 3.4,
+        "output_speed_tps": 348,
+        "ttft_seconds_total": 3.46,
+        "ttft_seconds_answer": 3.46,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -92895,9 +92895,9 @@
       },
       "short_name": "Muse Spark 1.2 (Xhigh)",
       "derived": {
-        "throughput_tps": 328,
+        "throughput_tps": 348,
         "speed_tier": 2,
-        "latency_ttft_seconds": 3.4,
+        "latency_ttft_seconds": 3.46,
         "latency_tier": 2
       }
     },
@@ -92994,8 +92994,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 82,
-        "ttft_seconds_total": 6.48,
-        "ttft_seconds_answer": 6.48,
+        "ttft_seconds_total": 6.74,
+        "ttft_seconds_answer": 6.74,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93012,7 +93012,7 @@
       "derived": {
         "throughput_tps": 82,
         "speed_tier": 1,
-        "latency_ttft_seconds": 6.48,
+        "latency_ttft_seconds": 6.74,
         "latency_tier": 1
       }
     },
@@ -93108,9 +93108,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 47,
-        "ttft_seconds_total": 94.34,
-        "ttft_seconds_answer": 94.34,
+        "output_speed_tps": 48,
+        "ttft_seconds_total": 94.23,
+        "ttft_seconds_answer": 94.23,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93125,9 +93125,9 @@
       },
       "short_name": "GPT-6.1 Sol (Xhigh)",
       "derived": {
-        "throughput_tps": 47,
+        "throughput_tps": 48,
         "speed_tier": 0,
-        "latency_ttft_seconds": 94.34,
+        "latency_ttft_seconds": 94.23,
         "latency_tier": 0
       }
     },
@@ -93223,9 +93223,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 172,
+        "output_speed_tps": 173,
         "ttft_seconds_total": 0.77,
-        "ttft_seconds_answer": 33.3,
+        "ttft_seconds_answer": 33.86,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93240,9 +93240,9 @@
       },
       "short_name": "Step 5 Preview",
       "derived": {
-        "throughput_tps": 172,
+        "throughput_tps": 173,
         "speed_tier": 2,
-        "latency_ttft_seconds": 33.3,
+        "latency_ttft_seconds": 33.86,
         "latency_tier": 0
       }
     },
@@ -93339,8 +93339,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 78,
-        "ttft_seconds_total": 21.09,
-        "ttft_seconds_answer": 21.09,
+        "ttft_seconds_total": 20.91,
+        "ttft_seconds_answer": 20.91,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93357,7 +93357,7 @@
       "derived": {
         "throughput_tps": 78,
         "speed_tier": 1,
-        "latency_ttft_seconds": 21.09,
+        "latency_ttft_seconds": 20.91,
         "latency_tier": 0
       }
     },
@@ -93464,8 +93464,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 102,
-        "ttft_seconds_total": 2.12,
-        "ttft_seconds_answer": 2.12,
+        "ttft_seconds_total": 2.02,
+        "ttft_seconds_answer": 2.02,
         "end_to_end_500tok": {
           "total": 10.54,
           "input": null,
@@ -93487,7 +93487,7 @@
       "derived": {
         "throughput_tps": 102,
         "speed_tier": 2,
-        "latency_ttft_seconds": 2.12,
+        "latency_ttft_seconds": 2.02,
         "latency_tier": 2
       }
     },
@@ -93583,9 +93583,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 58,
-        "ttft_seconds_total": 74.31,
-        "ttft_seconds_answer": 74.31,
+        "output_speed_tps": 60,
+        "ttft_seconds_total": 73.64,
+        "ttft_seconds_answer": 73.64,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93600,9 +93600,9 @@
       },
       "short_name": "GPT-6 Astra (Xhigh)",
       "derived": {
-        "throughput_tps": 58,
+        "throughput_tps": 60,
         "speed_tier": 1,
-        "latency_ttft_seconds": 74.31,
+        "latency_ttft_seconds": 73.64,
         "latency_tier": 0
       }
     },
@@ -93698,9 +93698,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 82,
-        "ttft_seconds_total": 2.37,
-        "ttft_seconds_answer": 2.37,
+        "output_speed_tps": 83,
+        "ttft_seconds_total": 2.3,
+        "ttft_seconds_answer": 2.3,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93715,9 +93715,9 @@
       },
       "short_name": "Claude Opus 5 (Low)",
       "derived": {
-        "throughput_tps": 82,
+        "throughput_tps": 83,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.37,
+        "latency_ttft_seconds": 2.3,
         "latency_tier": 2
       }
     },
@@ -93814,8 +93814,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 85,
-        "ttft_seconds_total": 13.68,
-        "ttft_seconds_answer": 13.68,
+        "ttft_seconds_total": 14.3,
+        "ttft_seconds_answer": 14.3,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93832,7 +93832,7 @@
       "derived": {
         "throughput_tps": 85,
         "speed_tier": 1,
-        "latency_ttft_seconds": 13.68,
+        "latency_ttft_seconds": 14.3,
         "latency_tier": 1
       }
     },
@@ -93928,9 +93928,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 59,
-        "ttft_seconds_total": 172.45,
-        "ttft_seconds_answer": 172.45,
+        "output_speed_tps": 60,
+        "ttft_seconds_total": 170.59,
+        "ttft_seconds_answer": 170.59,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -93945,9 +93945,9 @@
       },
       "short_name": "GPT-6 Astra (Max)",
       "derived": {
-        "throughput_tps": 59,
+        "throughput_tps": 60,
         "speed_tier": 1,
-        "latency_ttft_seconds": 172.45,
+        "latency_ttft_seconds": 170.59,
         "latency_tier": 0
       }
     },
@@ -94043,9 +94043,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 106,
-        "ttft_seconds_total": 2.18,
-        "ttft_seconds_answer": 44.82,
+        "output_speed_tps": 110,
+        "ttft_seconds_total": 2.13,
+        "ttft_seconds_answer": 40.96,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94060,9 +94060,9 @@
       },
       "short_name": "Mistral Large 4 Preview",
       "derived": {
-        "throughput_tps": 106,
+        "throughput_tps": 110,
         "speed_tier": 2,
-        "latency_ttft_seconds": 44.82,
+        "latency_ttft_seconds": 40.96,
         "latency_tier": 0
       }
     },
@@ -94158,9 +94158,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 56,
-        "ttft_seconds_total": 4.72,
-        "ttft_seconds_answer": 4.72,
+        "output_speed_tps": 58,
+        "ttft_seconds_total": 4.71,
+        "ttft_seconds_answer": 4.71,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94175,9 +94175,9 @@
       },
       "short_name": "Qwen3.8 27B (Non-reasoning)",
       "derived": {
-        "throughput_tps": 56,
+        "throughput_tps": 58,
         "speed_tier": 1,
-        "latency_ttft_seconds": 4.72,
+        "latency_ttft_seconds": 4.71,
         "latency_tier": 2
       }
     },
@@ -94274,8 +94274,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 86,
-        "ttft_seconds_total": 8.59,
-        "ttft_seconds_answer": 8.59,
+        "ttft_seconds_total": 8.88,
+        "ttft_seconds_answer": 8.88,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94292,7 +94292,7 @@
       "derived": {
         "throughput_tps": 86,
         "speed_tier": 1,
-        "latency_ttft_seconds": 8.59,
+        "latency_ttft_seconds": 8.88,
         "latency_tier": 1
       }
     },
@@ -94388,9 +94388,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 48,
-        "ttft_seconds_total": 47.32,
-        "ttft_seconds_answer": 47.32,
+        "output_speed_tps": 49,
+        "ttft_seconds_total": 47.78,
+        "ttft_seconds_answer": 47.78,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94405,9 +94405,9 @@
       },
       "short_name": "GPT-6.1 Sol (High)",
       "derived": {
-        "throughput_tps": 48,
+        "throughput_tps": 49,
         "speed_tier": 0,
-        "latency_ttft_seconds": 47.32,
+        "latency_ttft_seconds": 47.78,
         "latency_tier": 0
       }
     },
@@ -94504,8 +94504,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 86,
-        "ttft_seconds_total": 201.16,
-        "ttft_seconds_answer": 201.16,
+        "ttft_seconds_total": 204.81,
+        "ttft_seconds_answer": 204.81,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94522,7 +94522,7 @@
       "derived": {
         "throughput_tps": 86,
         "speed_tier": 1,
-        "latency_ttft_seconds": 201.16,
+        "latency_ttft_seconds": 204.81,
         "latency_tier": 0
       }
     },
@@ -94844,8 +94844,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 45,
-        "ttft_seconds_total": 4.3,
-        "ttft_seconds_answer": 7.32,
+        "ttft_seconds_total": 4.62,
+        "ttft_seconds_answer": 7.63,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94862,7 +94862,7 @@
       "derived": {
         "throughput_tps": 45,
         "speed_tier": 0,
-        "latency_ttft_seconds": 7.32,
+        "latency_ttft_seconds": 7.63,
         "latency_tier": 1
       }
     },
@@ -94958,9 +94958,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 118,
-        "ttft_seconds_total": 8.47,
-        "ttft_seconds_answer": 8.47,
+        "output_speed_tps": 121,
+        "ttft_seconds_total": 8.69,
+        "ttft_seconds_answer": 8.69,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -94975,9 +94975,9 @@
       },
       "short_name": "GPT-6 Sol (High)",
       "derived": {
-        "throughput_tps": 118,
+        "throughput_tps": 121,
         "speed_tier": 2,
-        "latency_ttft_seconds": 8.47,
+        "latency_ttft_seconds": 8.69,
         "latency_tier": 1
       }
     },
@@ -95183,9 +95183,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 194,
-        "ttft_seconds_total": 0.93,
-        "ttft_seconds_answer": 0.93,
+        "output_speed_tps": 209,
+        "ttft_seconds_total": 1.06,
+        "ttft_seconds_answer": 1.06,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95200,9 +95200,9 @@
       },
       "short_name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
       "derived": {
-        "throughput_tps": 194,
+        "throughput_tps": 209,
         "speed_tier": 2,
-        "latency_ttft_seconds": 0.93,
+        "latency_ttft_seconds": 1.06,
         "latency_tier": 2
       }
     },
@@ -95298,9 +95298,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 53,
-        "ttft_seconds_total": 38.67,
-        "ttft_seconds_answer": 38.67,
+        "output_speed_tps": 54,
+        "ttft_seconds_total": 39.19,
+        "ttft_seconds_answer": 39.19,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95315,9 +95315,9 @@
       },
       "short_name": "GPT-6.2 Astra (Xhigh)",
       "derived": {
-        "throughput_tps": 53,
+        "throughput_tps": 54,
         "speed_tier": 1,
-        "latency_ttft_seconds": 38.67,
+        "latency_ttft_seconds": 39.19,
         "latency_tier": 0
       }
     },
@@ -95534,8 +95534,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 62,
-        "ttft_seconds_total": 3.15,
-        "ttft_seconds_answer": 99.4,
+        "ttft_seconds_total": 3.16,
+        "ttft_seconds_answer": 101.42,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95552,7 +95552,7 @@
       "derived": {
         "throughput_tps": 62,
         "speed_tier": 1,
-        "latency_ttft_seconds": 99.4,
+        "latency_ttft_seconds": 101.42,
         "latency_tier": 0
       }
     },
@@ -95648,9 +95648,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 294,
-        "ttft_seconds_total": 1.82,
-        "ttft_seconds_answer": 17.82,
+        "output_speed_tps": 322,
+        "ttft_seconds_total": 1.84,
+        "ttft_seconds_answer": 17.88,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95665,9 +95665,9 @@
       },
       "short_name": "Solar Mini 4",
       "derived": {
-        "throughput_tps": 294,
+        "throughput_tps": 322,
         "speed_tier": 2,
-        "latency_ttft_seconds": 17.82,
+        "latency_ttft_seconds": 17.88,
         "latency_tier": 1
       }
     },
@@ -95763,9 +95763,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 55,
-        "ttft_seconds_total": 5.07,
-        "ttft_seconds_answer": 21.49,
+        "output_speed_tps": 59,
+        "ttft_seconds_total": 5.02,
+        "ttft_seconds_answer": 18.54,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95780,10 +95780,10 @@
       },
       "short_name": "Qwen3.8 27B (Medium)",
       "derived": {
-        "throughput_tps": 55,
+        "throughput_tps": 59,
         "speed_tier": 1,
-        "latency_ttft_seconds": 21.49,
-        "latency_tier": 0
+        "latency_ttft_seconds": 18.54,
+        "latency_tier": 1
       }
     },
     {
@@ -95878,9 +95878,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 80,
-        "ttft_seconds_total": 9.99,
-        "ttft_seconds_answer": 9.99,
+        "output_speed_tps": 79,
+        "ttft_seconds_total": 10.61,
+        "ttft_seconds_answer": 10.61,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -95895,9 +95895,9 @@
       },
       "short_name": "Claude Opus 5 (High)",
       "derived": {
-        "throughput_tps": 80,
+        "throughput_tps": 79,
         "speed_tier": 1,
-        "latency_ttft_seconds": 9.99,
+        "latency_ttft_seconds": 10.61,
         "latency_tier": 1
       }
     },
@@ -95993,9 +95993,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 150,
-        "ttft_seconds_total": 1.29,
-        "ttft_seconds_answer": 14.46,
+        "output_speed_tps": 146,
+        "ttft_seconds_total": 1.28,
+        "ttft_seconds_answer": 15.34,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96010,9 +96010,9 @@
       },
       "short_name": "Inkling Small",
       "derived": {
-        "throughput_tps": 150,
+        "throughput_tps": 146,
         "speed_tier": 2,
-        "latency_ttft_seconds": 14.46,
+        "latency_ttft_seconds": 15.34,
         "latency_tier": 1
       }
     },
@@ -96108,7 +96108,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 303,
+        "output_speed_tps": 294,
         "ttft_seconds_total": 0.71,
         "ttft_seconds_answer": 0.71,
         "end_to_end_500tok": null
@@ -96125,7 +96125,7 @@
       },
       "short_name": "DeepSeek V4.1 Flash (Non-reasoning)",
       "derived": {
-        "throughput_tps": 303,
+        "throughput_tps": 294,
         "speed_tier": 2,
         "latency_ttft_seconds": 0.71,
         "latency_tier": 2
@@ -96224,8 +96224,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 111,
-        "ttft_seconds_total": 9.25,
-        "ttft_seconds_answer": 9.25,
+        "ttft_seconds_total": 9.4,
+        "ttft_seconds_answer": 9.4,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96242,7 +96242,7 @@
       "derived": {
         "throughput_tps": 111,
         "speed_tier": 2,
-        "latency_ttft_seconds": 9.25,
+        "latency_ttft_seconds": 9.4,
         "latency_tier": 1
       }
     },
@@ -96338,9 +96338,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 56,
-        "ttft_seconds_total": 141.45,
-        "ttft_seconds_answer": 141.45,
+        "output_speed_tps": 57,
+        "ttft_seconds_total": 141.26,
+        "ttft_seconds_answer": 141.26,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96355,9 +96355,9 @@
       },
       "short_name": "GPT-6.2 Astra (Max)",
       "derived": {
-        "throughput_tps": 56,
+        "throughput_tps": 57,
         "speed_tier": 1,
-        "latency_ttft_seconds": 141.45,
+        "latency_ttft_seconds": 141.26,
         "latency_tier": 0
       }
     },
@@ -96563,9 +96563,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 455,
-        "ttft_seconds_total": 3.57,
-        "ttft_seconds_answer": 3.57,
+        "output_speed_tps": 452,
+        "ttft_seconds_total": 3.55,
+        "ttft_seconds_answer": 3.55,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96580,9 +96580,9 @@
       },
       "short_name": "Muse Ember (Xhigh)",
       "derived": {
-        "throughput_tps": 455,
+        "throughput_tps": 452,
         "speed_tier": 2,
-        "latency_ttft_seconds": 3.57,
+        "latency_ttft_seconds": 3.55,
         "latency_tier": 2
       }
     },
@@ -96678,9 +96678,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 51,
-        "ttft_seconds_total": 4.91,
-        "ttft_seconds_answer": 21.04,
+        "output_speed_tps": 53,
+        "ttft_seconds_total": 4.96,
+        "ttft_seconds_answer": 21.11,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96695,9 +96695,9 @@
       },
       "short_name": "Qwen3.8 27B (Low)",
       "derived": {
-        "throughput_tps": 51,
+        "throughput_tps": 53,
         "speed_tier": 1,
-        "latency_ttft_seconds": 21.04,
+        "latency_ttft_seconds": 21.11,
         "latency_tier": 0
       }
     },
@@ -96793,9 +96793,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 114,
-        "ttft_seconds_total": 13.8,
-        "ttft_seconds_answer": 13.8,
+        "output_speed_tps": 117,
+        "ttft_seconds_total": 14.91,
+        "ttft_seconds_answer": 14.91,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -96810,9 +96810,9 @@
       },
       "short_name": "Gemini 3.8 Flash (High)",
       "derived": {
-        "throughput_tps": 114,
+        "throughput_tps": 117,
         "speed_tier": 2,
-        "latency_ttft_seconds": 13.8,
+        "latency_ttft_seconds": 14.91,
         "latency_tier": 1
       }
     },
@@ -97028,9 +97028,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 52,
-        "ttft_seconds_total": 2.66,
-        "ttft_seconds_answer": 2.66,
+        "output_speed_tps": 54,
+        "ttft_seconds_total": 2.6,
+        "ttft_seconds_answer": 2.6,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97045,9 +97045,9 @@
       },
       "short_name": "GPT-6.2 Astra (Medium)",
       "derived": {
-        "throughput_tps": 52,
+        "throughput_tps": 54,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.66,
+        "latency_ttft_seconds": 2.6,
         "latency_tier": 2
       }
     },
@@ -97143,9 +97143,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 125,
-        "ttft_seconds_total": 21.84,
-        "ttft_seconds_answer": 21.84,
+        "output_speed_tps": 131,
+        "ttft_seconds_total": 21.48,
+        "ttft_seconds_answer": 21.48,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97160,9 +97160,9 @@
       },
       "short_name": "Muse Spark 1.3 (Max)",
       "derived": {
-        "throughput_tps": 125,
+        "throughput_tps": 131,
         "speed_tier": 2,
-        "latency_ttft_seconds": 21.84,
+        "latency_ttft_seconds": 21.48,
         "latency_tier": 0
       }
     },
@@ -97269,8 +97269,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 101,
-        "ttft_seconds_total": 27.99,
-        "ttft_seconds_answer": 27.99,
+        "ttft_seconds_total": 26.82,
+        "ttft_seconds_answer": 26.82,
         "end_to_end_500tok": {
           "total": 22.68,
           "input": null,
@@ -97292,7 +97292,7 @@
       "derived": {
         "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 27.99,
+        "latency_ttft_seconds": 26.82,
         "latency_tier": 0
       }
     },
@@ -97389,8 +97389,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 82,
-        "ttft_seconds_total": 65.35,
-        "ttft_seconds_answer": 65.35,
+        "ttft_seconds_total": 68.2,
+        "ttft_seconds_answer": 68.2,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97407,7 +97407,7 @@
       "derived": {
         "throughput_tps": 82,
         "speed_tier": 1,
-        "latency_ttft_seconds": 65.35,
+        "latency_ttft_seconds": 68.2,
         "latency_tier": 0
       }
     },
@@ -97503,9 +97503,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 87,
-        "ttft_seconds_total": 10.96,
-        "ttft_seconds_answer": 10.96,
+        "output_speed_tps": 86,
+        "ttft_seconds_total": 11.41,
+        "ttft_seconds_answer": 11.41,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97520,9 +97520,9 @@
       },
       "short_name": "Claude Fable 5.1 (High, Default Fallback)",
       "derived": {
-        "throughput_tps": 87,
+        "throughput_tps": 86,
         "speed_tier": 1,
-        "latency_ttft_seconds": 10.96,
+        "latency_ttft_seconds": 11.41,
         "latency_tier": 1
       }
     },
@@ -97618,9 +97618,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 49,
-        "ttft_seconds_total": 5.82,
-        "ttft_seconds_answer": 5.82,
+        "output_speed_tps": 51,
+        "ttft_seconds_total": 6.18,
+        "ttft_seconds_answer": 6.18,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97635,9 +97635,9 @@
       },
       "short_name": "GPT-6.1 Sol (Medium)",
       "derived": {
-        "throughput_tps": 49,
-        "speed_tier": 0,
-        "latency_ttft_seconds": 5.82,
+        "throughput_tps": 51,
+        "speed_tier": 1,
+        "latency_ttft_seconds": 6.18,
         "latency_tier": 1
       }
     },
@@ -97843,9 +97843,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 59,
-        "ttft_seconds_total": 2.33,
-        "ttft_seconds_answer": 2.33,
+        "output_speed_tps": 62,
+        "ttft_seconds_total": 2.44,
+        "ttft_seconds_answer": 2.44,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97860,9 +97860,9 @@
       },
       "short_name": "GPT-6 Astra (Low)",
       "derived": {
-        "throughput_tps": 59,
+        "throughput_tps": 62,
         "speed_tier": 1,
-        "latency_ttft_seconds": 2.33,
+        "latency_ttft_seconds": 2.44,
         "latency_tier": 2
       }
     },
@@ -97959,8 +97959,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 66,
-        "ttft_seconds_total": 4.3,
-        "ttft_seconds_answer": 80.62,
+        "ttft_seconds_total": 4.44,
+        "ttft_seconds_answer": 85.58,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -97977,7 +97977,7 @@
       "derived": {
         "throughput_tps": 66,
         "speed_tier": 1,
-        "latency_ttft_seconds": 80.62,
+        "latency_ttft_seconds": 85.58,
         "latency_tier": 0
       }
     },
@@ -98073,9 +98073,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 57,
-        "ttft_seconds_total": 5.42,
-        "ttft_seconds_answer": 115.57,
+        "output_speed_tps": 58,
+        "ttft_seconds_total": 5.44,
+        "ttft_seconds_answer": 118.39,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98090,9 +98090,9 @@
       },
       "short_name": "Qwen3.8 27B (Xhigh)",
       "derived": {
-        "throughput_tps": 57,
+        "throughput_tps": 58,
         "speed_tier": 1,
-        "latency_ttft_seconds": 115.57,
+        "latency_ttft_seconds": 118.39,
         "latency_tier": 0
       }
     },
@@ -98189,8 +98189,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 64,
-        "ttft_seconds_total": 3.56,
-        "ttft_seconds_answer": 91.5,
+        "ttft_seconds_total": 3.48,
+        "ttft_seconds_answer": 93.99,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98207,7 +98207,7 @@
       "derived": {
         "throughput_tps": 64,
         "speed_tier": 1,
-        "latency_ttft_seconds": 91.5,
+        "latency_ttft_seconds": 93.99,
         "latency_tier": 0
       }
     },
@@ -98413,9 +98413,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 64,
-        "ttft_seconds_total": 4.14,
-        "ttft_seconds_answer": 34.66,
+        "output_speed_tps": 67,
+        "ttft_seconds_total": 4.16,
+        "ttft_seconds_answer": 35.83,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98430,9 +98430,9 @@
       },
       "short_name": "Hy3",
       "derived": {
-        "throughput_tps": 64,
+        "throughput_tps": 67,
         "speed_tier": 1,
-        "latency_ttft_seconds": 34.66,
+        "latency_ttft_seconds": 35.83,
         "latency_tier": 0
       }
     },
@@ -98528,9 +98528,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 47,
-        "ttft_seconds_total": 181.55,
-        "ttft_seconds_answer": 181.55,
+        "output_speed_tps": 49,
+        "ttft_seconds_total": 179.02,
+        "ttft_seconds_answer": 179.02,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98545,9 +98545,9 @@
       },
       "short_name": "GPT-6.1 Sol (Max)",
       "derived": {
-        "throughput_tps": 47,
+        "throughput_tps": 49,
         "speed_tier": 0,
-        "latency_ttft_seconds": 181.55,
+        "latency_ttft_seconds": 179.02,
         "latency_tier": 0
       }
     },
@@ -98644,8 +98644,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 79,
-        "ttft_seconds_total": 36.78,
-        "ttft_seconds_answer": 36.78,
+        "ttft_seconds_total": 38.34,
+        "ttft_seconds_answer": 38.34,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98662,7 +98662,7 @@
       "derived": {
         "throughput_tps": 79,
         "speed_tier": 1,
-        "latency_ttft_seconds": 36.78,
+        "latency_ttft_seconds": 38.34,
         "latency_tier": 0
       }
     },
@@ -98768,9 +98768,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 102,
-        "ttft_seconds_total": 14.83,
-        "ttft_seconds_answer": 14.83,
+        "output_speed_tps": 103,
+        "ttft_seconds_total": 14.41,
+        "ttft_seconds_answer": 14.41,
         "end_to_end_500tok": {
           "total": 14.98,
           "input": null,
@@ -98790,9 +98790,9 @@
       },
       "short_name": "Claude Sonnet 5 (high)",
       "derived": {
-        "throughput_tps": 102,
+        "throughput_tps": 103,
         "speed_tier": 2,
-        "latency_ttft_seconds": 14.83,
+        "latency_ttft_seconds": 14.41,
         "latency_tier": 1
       }
     },
@@ -98888,9 +98888,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 91,
-        "ttft_seconds_total": 8.9,
-        "ttft_seconds_answer": 8.9,
+        "output_speed_tps": 88,
+        "ttft_seconds_total": 9.12,
+        "ttft_seconds_answer": 9.12,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -98905,9 +98905,9 @@
       },
       "short_name": "Grok 4.6 (Low)",
       "derived": {
-        "throughput_tps": 91,
+        "throughput_tps": 88,
         "speed_tier": 1,
-        "latency_ttft_seconds": 8.9,
+        "latency_ttft_seconds": 9.12,
         "latency_tier": 1
       }
     },
@@ -99113,9 +99113,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 133,
-        "ttft_seconds_total": 43.45,
-        "ttft_seconds_answer": 43.45,
+        "output_speed_tps": 135,
+        "ttft_seconds_total": 43.49,
+        "ttft_seconds_answer": 43.49,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99130,9 +99130,9 @@
       },
       "short_name": "GPT-6 Sol (Max)",
       "derived": {
-        "throughput_tps": 133,
+        "throughput_tps": 135,
         "speed_tier": 2,
-        "latency_ttft_seconds": 43.45,
+        "latency_ttft_seconds": 43.49,
         "latency_tier": 0
       }
     },
@@ -99229,8 +99229,8 @@
       "output_tokens_per_task": null,
       "performance": {
         "output_speed_tps": 95,
-        "ttft_seconds_total": 16.98,
-        "ttft_seconds_answer": 16.98,
+        "ttft_seconds_total": 16.81,
+        "ttft_seconds_answer": 16.81,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99247,7 +99247,7 @@
       "derived": {
         "throughput_tps": 95,
         "speed_tier": 1,
-        "latency_ttft_seconds": 16.98,
+        "latency_ttft_seconds": 16.81,
         "latency_tier": 1
       }
     },
@@ -99343,9 +99343,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 76,
+        "output_speed_tps": 74,
         "ttft_seconds_total": 1.88,
-        "ttft_seconds_answer": 3.68,
+        "ttft_seconds_answer": 4.25,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99360,9 +99360,9 @@
       },
       "short_name": "GLM-5.3 (Low)",
       "derived": {
-        "throughput_tps": 76,
+        "throughput_tps": 74,
         "speed_tier": 1,
-        "latency_ttft_seconds": 3.68,
+        "latency_ttft_seconds": 4.25,
         "latency_tier": 2
       }
     },
@@ -99458,7 +99458,7 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 50,
+        "output_speed_tps": 52,
         "ttft_seconds_total": 1.94,
         "ttft_seconds_answer": 1.94,
         "end_to_end_500tok": null
@@ -99475,7 +99475,7 @@
       },
       "short_name": "GPT-6.2 Astra (Low)",
       "derived": {
-        "throughput_tps": 50,
+        "throughput_tps": 52,
         "speed_tier": 1,
         "latency_ttft_seconds": 1.94,
         "latency_tier": 2
@@ -99573,9 +99573,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 82,
-        "ttft_seconds_total": 1.64,
-        "ttft_seconds_answer": 44.26,
+        "output_speed_tps": 78,
+        "ttft_seconds_total": 1.66,
+        "ttft_seconds_answer": 52.32,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99590,9 +99590,9 @@
       },
       "short_name": "GLM-5.3 (Max)",
       "derived": {
-        "throughput_tps": 82,
+        "throughput_tps": 78,
         "speed_tier": 1,
-        "latency_ttft_seconds": 44.26,
+        "latency_ttft_seconds": 52.32,
         "latency_tier": 0
       }
     },
@@ -99688,9 +99688,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 115,
-        "ttft_seconds_total": 1.34,
-        "ttft_seconds_answer": 1.34,
+        "output_speed_tps": 118,
+        "ttft_seconds_total": 1.33,
+        "ttft_seconds_answer": 1.33,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99705,9 +99705,9 @@
       },
       "short_name": "GPT-6 Sol (Non-reasoning)",
       "derived": {
-        "throughput_tps": 115,
+        "throughput_tps": 118,
         "speed_tier": 2,
-        "latency_ttft_seconds": 1.34,
+        "latency_ttft_seconds": 1.33,
         "latency_tier": 2
       }
     },
@@ -99803,9 +99803,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 273,
-        "ttft_seconds_total": 7.67,
-        "ttft_seconds_answer": 7.67,
+        "output_speed_tps": 270,
+        "ttft_seconds_total": 7.89,
+        "ttft_seconds_answer": 7.89,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99820,9 +99820,9 @@
       },
       "short_name": "Muse Spark 1.3 (Xhigh)",
       "derived": {
-        "throughput_tps": 273,
+        "throughput_tps": 270,
         "speed_tier": 2,
-        "latency_ttft_seconds": 7.67,
+        "latency_ttft_seconds": 7.89,
         "latency_tier": 1
       }
     },
@@ -99918,9 +99918,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 93,
-        "ttft_seconds_total": 20.02,
-        "ttft_seconds_answer": 20.02,
+        "output_speed_tps": 91,
+        "ttft_seconds_total": 20.79,
+        "ttft_seconds_answer": 20.79,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -99935,9 +99935,9 @@
       },
       "short_name": "Grok 4.6 (Xhigh)",
       "derived": {
-        "throughput_tps": 93,
+        "throughput_tps": 91,
         "speed_tier": 1,
-        "latency_ttft_seconds": 20.02,
+        "latency_ttft_seconds": 20.79,
         "latency_tier": 0
       }
     },
@@ -100033,9 +100033,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 124,
-        "ttft_seconds_total": 18.01,
-        "ttft_seconds_answer": 18.01,
+        "output_speed_tps": 127,
+        "ttft_seconds_total": 18.41,
+        "ttft_seconds_answer": 18.41,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100050,9 +100050,9 @@
       },
       "short_name": "GPT-6 Sol (Xhigh)",
       "derived": {
-        "throughput_tps": 124,
+        "throughput_tps": 127,
         "speed_tier": 2,
-        "latency_ttft_seconds": 18.01,
+        "latency_ttft_seconds": 18.41,
         "latency_tier": 1
       }
     },
@@ -100148,9 +100148,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 270,
-        "ttft_seconds_total": 0.72,
-        "ttft_seconds_answer": 30.35,
+        "output_speed_tps": 273,
+        "ttft_seconds_total": 0.7,
+        "ttft_seconds_answer": 30.53,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100165,9 +100165,9 @@
       },
       "short_name": "DeepSeek V4.1 Flash (Max)",
       "derived": {
-        "throughput_tps": 270,
+        "throughput_tps": 273,
         "speed_tier": 2,
-        "latency_ttft_seconds": 30.35,
+        "latency_ttft_seconds": 30.53,
         "latency_tier": 0
       }
     },
@@ -100263,9 +100263,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 477,
-        "ttft_seconds_total": 5.29,
-        "ttft_seconds_answer": 5.29,
+        "output_speed_tps": 472,
+        "ttft_seconds_total": 5.32,
+        "ttft_seconds_answer": 5.32,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100280,9 +100280,9 @@
       },
       "short_name": "Muse Ember (Max)",
       "derived": {
-        "throughput_tps": 477,
+        "throughput_tps": 472,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.29,
+        "latency_ttft_seconds": 5.32,
         "latency_tier": 1
       }
     },
@@ -100608,9 +100608,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 56,
-        "ttft_seconds_total": 49.28,
-        "ttft_seconds_answer": 49.28,
+        "output_speed_tps": 57,
+        "ttft_seconds_total": 49,
+        "ttft_seconds_answer": 49,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100625,9 +100625,9 @@
       },
       "short_name": "GPT-6 Astra (High)",
       "derived": {
-        "throughput_tps": 56,
+        "throughput_tps": 57,
         "speed_tier": 1,
-        "latency_ttft_seconds": 49.28,
+        "latency_ttft_seconds": 49,
         "latency_tier": 0
       }
     },
@@ -100838,9 +100838,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 269,
-        "ttft_seconds_total": 2.05,
-        "ttft_seconds_answer": 5.18,
+        "output_speed_tps": 276,
+        "ttft_seconds_total": 2.08,
+        "ttft_seconds_answer": 5.45,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100855,9 +100855,9 @@
       },
       "short_name": "Ling 3.0 Flash",
       "derived": {
-        "throughput_tps": 269,
+        "throughput_tps": 276,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.18,
+        "latency_ttft_seconds": 5.45,
         "latency_tier": 1
       }
     },
@@ -100953,9 +100953,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 45,
-        "ttft_seconds_total": 2.69,
-        "ttft_seconds_answer": 2.69,
+        "output_speed_tps": 47,
+        "ttft_seconds_total": 2.73,
+        "ttft_seconds_answer": 2.73,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -100970,9 +100970,9 @@
       },
       "short_name": "GPT-6.1 Sol (Low)",
       "derived": {
-        "throughput_tps": 45,
+        "throughput_tps": 47,
         "speed_tier": 0,
-        "latency_ttft_seconds": 2.69,
+        "latency_ttft_seconds": 2.73,
         "latency_tier": 2
       }
     },
@@ -101068,8 +101068,8 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 172,
-        "ttft_seconds_total": 1.52,
+        "output_speed_tps": 186,
+        "ttft_seconds_total": 1.51,
         "ttft_seconds_answer": 1.84,
         "end_to_end_500tok": null
       },
@@ -101085,7 +101085,7 @@
       },
       "short_name": "GLM-5.2 (Non-reasoning)",
       "derived": {
-        "throughput_tps": 172,
+        "throughput_tps": 186,
         "speed_tier": 2,
         "latency_ttft_seconds": 1.84,
         "latency_tier": 2
@@ -101183,9 +101183,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 64,
-        "ttft_seconds_total": 6.01,
-        "ttft_seconds_answer": 6.01,
+        "output_speed_tps": 65,
+        "ttft_seconds_total": 5.94,
+        "ttft_seconds_answer": 5.94,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -101200,9 +101200,9 @@
       },
       "short_name": "GPT-6 Astra (Medium)",
       "derived": {
-        "throughput_tps": 64,
+        "throughput_tps": 65,
         "speed_tier": 1,
-        "latency_ttft_seconds": 6.01,
+        "latency_ttft_seconds": 5.94,
         "latency_tier": 1
       }
     },
@@ -101418,9 +101418,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 100,
-        "ttft_seconds_total": 5.09,
-        "ttft_seconds_answer": 5.09,
+        "output_speed_tps": 101,
+        "ttft_seconds_total": 4.85,
+        "ttft_seconds_answer": 4.85,
         "end_to_end_500tok": {
           "total": 11.46,
           "input": null,
@@ -101440,10 +101440,10 @@
       },
       "short_name": "Claude Sonnet 5 (medium)",
       "derived": {
-        "throughput_tps": 100,
+        "throughput_tps": 101,
         "speed_tier": 2,
-        "latency_ttft_seconds": 5.09,
-        "latency_tier": 1
+        "latency_ttft_seconds": 4.85,
+        "latency_tier": 2
       }
     },
     {
@@ -101648,9 +101648,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 159,
-        "ttft_seconds_total": 1.27,
-        "ttft_seconds_answer": 10.01,
+        "output_speed_tps": 153,
+        "ttft_seconds_total": 1.25,
+        "ttft_seconds_answer": 10.59,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -101665,9 +101665,9 @@
       },
       "short_name": "Inkling Small (High)",
       "derived": {
-        "throughput_tps": 159,
+        "throughput_tps": 153,
         "speed_tier": 2,
-        "latency_ttft_seconds": 10.01,
+        "latency_ttft_seconds": 10.59,
         "latency_tier": 1
       }
     },
@@ -101763,9 +101763,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 115,
-        "ttft_seconds_total": 4.14,
-        "ttft_seconds_answer": 4.14,
+        "output_speed_tps": 116,
+        "ttft_seconds_total": 4.3,
+        "ttft_seconds_answer": 4.3,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -101780,9 +101780,9 @@
       },
       "short_name": "Gemini 3.8 Flash (Low)",
       "derived": {
-        "throughput_tps": 115,
+        "throughput_tps": 116,
         "speed_tier": 2,
-        "latency_ttft_seconds": 4.14,
+        "latency_ttft_seconds": 4.3,
         "latency_tier": 2
       }
     },
@@ -101878,9 +101878,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 53,
-        "ttft_seconds_total": 19.57,
-        "ttft_seconds_answer": 19.57,
+        "output_speed_tps": 55,
+        "ttft_seconds_total": 19.63,
+        "ttft_seconds_answer": 19.63,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -101895,9 +101895,9 @@
       },
       "short_name": "GPT-6.2 Astra (High)",
       "derived": {
-        "throughput_tps": 53,
+        "throughput_tps": 55,
         "speed_tier": 1,
-        "latency_ttft_seconds": 19.57,
+        "latency_ttft_seconds": 19.63,
         "latency_tier": 1
       }
     },
@@ -101993,9 +101993,9 @@
       "time_per_task_seconds": null,
       "output_tokens_per_task": null,
       "performance": {
-        "output_speed_tps": 84,
-        "ttft_seconds_total": 4.48,
-        "ttft_seconds_answer": 4.48,
+        "output_speed_tps": 85,
+        "ttft_seconds_total": 4.75,
+        "ttft_seconds_answer": 4.75,
         "end_to_end_500tok": null
       },
       "output_speed_by_prompt_length": [],
@@ -102010,9 +102010,9 @@
       },
       "short_name": "Claude Opus 5 (Medium)",
       "derived": {
-        "throughput_tps": 84,
+        "throughput_tps": 85,
         "speed_tier": 1,
-        "latency_ttft_seconds": 4.48,
+        "latency_ttft_seconds": 4.75,
         "latency_tier": 2
       }
     }

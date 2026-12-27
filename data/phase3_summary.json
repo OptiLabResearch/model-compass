@@ -1,10 +1,10 @@
 {
   "version": 2,
   "phase": 3,
-  "generated_at": "2026-12-27T03:42:33Z",
+  "generated_at": "2026-12-27T22:43:52Z",
   "sources": {
     "aa_models": 828,
-    "openrouter_observations": 181,
+    "openrouter_observations": 79,
     "endpoint_accuracy_observations": 13,
     "endpoint_accuracy_models": 1,
     "endpoint_accuracy_index_versions": [
@@ -15,46 +15,42 @@
   },
   "identity": {
     "aa_model_count": 828,
-    "openrouter_model_count": 73,
-    "openrouter_endpoint_count": 181,
+    "openrouter_model_count": 24,
+    "openrouter_endpoint_count": 79,
     "aa_endpoint_count": 13,
     "aa_provider_count": 13,
-    "openrouter_provider_count": 23,
+    "openrouter_provider_count": 19,
     "unique_unresolved_model_ids": [
-      "openai/gpt-5.2-codex",
-      "openai/gpt-5.4-pro",
-      "openai/gpt-5.6-luna",
-      "openai/gpt-5.6-sol",
-      "openai/gpt-6-astra",
-      "openai/o3-mini-high",
-      "openai/o4-mini-high"
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.2-astra",
+      "openai/gpt-6.2-sol",
+      "openai/gpt-6.3-astra"
     ],
     "model_mappings": {
       "verified": 0,
       "manual": 1,
-      "candidate": 12
+      "candidate": 0
     },
     "model_mapping_methods": {
-      "manual_alias": 1,
-      "source_metadata_exact": 12
+      "manual_alias": 1
     },
     "model_ambiguity_methods": {
-      "source_metadata_exact": 11,
-      "unclassified": 42
+      "source_metadata_exact": 1,
+      "unclassified": 18
     },
     "model_resolution_methods": {
       "manual_alias": 1,
-      "source_metadata_exact": 23,
-      "unclassified": 42
+      "source_metadata_exact": 1,
+      "unclassified": 18
     },
     "endpoint_mappings": {
       "verified": 0,
       "manual": 1,
       "candidate": 0
     },
-    "unresolved_models": 7,
-    "unresolved_endpoints": 180,
-    "ambiguous": 53,
+    "unresolved_models": 4,
+    "unresolved_endpoints": 78,
+    "ambiguous": 19,
     "conflict": 0
   },
   "gate_d": {
