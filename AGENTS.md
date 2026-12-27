@@ -15,14 +15,14 @@ dependency-free static comparison site and deterministic data pipelines.
 
 - `docs/PROJECT.md` — stable scope and non-goals.
 - `docs/ARCHITECTURE.md` — data flow, source authority, and identity boundaries.
-- `docs/STATUS.md` — current phase, branch, blockers, and next action.
+- `docs/STATUS.md` — current capabilities, limitations and next actions.
 - `docs/ROADMAP.md` — phase order and acceptance outcomes.
 - `docs/DEVELOPMENT.md` — task routing, safe checks, and validation scopes.
-- `docs/plans/active/` — active implementation plans.
+- `docs/plans/active/` — implementation plans when present. See STATUS for the current plan.
 - `docs/reports/` — accepted evidence; historical reports are archived.
 - `scripts/aa/README.md` — detailed source and pipeline operation.
 
-Read `docs/STATUS.md` and its active plan before roadmap work.
+Read `docs/STATUS.md` and any linked active plan before roadmap work.
 
 ## Task routing and context scope
 
@@ -76,7 +76,7 @@ Python 3.12+ and Node.js 20+ are used by CI.
 - `python3 scripts/check.py --scope quick` (use other scopes from the development guide)
 - `python3 scripts/model_compass.py <command> [--limit N] [--compact]`; use `--full` for complete records
 - `python3 -m scripts.aa.orchestrate [--offline|--no-api|--no-snapshot|--refresh]`
-- `python3 scripts/build_site_from_aa.py [--as-of YYYY-MM-DD]`
+- `python3 scripts/build_site_from_aa.py --days 0 [--as-of YYYY-MM-DD]`
 - `python3 scripts/export_history_csv.py [--date YYYY-MM-DD]`
 - `python3 scripts/export_benchmarks_json.py`
 - `python3 -m scripts.aa.phase3_artifacts`
@@ -89,7 +89,7 @@ write generated artifacts; use temporary output paths for replay tests.
 
 ## Credentials and conventions
 
-Use an ignored repository-root `.env` with mode `0600` for the optional
+Use approved secret injection or an ignored root `.env` with mode `0600` for the optional
 `AA_API_KEY`. Never read, print, commit, paste, or deploy credential values.
 Keep Python at four-space indentation and JavaScript at two spaces. Missing
 metrics remain unknown, not zero. Preserve strict CSP, public output

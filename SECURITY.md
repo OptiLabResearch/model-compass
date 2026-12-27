@@ -22,4 +22,11 @@ The live site and the latest commit on `main` are supported. Old deployments, fo
 
 ## Security boundaries
 
-The public site is intentionally static and does not accept accounts, uploads, payments, or user-submitted content. Reports about browser injection, deployment exposure, data-pipeline integrity, credential handling, GitHub Actions, or the published dataset are in scope.
+The site runs calculations locally. Shared URL fragments can contain searches,
+workload assumptions, budgets and selected models. Redact these values before
+attaching a link or screenshot. Watchlists live in browser storage.
+
+Only `public/` belongs in the site deployment. Treat all committed files as
+visible to repository readers, including observations outside the site.
+Keep credentials and personal access settings out of Git.
+ Reports about browser injection, deployment exposure, data-pipeline integrity, credential handling, GitHub Actions, or the published dataset are in scope.

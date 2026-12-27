@@ -57,6 +57,8 @@ model-count-drop protection. Both the active rich builder and the retained
 Free-API compatibility path use it; `scripts/validate_site.py` validates the
 same contract directly.
 
+The weekly job and local refresh pass `--days 0` for the full catalog.
+Omitting the flag uses the builder's limited release window.
 The builder accepts `--as-of YYYY-MM-DD`. If omitted, it uses the rich dataset's
 `generated_at` date, so replaying the same rich input produces the same release
 window and metadata rather than depending on the machine clock.
@@ -64,6 +66,19 @@ window and metadata rather than depending on the machine clock.
 Missing benchmark or pricing values remain unknown, not zero. Public output
 must preserve strict CSP, allowlisted outbound URLs, atomic writes, and the
 frontend's established schema.
+
+## Browser and history
+
+- `public/assets/models.js` filters and sorts records in memory before rendering
+  one page. Model slugs identify selected variants. URL fragments preserve
+  shareable state. Browser storage holds watchlists and column preferences.
+- `scripts/export_history_csv.py` writes dated snapshots under `data/history/`.
+  Older snapshots can lack index versions. A missing measurement is a gap.
+- `scripts/export_public_extras.py` builds the compact summary, schema,
+  alerts and trends. The summary contains a subset of the full model list.
+  Check timestamps before combining artifacts from different builds.
+- The browser guide ranks filtered candidates using task and speed settings.
+  The CLI profiles below operate separately on repository data.
 
 ## Identity and recommendation boundary
 

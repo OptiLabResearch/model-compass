@@ -4,7 +4,8 @@ Describe the user-visible effect and why the change is needed.
 
 ## Verification
 
-- [ ] `python3 scripts/validate_site.py`
+- [ ] `python3 scripts/check.py --scope auto`
+- [ ] Ran `--scope all` for broad or data changes, if applicable
 - [ ] Tested the affected interactions locally
 - [ ] Checked light and dark themes when UI changed
 - [ ] Included screenshots for visible UI changes

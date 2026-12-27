@@ -4,21 +4,9 @@ Adapters that collect Artificial Analysis model data into a single private
 normalized dataset for model-selection decisions. The rich pipeline is active;
 the older Free-API/page-scrape script remains only for compatibility and tests.
 
-## Why this exists
-
-The retained compatibility pipeline (`scripts/fetch_aa_models.py`) can build
-`public/data/models.json` from the Free API plus a best-effort page scrape, but it
-is not used by the site refresh.
-For internal model-selection/orchestration we wanted the **richest practical
-dataset** AA exposes publicly, not the narrow Free-API subset, and we wanted it
-robust to AA changing its site.
-
-Live investigation (2026-08-21) found that AA's own leaderboard page ships the
-**complete** model table via a Next.js React Server Components payload — far
-richer than the Free API (which drops blending, percentiles, many benchmarks,
-metadata) and than the legacy page scrape. The RSC structure had already
-drifted again (camelCase `rows[]`, not the reference parser's snake_case
-`hostsModels`), confirming a robust adapter is needed.
+Run commands from the repository root. Start with [local queries](#local-queries)
+for read-only inspection or the [development guide](../../docs/DEVELOPMENT.md)
+for offline tests. Only [refresh operations](#weekly-refresh) need live sources.
 
 ## Sources
 
@@ -48,96 +36,66 @@ fields + bounds), `http.py` (retries/backoff/rate-limit/atomic/cache),
 - `data/identity_aliases.json` — small versioned set of audited exact manual mappings.
 - `data/aa_cache/` — raw payloads (git-ignored), for reproducibility/debugging.
 
-## Commands
+## Local queries
 
-For task routing, safe output boundaries, focused test selectors, and the
-canonical validation matrix, read [`docs/DEVELOPMENT.md`](../../docs/DEVELOPMENT.md).
-The commands below are operational examples; acquisition and generation
-commands may use the network, credentials, caches, or write generated files.
+Use bounded results by default. Add `--full` only for a specific record-level
+investigation. Run `python3 scripts/model_compass.py --help` for all commands.
 
 ```bash
-# Build the dataset (RSC + snapshot; API used if AA_API_KEY set)
-python3 -m scripts.aa.orchestrate
-# Flags: --no-api --no-snapshot --offline (stale-only) --refresh (bypass cache)
-
-# Cross-validate RSC vs snapshot (and vs API with AA_API_KEY)
-python3 scripts/aa/crossvalidate.py --api
-
-# Query layer demo (best coding/value/agentic/speed/backup)
-python3 scripts/aa/demo_query.py
-
-# Stable decision CLI (bounded JSON output by default)
 python3 scripts/model_compass.py recommend coding --limit 10 --compact
 python3 scripts/model_compass.py recommend best-overall --limit 10
 python3 scripts/model_compass.py recommend available-to-me --limit 10
 python3 scripts/model_compass.py recommend marginal-cost-aware --limit 10
-python3 scripts/model_compass.py pareto intelligence_index cost
-python3 scripts/model_compass.py backup <slug>
 python3 scripts/model_compass.py agents
-python3 scripts/model_compass.py recommend-agent coding_agent_index
-python3 scripts/model_compass.py endpoint-accuracy glm-5-2
-python3 scripts/model_compass.py recommend-provider glm-5-2 --profile accuracy-first --require-accuracy-evidence
+python3 scripts/model_compass.py recommend-agent cost
+python3 scripts/model_compass.py endpoint-accuracy gpt-oss-120b
 python3 scripts/model_compass.py identity-health
+python3 scripts/model_compass.py unresolved-identities --limit 10
+```
 
-# Reproduce the Phase 3 Gate-D inputs and deterministic derived artifacts
-python3 scripts/aa/openrouter_source.py --max-endpoints 25
+For `available-to-me`, the ignored `.model-compass-access.json` contains
+entries like `{"models":{"model-slug":{"available":true}}}`. Replace the
+placeholder with a real slug. Only boolean true qualifies. See the
+[profile definitions](../../docs/ARCHITECTURE.md#decision-profiles).
+
+## Weekly refresh
+
+The [workflow](../../.github/workflows/refresh.yml) runs Sundays at 19:00 UTC.
+The [daily canary](../../.github/workflows/canary.yml) checks upstream RSC
+contracts at 08:15 UTC. The weekly refresh job can write repository contents.
+A separate failure job can open or update a tracking issue.
+
+**Maintainers only.** These steps contact upstream services and overwrite
+generated files. Use a clean branch for an authorized refresh. Supply optional
+`AA_API_KEY` through approved secret injection. Keep local secrets out of Git.
+Run in order and stop on failure.
+
+```bash
+set -e
+python3 -m scripts.aa.orchestrate
+refresh_date=$(date -u +%F)
+python3 scripts/build_site_from_aa.py --days 0 --as-of "$refresh_date"
+python3 scripts/release_articles.py --refresh
+python3 scripts/export_history_csv.py --date "$refresh_date"
+python3 scripts/export_benchmarks_json.py
+python3 scripts/export_public_extras.py
+python3 scripts/aa/openrouter_source.py --max-endpoints 25 --always-include openai/gpt-oss-120b
 python3 -m scripts.aa.endpoint_accuracy gpt-oss-120b
 python3 -m scripts.aa.coding_agent_source
 python3 -m scripts.aa.phase3_artifacts
-
-# Offline unit tests (drift detection, scaling, dedup, merge, NaN)
-python3 scripts/aa/tests/test_pipeline.py --test test_rsc_extract_normalize_roundtrip
+python3 scripts/check.py --scope all
+git status --short
 ```
 
-The `available-to-me` profile is fail-closed: supply an ignored local access
-overlay such as `{"models": {"model-slug": {"available": true}}}` and only
-explicit boolean availability is admitted. `best-overall` uses the
-intelligence index with 0.85 quality, 0.10 speed, and 0.05 blended 3:1 cost
-weights. `marginal-cost-aware` requires a known blended 3:1 cost and explains
-quality gained per extra dollar over the best cheaper candidate.
+Review counts, freshness, source errors and coverage in
+`data/aa_pipeline_report.json` before committing. Compare generated paths
+against the workflow allowlist. Keep raw caches out of commits. The local
+`refresh.sh` has different fallback and observation behavior.
 
-## Using the query layer
-
-```python
-import sys; sys.path.insert(0, 'scripts')
-from aa.query import AADB
-db = AADB('data/aa_models_v2.json')
-
-db.recommend('best-overall', limit=10)   # quality/speed/cost profile
-db.recommend('marginal-cost-aware', limit=10)
-# For local availability, pass {'slug': {'available': True}} as access=...
-
-db.best_coding(10)                       # best coding models
-db.best_agentic(10)                      # best agentic models
-db.best_for_benchmark('mmlu_pro', 10)    # best for a specific benchmark
-db.value_intelligence_per_dollar(10)     # IQ per $ (3:1 blend)
-db.value_intelligence_per_task(10)       # IQ per $ of running AA's eval
-db.quality_vs_speed(10)                  # quality with throughput
-db.backup_candidates(gap=5)              # close-to-best, cross-vendor
-db.fastest(10); db.cheapest_1m(10)       # speed / cost rankings
-db.get('gpt-5-6-luna-low')               # fetch one record by slug
-```
-
-## Refresh / update
-
-Runs in the weekly GitHub workflow (`.github/workflows/refresh.yml`, Sundays
-19:00 UTC) before public derivation; `data/aa_models_v2.json` and
-`data/aa_pipeline_report.json` are committed when changed. Local refresh is the
-`orchestrate` command above.
-
-## Field / benchmark coverage
-
-Coverage varies by source and is recorded in
-`data/aa_pipeline_report.json` on every refresh:
-
-- intelligence, metadata, licensing, benchmark, performance, and pricing
-  coverage varies by source and is recorded in the generated pipeline report.
-
-**Not available from any public source:** `math_index` (AA does not expose it).
-The official Free API also omits blending, percentile performance, context
-window, parameters, and licensing — the RSC/snapshot sources fill those. To get
-everything the Free API hides (blended pricing, percentiles, provider-level,
-time-series) you would need a **Pro** or **Commercial** key.
+For parser work prefer offline tests. The orchestrator's `--offline` flag
+uses cached sources but can still write artifacts. The public builder accepts
+`--rich`, `--output` and `--as-of` for isolated replay. Keep `--days 0` for
+catalog parity. Use a temporary output path outside the deployment tree.
 
 ## Fail-visible behaviour if AA changes its site
 
@@ -156,7 +114,7 @@ measurement date, and point-in-time provenance. Coding-agent metric views are
 merged by the source-declared variant label and keep harness/model/configuration
 text separate from canonical model IDs. The weekly refresh acquires only the
 audited Gate-D Endpoint Accuracy cohort and fails closed if its current evidence
-cannot be fetched; broader source-contract and coverage work remains Phase 4.
+cannot be fetched. See the [Phase 4 report](../../docs/reports/phase-4-source-contracts.md) for coverage limits.
 To adapt to an AA change: fetch the current leaderboard RSC, inspect the raw
 payload in `data/aa_cache/`, then update `_extract_rows` / `normalize_row` in
 `rsc_source.py` and bump `RSC_PARSER_VERSION` in `source_base.py`.

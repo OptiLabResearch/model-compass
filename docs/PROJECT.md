@@ -1,6 +1,12 @@
 # Project
 
-Model Compass is a durable, Codex-first recommendation and model-intelligence project. It combines source-specific evidence into explainable model, provider, and agent decisions while preserving provenance and uncertainty.
+Model Compass helps people choose an AI model for a task and budget.
+The [public site](../README.md#choose-a-model) compares configurations and
+estimates costs. The [local CLI](../scripts/aa/README.md#local-queries)
+also evaluates providers and coding agents using separate evidence.
+
+See [architecture](ARCHITECTURE.md) for data boundaries and [status](STATUS.md)
+for current work.
 
 ## Scope
 

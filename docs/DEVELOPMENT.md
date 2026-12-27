@@ -15,8 +15,7 @@ failure requires it.
 | Generated data or refresh | `data/AGENTS.md`, `docs/STATUS.md`, active plan, pipeline README | `python3 scripts/check.py --scope all` after generation | editing generated output by hand |
 | Documentation or workflow | `docs/AGENTS.md`, `docs/PROJECT.md`, relevant current document | `python3 scripts/check.py --scope auto` | archived reports and duplicated command catalogs |
 
-For roadmap work, read `docs/STATUS.md` and the applicable file in
-`docs/plans/active/` before the roadmap. Read the nearest `AGENTS.md`; nested
+For roadmap work, read `docs/STATUS.md` and any active plan it links before the roadmap. Read the nearest `AGENTS.md`; nested
 guidance narrows the root agreements.
 
 ## Validation scopes
@@ -52,6 +51,24 @@ python3 scripts/aa/tests/test_pipeline.py --list
 python3 scripts/aa/tests/test_pipeline.py --test test_rsc_extract_normalize_roundtrip
 python3 scripts/aa/tests/test_identity_contracts.py --test test_merge_preserves_source_qualified_evidence
 ```
+
+## Browser verification
+
+Start the [local server](../README.md#run-locally). With an existing
+`playwright-core` module and compatible Chromium, run this from a second shell.
+
+```bash
+node scripts/test_site.cjs
+```
+
+Set `COMPASS_URL` to override `http://127.0.0.1:8000/`. The smoke test
+simulates one failed JSON request to exercise Retry. This optional test runs
+separately from `--scope all`. Python's local server does not apply the
+deployment headers in `public/_headers`.
+
+For manual checks, try desktop and narrow screens, both themes, keyboard
+sorting and drawer focus return. Change filters, select across pages, reload
+a comparison link, and verify that private quotes stay out of the URL.
 
 ## Output and command safety
 

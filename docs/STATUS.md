@@ -1,12 +1,33 @@
-# Status
+# Project status
 
-- **Accepted baseline:** Phase 5 merged to `main` (`655734d` / `bbc9589`); AA v5 RSC upgrade, cache deduplication, and `2026-12-26` refresh merged directly on `main` (`0eb7f6c`, `a4aacca`, `66a1fec`).
-- **Active phase:** Maintenance & Phase 6 — history and alerts (partially started via daily history CSV/delta snapshots and `changelog.json`).
-- **Active branch / PR:** `main` (clean, no open PRs or stale feature branches).
-- **Verified:** On 2026-12-26, upgraded `rsc_source.py` (`0.3.0`), `coding_agent_source.py` (`0.3.0`), and `endpoint_accuracy.py` (`0.5.0`) to AA's modern `rsc: 1` contracts (`initialModels`/`initialRows`/`rows`/`hostModels`), added UUID (`orig_id`) merge reconciliation, exposed v5 benchmarks (`terminalbench_4_1`, `frontiercode_2_0`, `hle_diamond`, etc.), deduplicated `data/aa_cache/` writes, retired the obsolete `deepinfra/turbo` alias, added `release_articles.py` / `changelog.json`, bumped `actions/setup-python` to `7.1.0`, and refreshed all live datasets (`828` models, `599/828` rich metrics, `15` Phase 3 mappings, `0` conflicts). `python3 scripts/check.py --scope all` passes (`20/20`) and GitHub CI (`Security and integrity checks`) is green.
-- **Blocking findings:** None.
-- **Unfinished:** Automated alerting / regression notifications on benchmark or price changes (Phase 6).
-- **Next action:** Keep the weekly GitHub Actions refresh and local 6h user timer running; evaluate Phase 6 alerting, Pareto visualizations, and schema export improvements.
-- **Human input required:** No.
+Reviewed 2026-12-27 UTC · [Roadmap](ROADMAP.md) · [Checks](DEVELOPMENT.md) · [Pipeline](../scripts/aa/README.md)
 
-Last verified: 2026-12-26 UTC.
+**Phase 6 is in progress.** There is no separate active plan. Start with the
+next steps below. Phases 2–5 are complete.
+
+## Available now
+
+- The public catalog includes older models and variants. Search, filters,
+  sorting and selection work across pages. The guide, comparison matrix,
+  workload estimates, manual quotes, reports and watchlists run in the browser.
+- The weekly build selects the full catalog. New history exports record index
+  versions. Price alerts handle current and legacy pricing fields.
+- The local CLI keeps provider, endpoint accuracy and coding-agent evidence
+  separate. See [identity rules](ARCHITECTURE.md#identity-and-recommendation-boundary).
+
+Use [summary metadata](../public/data/latest-summary.json) for the latest
+committed snapshot. The [December audit](reports/2026-12-27-public-audit.md)
+records the earlier baseline and proposed work. Its measurements predate the changes.
+
+## Next steps
+
+1. Verify hosted headers and performance, then check the next Sunday refresh
+   for catalog continuity, version capture and alert accuracy.
+2. Test keyboard and screen-reader navigation across browsers and real mobile
+   devices. Check whether first-time visitors understand ranking and cost limits.
+3. Review trend gaps across index changes. Older CSVs lack per-row versions.
+   Keep comparisons with uncertain provenance visibly qualified.
+
+External notifications, live plan terms, verified hardware compatibility and
+dedicated search-indexable pages remain proposals. Local checks do not verify
+the hosted site or upstream acquisition.

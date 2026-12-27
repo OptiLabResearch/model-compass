@@ -11,10 +11,10 @@ Thank you for helping improve the project. Small, focused pull requests are welc
 git clone https://github.com/YOUR-USERNAME/model-compass.git
 cd model-compass
 git checkout -b fix/short-description
-python3 -m http.server 8000 --directory public
+python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 
-3. Open [http://localhost:8000](http://localhost:8000).
+3. Open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
 The project has no application dependencies or build step. Python 3.12+ and Node.js 20+ are used by the checks.
 
@@ -29,15 +29,15 @@ same command is used by CI:
 python3 scripts/check.py --scope auto
 ```
 
-Use `python3 scripts/check.py --scope all` before a broad or generated-data
+Use `python3 scripts/check.py --scope all` after a broad or generated-data
 change. The available focused scopes and dependency-free named-test selectors
 are documented in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md).
 
-For UI changes, also check search, creator filters, presets, numeric filters, comparison, sorting, theme switching, and shared hash links in light and dark modes. Include before/after screenshots.
+Follow the [browser checklist](docs/DEVELOPMENT.md#browser-verification) for UI changes. Include before/after screenshots.
 
 ## Data changes
 
-Normal UI contributions do not require an API key. To intentionally refresh generated data, obtain your own Artificial Analysis key and place it in an ignored `.env` as described in the README. Never commit, print, or share that key.
+Normal UI contributions do not require an API key. For an authorized refresh, follow the [pipeline runbook](scripts/aa/README.md#weekly-refresh). The Artificial Analysis key is optional. Never commit, print, or share that key.
 
 Generated changes should explain why the refresh was run and include the matching `public/data/models.json`, `public/data/benchmarks.json`, rich dataset/report, observation artifacts, and history snapshot. The transitional `data/enrichment_cache.json` is included only when the orchestrator changes it. Use `--as-of YYYY-MM-DD` when replaying a rich dataset so selection and metadata remain reproducible.
 

@@ -1,10 +1,27 @@
 # Roadmap
 
-1. **Phase 2 — provider and coding-agent baseline (accepted on `main`).** Preserve separate operational/provider and harness observations with deterministic recommendation primitives.
-2. **Phase 3 — Endpoint Accuracy and explicit identity (accepted 2026-08-24).** PR #7 passed variant-safe identity, authoritative fail-closed joins, reproducible acquisition/artifact generation, version-safe history, live Gate D, full CI, and independent Sol review.
-3. **Phase 4 — source contracts and identity coverage (accepted 2026-08-27).** Audit upstream contracts and surface source-qualified identity evidence without promoting third-party metadata or variant collisions to authoritative mappings.
-4. **Phase 5 — richer decision profiles (accepted 2026-08-27).** Add evidence-backed best-overall, available-to-me, and marginal-cost-aware recommendations.
-5. **Phase 6 — history and alerts (active).** Turn comparable history into useful change intelligence and bounded alerts.
-6. **Phase 7 — product integrations.** Add UI, Model Lab, routing, or preset outputs only when decision quality and a concrete user need justify them.
+[Status and next actions](STATUS.md) · [Scope](PROJECT.md) · [Architecture](ARCHITECTURE.md)
 
-Later-phase details are hypotheses. Before each phase, re-check repository and upstream evidence and choose the smallest coherent implementation that advances the project objective.
+## In progress — Phase 6
+
+Make history and alerts useful for model decisions. Dated snapshots, trends,
+price alerts and local watchlists are available. Verify that changes have a
+clear date, comparable units and compatible index versions. Test missing
+coverage and stale inputs before expanding alert delivery.
+
+## Proposed — Phase 7
+
+Evaluate integrations such as Model Lab or exported presets against concrete
+user needs. Require evidence that a new integration improves decisions and
+preserves the public data boundary. No automatic production routing is planned.
+
+## Completed foundations
+
+| Phase | Outcome |
+|---|---|
+| 2 | Separate provider endpoint and coding-agent observations |
+| [3](reports/phase-3-closure.md) | Endpoint Accuracy and exact, variant-aware identity checks |
+| [4](reports/phase-4-source-contracts.md) | Source contracts and identity coverage diagnostics |
+| [5](reports/phase-5-decision-profiles.md) | Overall quality, explicit availability and marginal cost profiles |
+
+[Completed plans](plans/completed/) and [archived reports](reports/archive/) preserve historical context.
